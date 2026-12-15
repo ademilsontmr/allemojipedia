@@ -56,7 +56,7 @@ faqs:
     a: "♡ is a text symbol: it takes the color of the text around it and changes with the font. 🤍 is an emoji: a fixed color picture drawn by your phone or computer's emoji set. The symbol looks thinner and quieter, while the emoji stands out more and looks different on Apple, Google, Samsung and Microsoft devices."
   - q: "Do screen readers read cute symbols out loud?"
     a: "Yes. Screen readers announce most symbols by a name, so a line of ten sparkles can be heard as ten separate words. Keep decorations short, put them at the start or end of a line rather than between letters of a word, and never replace letters in your name with look-alike symbols."
-related: ["heart-symbols", "star-symbols", "kaomoji", "text-symbols"]
+related: ["cute-emojis", "heart-symbols", "star-symbols", "kaomoji", "text-symbols"]
 ---
 
 ## What makes a symbol look cute

@@ -55,6 +55,8 @@ const symbols = defineCollection({
     /** Two or three sentences that answer the search directly; shown above the sets. */
     lead: z.string(),
     hero: z.string(),
+    /** "emoji" pages (cute emojis, crying emoji) sit under Emoji copy and paste instead of Text symbols. */
+    kind: z.enum(["symbols", "emoji"]).default("symbols"),
     keywords: z.array(z.string()).min(1),
     published: z.string(),
     updated: z.string().optional(),

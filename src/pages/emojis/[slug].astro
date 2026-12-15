@@ -28,6 +28,12 @@ const path = emojiUrl(e.slug);
 const hasImg = hasTwemoji(e.hex);
 const og = hasImg ? ogPath("emojis", e.slug) : SITE.ogImage;
 const imgAlt = `${e.name} emoji ${char}`;
+// Themed emoji copy pages (cute emojis, crying emoji) that list this emoji as a single copy button.
+const strip = (s: string) => s.replace(/\uFE0F/g, "");
+const graphemes = (s: string) => [...new Intl.Segmenter("en", { granularity: "grapheme" }).segment(s)].map((x) => x.segment).filter((x) => x.trim());
+const copyPages = (await getCollection("symbols"))
+  .filter((p) => p.data.kind === "emoji" && p.data.sets.some((s) => [...graphemes(s.chars ?? ""), ...(s.items ?? [])].some((x) => strip(x) === strip(char))))
+  .map((p) => ({ href: `/${p.id}/`, label: p.data.h1.replace(/ to copy and paste$/, "").toLowerCase() }));
 // The name people search for is the one the title leads with ("Rain Cloud"), which can differ from
 // the Unicode name ("Cloud With Rain"); the Unicode name is kept as a secondary keyword.
 const titleName = (d.title.match(/^(.*?)\s+Emoji\b/)?.[1] ?? shortName).replace(/[^\p{L}\p{N}\s'’&.-]/gu, "").trim() || shortName;
@@ -161,6 +167,7 @@ const schema = [
         <h2 id="copy">Copy and paste {char}, codes and shortcodes</h2>
         <p>Tap the button to copy {char} to your clipboard, then paste it into any app. Developers can use the code points and escapes below.</p>
         <p><button class="btn" type="button" data-copy={char}><span class="em" aria-hidden="true">{char}</span><span data-copy-label>Copy {headName} emoji</span></button></p>
+        {copyPages.length > 0 && <p>{char} is also in our {copyPages.map((c, i) => <>{i > 0 && (i === copyPages.length - 1 ? " and " : ", ")}<a href={c.href}>{c.label} to copy and paste</a></>)}, with similar emojis and ready-made combos.</p>}
         {e.skins.length > 0 && (
           <>
             <h3>Skin tone{e.skins.length > 5 ? " and other" : ""} variants</h3>

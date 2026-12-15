@@ -14,6 +14,8 @@ Audience: English speakers. American English.
 | cute-symbols | Aesthetic and cute symbols for bios, captions and usernames: tiny hearts, flowers, sparkles, stars, bows, brackets, dividers and ready-made combos |
 | heart-symbols | Every heart to copy: text hearts (♡ ♥ ❥ ❣ ღ), heart emojis by color, heart combos and borders |
 | star-symbols | Star symbols and star emojis to copy: ★ ☆ ✦ ✧ ✩ ✪ ✫ ⭐ 🌟 ✨, sparkles, asterisks and rating stars |
+| cute-emojis | Emoji page (kind: emoji): cute emojis to copy, grouped as faces, hearts, flowers, animals, sweets, sparkles and ready-made combos for bios and captions |
+| crying-emoji | Emoji page (kind: emoji): every crying emoji to copy, from 😭 and 😢 to happy tears 🥹 🥲, laughing-crying, sad faces, crying combos and crying kaomoji |
 
 ## Quality bar
 
@@ -56,6 +58,9 @@ related: ["other-symbol-page-slugs"]
 ```
 
 `sets`: 5-12 per page. Each set uses exactly one of `chars` or `items`.
+
+`kind: "emoji"` (optional) marks an emoji page: it sits under Emoji copy and paste in the breadcrumb, shows emojis
+in the emoji font and takes copy-button names from `src/data/emojis.json`. Leave it out for symbol pages.
 
 ## Body (Markdown, after the frontmatter)
 

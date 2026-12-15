@@ -58,7 +58,7 @@ faqs:
     a: "The easiest way is to copy it from this page. In some apps that use Markdown, such as Discord, the backslash disappears and one arm goes missing. Typing two backslashes, ¯\\\\_(ツ)_/¯, fixes that. To type it often, save the full face as a text replacement on your phone or Mac."
   - q: "Why do some kaomoji show up as boxes?"
     a: "A box or question mark means the font on that device has no drawing for one of the characters. Faces built from common Japanese and symbol characters display almost everywhere, while faces using rare scripts or stacked accent marks can break on older systems, smart TVs or game consoles. Pick simpler faces if your reader may be on an older device."
-related: ["text-symbols", "cute-symbols", "heart-symbols"]
+related: ["crying-emoji", "text-symbols", "cute-symbols", "heart-symbols"]
 ---
 
 ## What kaomoji are

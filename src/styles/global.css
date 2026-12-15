@@ -256,6 +256,8 @@ details.faq .a p:last-child { margin: 0; }
 .copygrid.wide { gap: 8px; }
 .copytext { font: 1.05rem/1.2 ui-sans-serif, system-ui, sans-serif; padding: .55em .8em; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); cursor: pointer; white-space: nowrap; transition: transform .1s, border-color .1s; }
 .copytext:hover { transform: translateY(-2px); border-color: var(--accent); }
+/* Emoji combos on emoji copy pages: emoji-sized, not text-sized. */
+.copytext.emo { font-family: var(--emoji); font-size: 1.45rem; letter-spacing: .04em; }
 .copytext.copied { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 15%, var(--bg)); }
 .table-wrap { overflow-x: auto; margin: 1em 0; }
 .meanings tbody th { background: none; font-weight: 600; white-space: nowrap; }

@@ -42,7 +42,7 @@ faqs:
     a: "On a phone, open the emoji keyboard and search for heart. On Windows, press the Windows key and the period key to open the emoji panel, or hold Alt and type 3 on the numeric keypad for ♥ in many apps. On a Mac, press Control, Command and Space to open the Character Viewer."
   - q: "What does the heart color mean?"
     a: "Red is the classic love heart, and the other colors carry softer or looser meanings that depend on the person and the platform. Pink often reads as sweet, yellow and orange as friendly, black and white as aesthetic or ironic. Our heart colors guide covers each one in detail."
-related: ["cute-symbols", "star-symbols", "text-symbols", "kaomoji"]
+related: ["cute-emojis", "cute-symbols", "star-symbols", "text-symbols", "kaomoji"]
 ---
 
 ## Text hearts and heart emojis are not the same thing

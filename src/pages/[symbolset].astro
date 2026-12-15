@@ -6,6 +6,7 @@ import AdUnit from "@/components/AdUnit.astro";
 import { getCollection, render } from "astro:content";
 import { SITE, abs, fmtDate } from "@/lib/site";
 import names from "@/data/symbol-names.json";
+import { emojis } from "@/lib/emoji";
 
 export async function getStaticPaths() {
   const sets = await getCollection("symbols");
@@ -17,7 +18,11 @@ const { Content, headings } = await render(entry);
 const all = await getCollection("symbols");
 const path = `/${entry.id}/`;
 const updated = d.updated ?? d.published;
-const nameOf = (s: string) => (names as Record<string, string>)[s];
+const isEmoji = d.kind === "emoji";
+// Emoji names come from the site's emoji data (newer than Python's Unicode tables); symbols from symbol-names.json.
+const strip = (s: string) => s.replace(/\uFE0F/g, "");
+const emojiName = new Map(emojis.map((e) => [strip(e.emoji), e.name.toLowerCase()]));
+const nameOf = (s: string) => (isEmoji && emojiName.get(strip(s))) || (names as Record<string, string>)[s];
 const seg = (s: string) => [...new Intl.Segmenter("en", { granularity: "grapheme" }).segment(s)].map((x) => x.segment).filter((x) => x.trim());
 const sets = d.sets.map((s) => {
   const list = s.items ?? seg(s.chars ?? "");
@@ -26,7 +31,7 @@ const sets = d.sets.map((s) => {
 const count = sets.reduce((n, s) => n + s.list.length, 0);
 const related = d.related.map((s) => all.find((x) => x.id === s)).filter((x): x is NonNullable<typeof x> => !!x);
 const isHub = entry.id === "text-symbols";
-const crumbs = isHub ? [{ name: "Text symbols" }] : [{ name: "Text symbols", href: "/text-symbols/" }, { name: d.h1 }];
+const crumbs = isHub ? [{ name: "Text symbols" }] : isEmoji ? [{ name: "Emoji copy and paste", href: "/emoji-copy-and-paste/" }, { name: d.h1 }] : [{ name: "Text symbols", href: "/text-symbols/" }, { name: d.h1 }];
 const words = (entry.body ?? "").split(/\s+/).length;
 const schema = [
   { "@type": "WebPage", "@id": abs(path) + "#webpage", url: abs(path), name: d.title, description: d.description, inLanguage: "en",
@@ -61,7 +66,7 @@ const schema = [
             <ul class:list={["copygrid", s.wide && "wide"]}>
               {s.list.map((x) => {
                 const n = nameOf(x);
-                return <li><button type="button" class:list={[s.wide ? "copytext" : "copyem sym"]} data-copy={x} title={n ? `Copy ${x} (${n})` : `Copy ${x}`} aria-label={n ? `Copy ${n}` : `Copy ${x}`}>{x}</button></li>;
+                return <li><button type="button" class:list={[s.wide ? (isEmoji && /\p{Extended_Pictographic}/u.test(x) ? "copytext emo" : "copytext") : isEmoji ? "copyem em" : "copyem sym"]} data-copy={x} title={n ? `Copy ${x} (${n})` : `Copy ${x}`} aria-label={n ? `Copy ${n}` : `Copy ${x}`}>{x}</button></li>;
               })}
             </ul>
           </div>
@@ -74,7 +79,7 @@ const schema = [
       <Content />
       <h2 id="faq">Frequently asked questions</h2>
       <Faq faqs={d.faqs} />
-      <p class="note">Symbol names come from the Unicode Standard. Whether a symbol displays depends on the fonts on the reader's device; see <a href="/blog/why-emojis-show-as-boxes/">why some characters show as boxes</a>.</p>
+      <p class="note">{isEmoji ? "Emoji names come from the Unicode Standard. Each platform draws emojis in its own style, so they can look slightly different after you paste them;" : "Symbol names come from the Unicode Standard. Whether a symbol displays depends on the fonts on the reader's device;"} see <a href="/blog/why-emojis-show-as-boxes/">why some characters show as boxes</a>.</p>
     </div>
 
     {related.length > 0 && (
