@@ -2,6 +2,7 @@
 import Base from "@/layouts/Base.astro";
 import Faq from "@/components/Faq.astro";
 import AdUnit from "@/components/AdUnit.astro";
+import ShareBar from "@/components/ShareBar.astro";
 import ArticleCard from "@/components/ArticleCard.astro";
 import { guideArticle } from "@/lib/blog";
 import EmojiTile from "@/components/EmojiTile.astro";
@@ -16,7 +17,7 @@ export async function getStaticPaths() {
 }
 const { guide } = Astro.props;
 const d = guide.data;
-const { Content, headings } = await render(guide);
+const { Content } = await render(guide);
 const all = await getCollection("guides");
 const pages = await emojiPages();
 const path = `/blog/${guide.id}/`;
@@ -26,7 +27,6 @@ const words = (guide.body ?? "").split(/\s+/).length;
 const minutes = Math.max(1, Math.round(words / 220));
 const heroE = getEmojiByChar(d.heroEmoji);
 const og = heroE && hasTwemoji(heroE.hex) ? ogPath("blog", guide.id) : SITE.ogImage;
-const toc = headings.filter((h) => h.depth === 2);
 let relatedGuides = d.related.map((s) => all.find((g) => g.id === s)).filter((g): g is NonNullable<typeof g> => !!g);
 if (relatedGuides.length < 3) relatedGuides = [...relatedGuides, ...all.filter((g) => g.id !== guide.id && g.data.category === d.category && !relatedGuides.includes(g))].slice(0, 3);
 const related = relatedGuides.map(guideArticle);
@@ -43,14 +43,17 @@ const schema = [
 <Base title={d.title} description={d.description} path={path} ogType="article" articleSection={d.category} published={published} modified={updated} ogImage={og} ogImageAlt={d.title} keywords={d.keywords} section="blog" schema={schema}
   crumbs={[{ name: "Blog", href: "/blog/" }, { name: d.title }]}>
   <article class="wrap">
-    <header class="article-hero prose">
-      <span class="em" aria-hidden="true">{d.heroEmoji}</span>
-      <p class="eyebrow">{d.category}</p>
-      <h1>{d.title}</h1>
-      <p class="lead">{d.excerpt}</p>
-      <p class="byline"><span>By the <a href="/about/">{SITE.team}</a></span><span>Updated <time datetime={updated}>{fmtDate(updated)}</time></span><span>{minutes} min read</span></p>
-    </header>
+    <!-- The sidebar starts beside the title, so its 300x600 ad is fully visible on load. -->
     <div class="layout">
+      <div class="main-col">
+        <header class="article-hero prose">
+          <span class="em" aria-hidden="true">{d.heroEmoji}</span>
+          <p class="eyebrow">{d.category}</p>
+          <h1>{d.title}</h1>
+          <p class="lead">{d.excerpt}</p>
+          <p class="byline"><span>By the <a href="/about/">{SITE.team}</a></span><span>Updated <time datetime={updated}>{fmtDate(updated)}</time></span><span>{minutes} min read</span></p>
+          <ShareBar path={path} title={d.title} />
+        </header>
       <div class="prose article">
         {d.copyList && (
           <section class="copyset" aria-labelledby="copy-h">
@@ -75,12 +78,9 @@ const schema = [
         <h2 id="faq">Frequently asked questions</h2>
         <Faq faqs={d.faqs} />
       </div>
+      </div>
       <aside class="aside">
-        <nav class="card toc" aria-label="In this article">
-          <p class="fh">In this article</p>
-          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}<li><a href="#faq">FAQ</a></li></ol>
-        </nav>
-        <AdUnit slot="4461593291" name="emoji sidebar" variant="sidebar" />
+        <AdUnit slot="7259351253" name="sidebar emoji" variant="sidebar" />
       </aside>
     </div>
     {mentioned.length > 0 && (

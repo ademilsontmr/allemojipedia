@@ -1,0 +1,43 @@
+---
+// A quiet row of share icons under the byline: native share (where the browser offers it), WhatsApp,
+// Telegram, Facebook, X, email and copy link. Plain links, no third-party scripts or tracking.
+import { abs } from "@/lib/site";
+interface Props { path: string; title: string }
+const { path, title } = Astro.props;
+const url = abs(path);
+const u = encodeURIComponent(url);
+const t = encodeURIComponent(title);
+const links = [
+  { label: "Share on WhatsApp", href: `https://wa.me/?text=${encodeURIComponent(`${title} ${url}`)}`, d: "M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.33 11.33 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2 .52 3.96 1.52 5.69L.55 23.63l6.05-1.59a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.07z" },
+  { label: "Share on Telegram", href: `https://t.me/share/url?url=${u}&text=${t}`, d: "M11.94 0C5.35 0 0 5.35 0 11.94s5.35 11.94 11.94 11.94 11.94-5.35 11.94-11.94S18.53 0 11.94 0zm5.54 8.12-1.82 8.6c-.14.61-.5.76-1.01.47l-2.79-2.06-1.35 1.3c-.15.15-.27.27-.56.27l.2-2.83 5.16-4.66c.22-.2-.05-.31-.35-.11L8.6 13.12l-2.75-.86c-.6-.19-.61-.6.13-.89l10.73-4.14c.5-.18.93.12.77.89z" },
+  { label: "Share on Facebook", href: `https://www.facebook.com/sharer/sharer.php?u=${u}`, d: "M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z" },
+  { label: "Share on X", href: `https://x.com/intent/post?url=${u}&text=${t}`, d: "M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z" },
+];
+const stroke = { fill: "none", stroke: "currentColor", "stroke-width": "2", "stroke-linecap": "round", "stroke-linejoin": "round" } as const;
+---
+<div class="share" role="group" aria-label="Share this page">
+  <button class="share-btn share-native" type="button" aria-label="Share" title="Share" data-share-url={url} data-share-title={title} hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true" {...stroke}><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /><line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></svg>
+  </button>
+  {links.map((l) => (
+    <a class="share-btn" href={l.href} target="_blank" rel="noopener noreferrer nofollow" aria-label={l.label} title={l.label}>
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={l.d} /></svg>
+    </a>
+  ))}
+  <a class="share-btn" href={`mailto:?subject=${t}&body=${u}`} aria-label="Share by email" title="Share by email">
+    <svg viewBox="0 0 24 24" aria-hidden="true" {...stroke}><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+  </a>
+  <button class="share-btn" type="button" aria-label="Copy link" title="Copy link" data-copy={url} data-copy-toast="Link copied">
+    <svg viewBox="0 0 24 24" aria-hidden="true" {...stroke}><path d="M9 17H7A5 5 0 0 1 7 7h2" /><path d="M15 7h2a5 5 0 1 1 0 10h-2" /><line x1="8" x2="16" y1="12" y2="12" /></svg>
+  </button>
+</div>
+<script is:inline>
+  // The native share sheet only where the browser has one (mostly phones); elsewhere the icons cover it.
+  (function () {
+    if (!navigator.share) return;
+    document.querySelectorAll(".share-native").forEach(function (b) {
+      b.hidden = false;
+      b.addEventListener("click", function () { navigator.share({ title: b.dataset.shareTitle, url: b.dataset.shareUrl }).catch(function () {}); });
+    });
+  })();
+</script>

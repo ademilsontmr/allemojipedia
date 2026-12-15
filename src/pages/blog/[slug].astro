@@ -2,6 +2,7 @@
 import Base from "@/layouts/Base.astro";
 import ArticleCard from "@/components/ArticleCard.astro";
 import AdUnit from "@/components/AdUnit.astro";
+import ShareBar from "@/components/ShareBar.astro";
 import { render } from "astro:content";
 import { SITE, abs, fmtDate } from "@/lib/site";
 import { allPosts, allArticles, postUrl, iso, readMinutes, heroChars } from "@/lib/blog";
@@ -34,22 +35,31 @@ const schema = [
 <Base title={d.title} description={d.description} path={path} ogType="article" articleSection={d.category} published={published} modified={updated} ogImage={og} ogImageAlt={d.title} keywords={d.keywords} section="blog" schema={schema}
   crumbs={[{ name: "Blog", href: "/blog/" }, { name: d.title }]}>
   <article class="wrap">
-    <header class="post-header prose">
-      <p class="post-cat">{d.category}</p>
-      <h1>{d.title}</h1>
-      <p class="lead">{d.dek}</p>
-      <p class="byline"><span>By the <a href="/about/">{SITE.team}</a></span><span>Published <time datetime={published}>{fmtDate(published)}</time></span>{updated !== published && <span>Updated <time datetime={updated}>{fmtDate(updated)}</time></span>}<span>{readMinutes(post)} min read</span></p>
-    </header>
-    <div class="post-hero em big" aria-hidden="true">{heroChars(d.hero).map((c) => <span>{c}</span>)}</div>
-    <div class="prose article post-body">
-      <Content />
-      <AdUnit slot="3886878228" name="blog after article" />
-      {d.sources.length > 0 && (
-        <section class="note" aria-labelledby="sources">
-          <h2 id="sources" style="margin-top:0;font-size:1rem">Sources</h2>
-          <ul>{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul>
-        </section>
-      )}
+    <!-- Same layout as every other article: header and body on the left, 300x600 ad pinned on the right. -->
+    <div class="layout">
+      <div class="main-col">
+        <header class="article-hero prose">
+          <span class="em" aria-hidden="true">{heroChars(d.hero)[0]}</span>
+          <p class="eyebrow">{d.category}</p>
+          <h1>{d.title}</h1>
+          <p class="lead">{d.dek}</p>
+          <p class="byline"><span>By the <a href="/about/">{SITE.team}</a></span><span>Published <time datetime={published}>{fmtDate(published)}</time></span>{updated !== published && <span>Updated <time datetime={updated}>{fmtDate(updated)}</time></span>}<span>{readMinutes(post)} min read</span></p>
+          <ShareBar path={path} title={d.title} />
+        </header>
+        <div class="prose article">
+          <Content />
+          <AdUnit slot="3886878228" name="blog after article" />
+          {d.sources.length > 0 && (
+            <section class="note" aria-labelledby="sources">
+              <h2 id="sources" style="margin-top:0;font-size:1rem">Sources</h2>
+              <ul>{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul>
+            </section>
+          )}
+        </div>
+      </div>
+      <aside class="aside">
+        <AdUnit slot="7259351253" name="sidebar emoji" variant="sidebar" />
+      </aside>
     </div>
     {related.length > 0 && (
       <section aria-labelledby="related">

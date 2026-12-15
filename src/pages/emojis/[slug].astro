@@ -3,6 +3,7 @@ import Base from "@/layouts/Base.astro";
 import EmojiTile from "@/components/EmojiTile.astro";
 import Faq from "@/components/Faq.astro";
 import AdUnit from "@/components/AdUnit.astro";
+import ShareBar from "@/components/ShareBar.astro";
 import ArticleCard from "@/components/ArticleCard.astro";
 import { guideArticle } from "@/lib/blog";
 import { getCollection } from "astro:content";
@@ -68,17 +69,6 @@ const tech = [
   ...(shortcodes.length ? [["Shortcodes", shortcodes.join("  ")]] : []),
   ...(e.tags.length ? [["CLDR keywords", e.tags.join(", ")]] : []),
 ];
-const toc = [
-  ["meaning", `What ${char} means`],
-  ["contexts", "Meaning by context"],
-  ["examples", "Examples"],
-  ["combos", "Emoji combos"],
-  ...(confused.length ? [["versus", "Similar emojis"]] : []),
-  ["avoid", "When not to use it"],
-  ["design", "Design and platforms"],
-  ["copy", "Copy, codes and skin tones"],
-  ["faq", "FAQ"],
-];
 const schema = [
   { "@type": "Article", "@id": abs(path) + "#article", headline: heading, description: d.description, inLanguage: "en",
     datePublished: published, dateModified: updated, mainEntityOfPage: abs(path),
@@ -93,20 +83,23 @@ const schema = [
 <Base title={heading} exactTitle articleSection={cat.name} description={d.description} path={path} ogType="article" published={published} modified={updated} ogImage={og} ogImageAlt={imgAlt} keywords={keywords} section="emojis" schema={schema}
   crumbs={[{ name: "Emojis", href: "/emojis/" }, { name: cat.name, href: categoryUrl(cat.slug) }, { name: shortName }]}>
   <article class="wrap">
-    <header class="emoji-hero">
-      <div class="glyph em" role="img" aria-label={`${e.name} emoji`}>{char}</div>
-      <div>
-        <h1>{h1Rest.length ? <>{h1Before}<span class="em">{char}</span>{h1After}</> : heading}</h1>
-        <p class="lead">{e.name} · {codepoints(e.hex)} · {cat.name}</p>
-        <div class="actions">
-          <button class="btn" type="button" data-copy={char}><span data-copy-label>Copy and paste {char}</span></button>
-          <a class="btn ghost" href={categoryUrl(cat.slug)}>More {cat.name.toLowerCase()}</a>
-        </div>
-        <p class="byline"><span>By the <a href="/about/">{SITE.team}</a></span><span>Last reviewed <time datetime={updated}>{fmtDate(updated)}</time></span></p>
-      </div>
-    </header>
-
+    <!-- The sidebar starts beside the title, so its 300x600 ad is fully visible on load. -->
     <div class="layout">
+      <div class="main-col">
+        <header class="emoji-hero">
+          <div class="glyph em" role="img" aria-label={`${e.name} emoji`}>{char}</div>
+          <div>
+            <h1>{h1Rest.length ? <>{h1Before}<span class="em">{char}</span>{h1After}</> : heading}</h1>
+            <p class="lead">{e.name} · {codepoints(e.hex)} · {cat.name}</p>
+            <div class="actions">
+              <button class="btn" type="button" data-copy={char}><span data-copy-label>Copy and paste {char}</span></button>
+              <a class="btn ghost" href={categoryUrl(cat.slug)}>More {cat.name.toLowerCase()}</a>
+            </div>
+            <p class="byline"><span>By the <a href="/about/">{SITE.team}</a></span><span>Last reviewed <time datetime={updated}>{fmtDate(updated)}</time></span></p>
+            <ShareBar path={path} title={heading} />
+          </div>
+        </header>
+
       <div class="prose">
         <div class="answer"><strong class="k">Quick answer</strong><p>{d.summary}</p></div>
         <AdUnit slot="3886878228" name="emoji Quick answer" />
@@ -190,22 +183,9 @@ const schema = [
         <p class="note">Got a message with an emoji you can't read? Paste the whole thing into the <a href="/what-does-this-emoji-mean/">emoji meaning finder</a> and it explains every emoji in it.</p>
       </div>
 
+      </div>
       <aside class="aside">
-        <nav class="card toc" aria-label="On this page">
-          <p class="fh">On this page</p>
-          <ol>{toc.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ol>
-        </nav>
-        <div class="card facts">
-          <p class="fh">Quick facts</p>
-          <dl>
-            <dt>Emoji</dt><dd class="em">{char}</dd>
-            <dt>Name</dt><dd>{e.name}</dd>
-            <dt>Code</dt><dd>{codepoints(e.hex)}</dd>
-            <dt>Added</dt><dd>{addedLabel(e.version, e.year)}</dd>
-            <dt>Group</dt><dd><a href={categoryUrl(cat.slug)}>{cat.name}</a></dd>
-          </dl>
-        </div>
-        <AdUnit slot="4461593291" name="emoji sidebar" variant="sidebar" />
+        <AdUnit slot="7259351253" name="sidebar emoji" variant="sidebar" />
       </aside>
     </div>
 
