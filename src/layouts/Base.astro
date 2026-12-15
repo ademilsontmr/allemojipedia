@@ -144,8 +144,8 @@ const nav = [
       <div class="wrap">
         <a class="brand" href="/" aria-label={`${SITE.name} home`}><img src="/logo-64.png" alt="" width="32" height="32" decoding="async" /><span>{SITE.name}</span></a>
         <nav class="nav" aria-label="Main">
-          {nav.map((n) => <a href={n.href} aria-current={section === n.key ? "page" : undefined}>{n.label}</a>)}
-          <a class="search-link" href="/search/" aria-label="Search emojis" aria-current={section === "search" ? "page" : undefined}>Search</a>
+          {nav.map((n) => <a href={n.href} class={`nav-${n.key}`} aria-current={section === n.key ? "page" : undefined}>{n.label}</a>)}
+          <a class="search-link" href="/search/" aria-label="Search emojis" aria-current={section === "search" ? "page" : undefined}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.6-3.6" /></svg><span>Search</span></a>
         </nav>
         <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark theme" title="Light or dark theme">
           <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>
