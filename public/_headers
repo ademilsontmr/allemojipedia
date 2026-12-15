@@ -18,6 +18,9 @@
 /robots.txt
   Cache-Control: public, max-age=86400
 
+/indexnow.json
+  Cache-Control: no-store
+
 /sitemap.xml
   Cache-Control: public, max-age=3600
 

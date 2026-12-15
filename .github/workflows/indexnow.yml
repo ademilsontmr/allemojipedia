@@ -1,0 +1,30 @@
+# After each push to main, waits for Cloudflare Pages to publish the new build, then tells IndexNow
+# (Bing, Yandex and others) about the pages whose HTML changed. Google does not use IndexNow.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+
+# A newer push replaces a waiting run; its starting manifest still predates both pushes, so nothing is missed.
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # First, before Cloudflare finishes, keep the manifest of the deploy that is live now.
+      - name: Save the manifest of the current deploy
+        run: curl -sf "https://allemojipedia.com/indexnow.json?t=$(date +%s)" -o "$RUNNER_TEMP/previous.json" || echo '{}' > "$RUNNER_TEMP/previous.json"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Wait for the new deploy and submit changed pages
+        run: node scripts/indexnow.mjs --previous "$RUNNER_TEMP/previous.json" --commit "$GITHUB_SHA"

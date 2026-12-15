@@ -5,12 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/build-redirects.mjs && node scripts/build-images.mjs",
+    "build": "astro build && node scripts/build-redirects.mjs && node scripts/build-images.mjs && node scripts/build-indexnow-manifest.mjs",
     "preview": "astro preview",
     "deploy": "npm run build && npx wrangler pages deploy dist --project-name=allemojipedia --branch=main",
     "data": "node scripts/build-data.mjs",
     "validate": "node scripts/validate-content.mjs && node scripts/validate-guides.mjs && node scripts/validate-symbols.mjs && node scripts/validate-blog.mjs",
-    "indexnow": "node scripts/indexnow.mjs"
+    "indexnow": "node scripts/indexnow.mjs --all"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.10",

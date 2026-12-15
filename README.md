@@ -14,7 +14,7 @@ JavaScript is used only for copy buttons, search and the flag quiz.
 | `npm run deploy` | Build and deploy to Cloudflare Pages |
 | `python3 -I scripts/audit-keywords.py` | After a build: checks every page has a unique primary keyword present in its title, H1 and description |
 | `python3 -I scripts/audit-html.py` | After a build: HTML structure and accessibility checks (ids, alt text, labels, heading order, link text) |
-| `npm run indexnow` | Submit every sitemap URL to IndexNow (Bing, Yandex) after a deploy |
+| `npm run indexnow` | Submit every sitemap URL to IndexNow (Bing, Yandex). Not needed after a normal deploy: the IndexNow GitHub workflow submits the changed pages on every push to main |
 
 ## Content
 
