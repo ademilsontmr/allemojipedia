@@ -42,8 +42,12 @@ const schema = [
   { "@type": "FAQPage", mainEntity: d.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
 ];
 ---
-<Base title={d.title} description={d.description} path={path} published={d.published} modified={updated} keywords={d.keywords} schema={schema} crumbs={crumbs}>
+<Base topAd={false} title={d.title} description={d.description} path={path} published={d.published} modified={updated} keywords={d.keywords} schema={schema} crumbs={crumbs}>
   <article class="wrap">
+    <!-- Same layout as emoji pages: top banner in the text column, fixed 300x600 beside it. -->
+    <div class="layout">
+      <div class="main-col">
+    <AdUnit slot="1855640479" name="emoji topo" />
     <header class="article-hero prose">
       <span class="em sym-hero" aria-hidden="true">{d.hero}</span>
       <p class="eyebrow">Copy and paste</p>
@@ -80,6 +84,11 @@ const schema = [
       <h2 id="faq">Frequently asked questions</h2>
       <Faq faqs={d.faqs} />
       <p class="note">{isEmoji ? "Emoji names come from the Unicode Standard. Each platform draws emojis in its own style, so they can look slightly different after you paste them;" : "Symbol names come from the Unicode Standard. Whether a symbol displays depends on the fonts on the reader's device;"} see <a href="/blog/why-emojis-show-as-boxes/">why some characters show as boxes</a>.</p>
+    </div>
+      </div>
+      <aside class="aside">
+        <AdUnit slot="7259351253" name="sidebar emoji" variant="sidebar" />
+      </aside>
     </div>
 
     {related.length > 0 && (

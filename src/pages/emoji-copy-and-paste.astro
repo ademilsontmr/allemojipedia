@@ -1,6 +1,7 @@
 ---
 import Base from "@/layouts/Base.astro";
 import Faq from "@/components/Faq.astro";
+import AdUnit from "@/components/AdUnit.astro";
 import { abs, SITE } from "@/lib/site";
 import { emojiPages, emojis, categories, categoryUrl, emojiUrl } from "@/lib/emoji";
 
@@ -24,8 +25,12 @@ const schema = [
   { "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
 ];
 ---
-<Base title={title} description={description} path="/emoji-copy-and-paste/" keywords={["emoji copy and paste", "copy emojis", "emoji copy paste keyboard"]} schema={schema} crumbs={[{ name: "Emoji copy and paste" }]}>
+<Base topAd={false} title={title} description={description} path="/emoji-copy-and-paste/" keywords={["emoji copy and paste", "copy emojis", "emoji copy paste keyboard"]} schema={schema} crumbs={[{ name: "Emoji copy and paste" }]}>
   <div class="wrap">
+    <!-- Same layout as emoji pages: top banner in the text column, fixed 300x600 beside it. -->
+    <div class="layout">
+      <div class="main-col">
+    <AdUnit slot="1855640479" name="emoji topo" />
     <header class="article-hero prose">
       <span class="em" aria-hidden="true">📋</span>
       <h1>Emoji copy and paste</h1>
@@ -55,6 +60,11 @@ const schema = [
       <p>Copying moves the character, not the picture. Apple, Google, Samsung and Microsoft each draw emojis in their own style, so the same emoji can look a little different on the other person's screen. Newer emojis can appear as a blank box on older phones; our guide on <a href="/blog/why-emojis-show-as-boxes/">why emojis show as boxes</a> explains how to fix that.</p>
       <h2 id="faq">Emoji copy and paste FAQ</h2>
       <Faq faqs={faqs} />
+    </div>
+      </div>
+      <aside class="aside">
+        <AdUnit slot="7259351253" name="sidebar emoji" variant="sidebar" />
+      </aside>
     </div>
   </div>
 </Base>
