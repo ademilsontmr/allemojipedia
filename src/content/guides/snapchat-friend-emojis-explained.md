@@ -1,6 +1,6 @@
 ---
-title: "Snapchat Friend Emojis Explained: Hearts, Fire, Hourglass"
-description: "What every Snapchat friend emoji means, from the yellow heart and the fire streak to the hourglass, plus how streaks work and how to change the emojis."
+title: "Snapchat Emoji Meanings: Friend Emojis, Hearts and Streaks"
+description: "Snapchat emoji meanings in one chart: what each friend emoji next to a name means, from the yellow heart and fire streak to the hourglass and the smirk."
 excerpt: "A plain-English decoder for the emojis Snapchat puts next to your friends' names, and the rules behind hearts, streaks and the hourglass."
 pubDate: 2026-11-18
 category: "Platforms"
@@ -26,12 +26,14 @@ faqs:
     a: "Yes. Open your profile, tap the gear icon, and look for Customize Emojis on Android or Friend Emojis under the Manage section on iPhone. Tap any relationship, such as Super BFF or Snapstreak, and choose a replacement. The change only affects what you see, and a reset option restores the defaults."
 related: ["tiktok-emoji-meanings", "instagram-emoji-meanings", "heart-emoji-colors-meaning"]
 keywords:
+  - "snapchat emoji meanings"
   - "snapchat friend emojis"
-  - "snapchat emojis meaning"
+  - "what do the emojis on snapchat mean"
+  - "snapchat emoji definitions"
   - "snapchat streak emoji"
 ---
 
-Snapchat friend emojis are small symbols the app places next to a friend's name to describe how the two of you use Snapchat together. Hearts and smiley faces rank best friends, the fire emoji tracks a Snapstreak, and the hourglass warns that a streak is about to die. Snapchat assigns them automatically from your Snap and Chat activity, they update on their own, and only you can see the ones on your list.
+Snapchat emoji meanings are simpler than they look: the friend emojis are small symbols the app places next to a friend's name to describe how the two of you use Snapchat together. Hearts and smiley faces rank best friends, the fire emoji tracks a Snapstreak, and the hourglass warns that a streak is about to die. Snapchat assigns them automatically from your Snap and Chat activity, they update on their own, and only you can see the ones on your list.
 
 That last point matters more than any single definition. These emojis are not messages from your friend. Nobody chose to put a [yellow heart](/emojis/yellow-heart/) next to your name; an algorithm did, based on counts. Reading them the way you would read an emoji someone typed, as covered in our guide to [emoji meanings in texting](/blog/emoji-meanings-in-texting/), leads to the wrong conclusions.
 
@@ -47,9 +49,9 @@ Three rules explain most of the confusion:
 
 Snapchat describes Best Friends as the friends you Snap and Chat with the most, and you can have up to eight of them. The company does not publish the exact formula, so anyone quoting precise point values is guessing. What is observable is that the list responds to recent activity: a week of heavy Snapping with someone new can reshuffle it.
 
-## The full friend emoji chart
+## Snapchat emoji meanings: the full friend emoji chart
 
-These are the default emojis and their official meanings. If you or your friend have customized emojis, the symbol will differ but the relationship behind it is the same.
+These are the default emojis and their official meanings, the definitions Snapchat itself uses. If you or your friend have customized emojis, the symbol will differ but the relationship behind it is the same.
 
 | Emoji | Snapchat's name | What it means |
 |---|---|---|

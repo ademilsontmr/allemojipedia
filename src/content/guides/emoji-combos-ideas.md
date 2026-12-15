@@ -30,6 +30,8 @@ keywords:
   - "emoji combinations"
   - "aesthetic emoji combos"
   - "emoji combo meanings"
+  - "🍑🍆💦 meaning"
+  - "what does 🍆🍑 mean"
 ---
 
 An emoji combo is two or more emojis placed together so that the group means something the individual emojis do not. Some are fixed expressions with a shared meaning, like 👉👈 for shyness. Others tell a tiny story or set a visual mood. The ones that work follow a few simple rules about order, length and shared references, and you can use those rules to build your own.
@@ -65,6 +67,9 @@ These are the combinations with established meanings in English-language social 
 | 👀🍿 | Watching drama unfold with interest | Group chat when two friends argue |
 | 🤡🎪 | "I'm the clown, and this is my circus"; self-mockery | Admitting you ignored obvious advice |
 | 📈📉 | Things going well, then badly, or the reverse | Describing a mood swing or a week |
+| 🍑🍆💦 | Sex, explicitly | Sexting between adults; also as a crude joke |
+| 🍆🍑🥵 | Sex or strong arousal, with "this is hot" | Flirty or explicit messages |
+| 🍌🍑 | A softer, jokier version of 🍑🍆 | Teasing; sometimes sent to dodge filters |
 
 A few notes on these.
 
@@ -90,7 +95,20 @@ Wrapping a word in [sparkles](/emojis/sparkles/) puts it in a mock spotlight. It
 
 ### Combos with sexual meanings
 
-Some combinations are widely understood as sexual. The [eggplant](/emojis/eggplant/) stands for a penis and the [peach](/emojis/peach/) for buttocks; either one followed by [sweat droplets](/emojis/sweat-droplets/) refers to sex or arousal, and the tongue and hot face appear in similar contexts. These are not obscure. Assume any adult recipient knows them, and avoid pairing those emojis by accident in a message about groceries or the weather.
+Some combinations are widely understood as sexual. The [eggplant](/emojis/eggplant/) stands for a penis and the [peach](/emojis/peach/) for buttocks; either one followed by [sweat droplets](/emojis/sweat-droplets/) refers to sex or arousal, and the [tongue](/emojis/tongue/) and [hot face](/emojis/hot-face/) appear in similar contexts. These are not obscure. Assume any adult recipient knows them, and avoid pairing those emojis by accident in a message about groceries or the weather.
+
+### What 🍑🍆💦 means
+
+🍑🍆💦 is the most searched sexual emoji combo, and its meaning is not subtle: peach plus eggplant plus droplets reads as sex, with the droplets standing for bodily fluids. The order rarely matters; 🍆🍑💦 and 💦🍑🍆 mean the same thing. Between partners it is a blunt, half-joking proposition. From a stranger it is an unsolicited sexual message, and most platforms treat it that way in their reporting tools.
+
+Close variants shift the tone rather than the topic:
+
+- **🍆🍑🥵** adds the hot face, so the message is "this is hot" as much as "let's have sex".
+- **🍌🍑** swaps the eggplant for a [banana](/emojis/banana/). It means the same, but it reads as sillier, and people sometimes use it where they expect the eggplant to be filtered.
+- **🍑💦 or 🍆💦** on their own still read as sexual, even without the other half of the pair.
+- **😏🍆 or 😈🍑** add a [smirk](/emojis/smirking-face/) or the [smiling face with horns](/emojis/smiling-face-with-horns/) for a flirty, suggestive tone.
+
+The innocent readings still exist. A peach next to a farmers' market photo is fruit, and 💦 after a workout is sweat. Context decides, but in a one-to-one chat the sexual reading wins by default, so add words if you mean the fruit. Advertisers learned this the hard way, which is why brand accounts rarely put these emojis in a row.
 
 ## Story combos: writing a sentence in pictures
 
