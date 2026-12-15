@@ -220,11 +220,11 @@ const nav = [
         if (!el) return;
         var text = el.getAttribute("data-copy");
         var done = function () {
-          el.classList.add("copied");
           document.getElementById("toast").textContent = el.getAttribute("data-copy-toast") || "Copied " + text;
-          var label = el.querySelector("[data-copy-label]"), old = label && label.textContent;
+          // Every copy control keeps its "Copied" state until the page is reloaded.
+          el.classList.add("copied");
+          var label = el.querySelector("[data-copy-label]");
           if (label) label.textContent = "Copied!";
-          setTimeout(function () { el.classList.remove("copied"); if (label) label.textContent = old; }, 1200);
         };
         var legacy = function () {
           var t = document.createElement("textarea"); t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";

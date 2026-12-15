@@ -97,7 +97,8 @@ code, kbd { font: .9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 .btn:hover { filter: brightness(1.08); }
 .btn:active { transform: scale(.97); }
 .btn.ghost { background: var(--surface); color: var(--ink); border-color: var(--line); }
-.btn.copied { background: var(--ok); color: #fff; }
+.btn.copied { background: var(--ok); color: var(--bg); }
+.chip.copied { background: var(--ok); border-color: var(--ok); color: var(--bg); }
 .chip { display: inline-flex; align-items: center; gap: 6px; padding: .35em .8em; border-radius: 999px; background: var(--surface-2); color: var(--ink); font-size: .9rem; font-weight: 600; text-decoration: none; border: 1px solid transparent; }
 a.chip:hover { border-color: var(--accent); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0 0 1.2em; list-style: none; }
@@ -120,7 +121,8 @@ a.chip:hover { border-color: var(--accent); }
 .tile .label { font-size: .78rem; line-height: 1.25; color: var(--muted); overflow-wrap: anywhere; }
 a.tile .label { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .tile.copied { border-color: var(--ok); }
-.tile.copied::after { content: "Copied"; position: absolute; inset: 0; display: grid; place-items: center; background: var(--ok); color: #fff; font-weight: 700; font-size: .85rem; border-radius: inherit; }
+/* The copied state stays until reload, so it is a corner badge that leaves the emoji visible. */
+.tile.copied::after { content: "Copied"; position: absolute; top: 5px; right: 5px; padding: 1px 7px; border-radius: 999px; background: var(--ok); color: var(--bg); font-weight: 700; font-size: .68rem; line-height: 1.5; }
 .linkcard { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); text-decoration: none; transition: transform .12s, border-color .12s, box-shadow .12s; }
 .linkcard:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: var(--shadow); }
 .linkcard .em { font-size: 2rem; line-height: 1; }
@@ -235,6 +237,8 @@ details.faq .a p:last-child { margin: 0; }
 .copyem { font-size: 1.7rem; line-height: 1; width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); cursor: pointer; transition: transform .1s, border-color .1s; }
 .copyem:hover { transform: translateY(-2px); border-color: var(--accent); }
 .copyem.copied { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 15%, var(--bg)); }
+.copyem.copied, .copytext.copied { position: relative; }
+.copyem.copied::after, .copytext.copied::after { content: "✓"; position: absolute; top: -7px; right: -7px; width: 18px; height: 18px; display: grid; place-items: center; border-radius: 999px; background: var(--ok); color: var(--bg); font: 700 .7rem/1 ui-sans-serif, system-ui, sans-serif; }
 @media (max-width: 400px) {
   .nav a { padding: .4em .4em; font-size: .8rem; }
   .brand img { width: 28px; height: 28px; }
@@ -262,7 +266,7 @@ details.faq .a p:last-child { margin: 0; }
 .share { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 12px 0 0 -6px; }
 .share-btn { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; transition: color .15s, background .15s; }
 .share-btn:hover, .share-btn:focus-visible { color: var(--accent); background: var(--accent-soft); }
-.share-btn.copied { color: var(--ok); }
+.share-btn.copied, .share-btn.copied:hover { color: var(--ok); background: color-mix(in srgb, var(--ok) 15%, transparent); }
 .share-btn svg { width: 16px; height: 16px; }
 .share-btn[hidden] { display: none; }
 .emoji-hero .share { margin-left: -6px; }
