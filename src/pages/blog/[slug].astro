@@ -32,12 +32,13 @@ const schema = [
     ...(d.sources.length ? { citation: d.sources.map((s) => ({ "@type": "CreativeWork", name: s.name, url: s.url })) } : {}) },
 ];
 ---
-<Base title={d.title} description={d.description} path={path} ogType="article" articleSection={d.category} published={published} modified={updated} ogImage={og} ogImageAlt={d.title} keywords={d.keywords} section="blog" schema={schema}
+<Base topAd={false} title={d.title} description={d.description} path={path} ogType="article" articleSection={d.category} published={published} modified={updated} ogImage={og} ogImageAlt={d.title} keywords={d.keywords} section="blog" schema={schema}
   crumbs={[{ name: "Blog", href: "/blog/" }, { name: d.title }]}>
   <article class="wrap">
     <!-- Same layout as every other article: header and body on the left, 300x600 ad pinned on the right. -->
     <div class="layout">
       <div class="main-col">
+        <AdUnit slot="1855640479" name="emoji topo" />
         <header class="article-hero prose">
           <span class="em" aria-hidden="true">{heroChars(d.hero)[0]}</span>
           <p class="eyebrow">{d.category}</p>
@@ -48,7 +49,7 @@ const schema = [
         </header>
         <div class="prose article">
           <Content />
-          <AdUnit slot="3886878228" name="blog after article" />
+          <AdUnit slot="4841071475" name="emoji blog 3" />
           {d.sources.length > 0 && (
             <section class="note" aria-labelledby="sources">
               <h2 id="sources" style="margin-top:0;font-size:1rem">Sources</h2>

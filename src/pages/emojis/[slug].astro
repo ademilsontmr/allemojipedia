@@ -80,12 +80,13 @@ const schema = [
   { "@type": "FAQPage", mainEntity: d.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
 ];
 ---
-<Base title={heading} exactTitle articleSection={cat.name} description={d.description} path={path} ogType="article" published={published} modified={updated} ogImage={og} ogImageAlt={imgAlt} keywords={keywords} section="emojis" schema={schema}
+<Base topAd={false} title={heading} exactTitle articleSection={cat.name} description={d.description} path={path} ogType="article" published={published} modified={updated} ogImage={og} ogImageAlt={imgAlt} keywords={keywords} section="emojis" schema={schema}
   crumbs={[{ name: "Emojis", href: "/emojis/" }, { name: cat.name, href: categoryUrl(cat.slug) }, { name: shortName }]}>
   <article class="wrap">
     <!-- The sidebar starts beside the title, so its 300x600 ad is fully visible on load. -->
     <div class="layout">
       <div class="main-col">
+        <AdUnit slot="1855640479" name="emoji topo" />
         <header class="emoji-hero">
           <div class="glyph em" role="img" aria-label={`${e.name} emoji`}>{char}</div>
           <div>
@@ -102,12 +103,12 @@ const schema = [
 
       <div class="prose">
         <div class="answer"><strong class="k">Quick answer</strong><p>{d.summary}</p></div>
-        <AdUnit slot="3886878228" name="emoji Quick answer" />
+        <AdUnit slot="3228606909" name="emoji 1 bloco abaixo de QUICK ANSWER" />
 
         <h2 id="meaning">What does the {char} {headName} emoji mean?</h2>
         {d.meaning.map((p) => <p>{p}</p>)}
 
-        <AdUnit slot="6561530067" name="emoji meaning by context" />
+        <AdUnit slot="9773658945" name="emoji inter 2" />
         <h2 id="contexts">{HeadName} emoji {char} meaning by context</h2>
         {d.contexts.map((c) => (<><h3>{c.label}</h3><p>{c.body}</p></>))}
 
@@ -116,6 +117,7 @@ const schema = [
           {d.examples.map((x) => <li><span class="bubble">{x.text}</span><span class="why">{x.meaning}</span></li>)}
         </ul>
 
+        <AdUnit slot="6550252311" name="emoji inter 3" />
         <h2 id="combos">Common {char} emoji combos</h2>
         <div class="table-scroll">
           <table>

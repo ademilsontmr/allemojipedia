@@ -40,12 +40,13 @@ const schema = [
   { "@type": "FAQPage", mainEntity: d.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
 ];
 ---
-<Base title={d.title} description={d.description} path={path} ogType="article" articleSection={d.category} published={published} modified={updated} ogImage={og} ogImageAlt={d.title} keywords={d.keywords} section="blog" schema={schema}
+<Base topAd={false} title={d.title} description={d.description} path={path} ogType="article" articleSection={d.category} published={published} modified={updated} ogImage={og} ogImageAlt={d.title} keywords={d.keywords} section="blog" schema={schema}
   crumbs={[{ name: "Blog", href: "/blog/" }, { name: d.title }]}>
   <article class="wrap">
     <!-- The sidebar starts beside the title, so its 300x600 ad is fully visible on load. -->
     <div class="layout">
       <div class="main-col">
+        <AdUnit slot="1855640479" name="emoji topo" />
         <header class="article-hero prose">
           <span class="em" aria-hidden="true">{d.heroEmoji}</span>
           <p class="eyebrow">{d.category}</p>
@@ -75,6 +76,7 @@ const schema = [
           <ul>{d.keyTakeaways.map((t) => <li>{t}</li>)}</ul>
         </div>
         <Content />
+        <AdUnit slot="4841071475" name="emoji blog 3" />
         <h2 id="faq">Frequently asked questions</h2>
         <Faq faqs={d.faqs} />
       </div>

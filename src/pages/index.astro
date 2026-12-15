@@ -2,6 +2,7 @@
 import Base from "@/layouts/Base.astro";
 import EmojiTile from "@/components/EmojiTile.astro";
 import ArticleCard from "@/components/ArticleCard.astro";
+import AdUnit from "@/components/AdUnit.astro";
 import { allArticles } from "@/lib/blog";
 import { getCollection } from "astro:content";
 import { SITE } from "@/lib/site";
@@ -35,6 +36,7 @@ const title = `${SITE.name}: Emoji Meanings, Explained Properly`;
       </form>
       <p class="muted" style="margin-top:14px">Got an emoji you can't read? <a href="/what-does-this-emoji-mean/">Paste it into the emoji meaning finder</a>.</p>
     </section>
+    <AdUnit slot="5280055175" name="emoji home" />
 
     {popular.length > 0 && (
       <section aria-labelledby="popular">

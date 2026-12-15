@@ -2,6 +2,7 @@
 import "@/styles/global.css";
 import { SITE, abs } from "@/lib/site";
 import { categories, categoryUrl } from "@/lib/emoji";
+import AdUnit from "@/components/AdUnit.astro";
 
 interface Crumb { name: string; href?: string }
 interface Props {
@@ -12,6 +13,8 @@ interface Props {
   schema?: Record<string, unknown>[];
   ogType?: "website" | "article";
   noindex?: boolean;
+  /** Pages with a sidebar place the top banner in their text column instead (see emojis and blog articles). */
+  topAd?: boolean;
   published?: string;
   ogImage?: string;
   /** First item is the page's unique primary keyword. */
@@ -29,7 +32,7 @@ interface Props {
   prev?: string;
   next?: string;
 }
-const { title, description, path, crumbs = [], schema = [], ogType = "website", noindex = false, section, published, modified, ogImage = SITE.ogImage, ogImageAlt = ogImage === SITE.ogImage ? `${SITE.name}: ${SITE.tagline}` : undefined, keywords = [], pageType = "WebPage", exactTitle = false, articleSection, prev, next } = Astro.props;
+const { title, description, path, crumbs = [], schema = [], ogType = "website", noindex = false, topAd = true, section, published, modified, ogImage = SITE.ogImage, ogImageAlt = ogImage === SITE.ogImage ? `${SITE.name}: ${SITE.tagline}` : undefined, keywords = [], pageType = "WebPage", exactTitle = false, articleSection, prev, next } = Astro.props;
 const canonical = abs(path);
 // Long titles already fill the search snippet; only short ones get the brand suffix.
 const fullTitle = exactTitle || path === "/" || [...title].length > 46 ? title : `${title} | ${SITE.name}`;
@@ -155,7 +158,10 @@ const nav = [
         <ol>{trail.map((c, i) => <li>{c.href && i < trail.length - 1 ? <a href={c.href}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>)}</ol>
       </nav>
     )}
+    {topAd && trail.length > 0 && !noindex && <div class="wrap ad-top"><AdUnit slot="1855640479" name="emoji topo" /></div>}
     <main id="main"><slot /></main>
+    {/* No ads on pages without publisher content (404, empty search), per AdSense policy. */}
+    {!noindex && <div class="wrap ad-footer"><AdUnit slot="2311624408" name="emoji footer" /></div>}
     <footer class="site-footer">
       <div class="wrap">
         <div class="footer-grid">
