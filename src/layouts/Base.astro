@@ -132,6 +132,8 @@ const nav = [
         }
       })();
     </script>
+    <!-- AdSense loads with the page (async, so it never blocks rendering). -->
+    <script async is:inline src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -226,20 +228,6 @@ const nav = [
         if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, legacy);
         else legacy();
       });
-    </script>
-    <script is:inline define:vars={{ client: SITE.adsenseClient }}>
-      // Ads load after the page is interactive so they never block content.
-      (function () {
-        var loaded = false;
-        function load() {
-          if (loaded) return; loaded = true;
-          var s = document.createElement("script"); s.async = true; s.crossOrigin = "anonymous";
-          s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + client;
-          document.head.appendChild(s);
-        }
-        ["scroll", "pointerdown", "keydown", "touchstart"].forEach(function (ev) { addEventListener(ev, load, { once: true, passive: true }); });
-        addEventListener("load", function () { setTimeout(load, 4000); });
-      })();
     </script>
   </body>
 </html>

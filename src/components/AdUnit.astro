@@ -1,5 +1,5 @@
 ---
-// One AdSense display unit. The adsbygoogle.js loader is added once, lazily, by Base.astro;
+// One AdSense display unit. The adsbygoogle.js loader is added once, in the head, by Base.astro;
 // pushing here only queues the slot, so it fills as soon as the loader arrives.
 import { SITE } from "@/lib/site";
 interface Props { slot: string; name: string; variant?: "sidebar" | "inline" }
