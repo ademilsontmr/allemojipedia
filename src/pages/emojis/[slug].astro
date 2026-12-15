@@ -3,7 +3,8 @@ import Base from "@/layouts/Base.astro";
 import EmojiTile from "@/components/EmojiTile.astro";
 import Faq from "@/components/Faq.astro";
 import AdUnit from "@/components/AdUnit.astro";
-import GuideCard from "@/components/GuideCard.astro";
+import ArticleCard from "@/components/ArticleCard.astro";
+import { guideArticle } from "@/lib/blog";
 import { getCollection } from "astro:content";
 import { SITE, abs, fmtDate, reviewDate } from "@/lib/site";
 import { hasTwemoji, emojiImagePath, ogPath, TWEMOJI_LICENSE } from "@/lib/twemoji.mjs";
@@ -30,6 +31,17 @@ const imgAlt = `${e.name} emoji ${char}`;
 // the Unicode name ("Cloud With Rain"); the Unicode name is kept as a secondary keyword.
 const titleName = (d.title.match(/^(.*?)\s+Emoji\b/)?.[1] ?? shortName).replace(/[^\p{L}\p{N}\s'’&.-]/gu, "").trim() || shortName;
 const kwName = titleName.toLowerCase();
+// Name used inside headings: the searched name, lowercase mid-sentence ("skull emoji"), except the
+// country and region in a flag, which stays a proper noun ("Israel flag emoji").
+const properNoun = e.subgroup === "country-flag" || e.subgroup === "subdivision-flag";
+const KEEP_CASE: Record<string, string> = Object.fromEntries(
+  ["American", "Aquarius", "Aries", "Cancer", "Capricorn", "Christmas", "Claus", "David", "French", "Gemini", "Latin", "Leo",
+    "Libra", "OK", "Orthodox", "Pisces", "Sagittarius", "Santa", "Scorpio", "SOS", "Taurus", "T-Rex", "Virgo", "Vulcan", "ROFL"]
+    .map((w) => [w.toLowerCase(), w]));
+const headName = properNoun ? titleName.replace(/\s+Flag$/i, " flag") : kwName.split(" ").map((w) => KEEP_CASE[w] ?? w).join(" ");
+// "Flag: Finland" reads as "Finland flag" in running text and headings.
+const nameOf = (x: { name: string }) => (x.name.startsWith("Flag: ") ? `${x.name.slice(6)} flag` : x.name);
+const HeadName = headName.charAt(0).toUpperCase() + headName.slice(1);
 // The <title>, og:title, JSON-LD headline and H1 are the same text: the page's own written title
 // (validated to contain the name, "Emoji" and the character), not a shared template.
 const heading = d.title;
@@ -42,7 +54,7 @@ const confused = d.confusedWith.map((c) => ({ ...c, emoji: getEmoji(c.slug) })).
 const related = d.related.map((s) => getEmoji(s)).filter((x): x is NonNullable<typeof x> => !!x && x.slug !== e.slug);
 const shown = new Set([e.slug, ...related.map((r) => r.slug)]);
 const siblings = emojis.filter((x) => x.subgroup === e.subgroup && pages.has(x.slug) && !shown.has(x.slug)).slice(0, 10);
-const guides = (await getCollection("guides")).filter((g) => (g.body ?? "").includes(`(${path})`)).slice(0, 3);
+const guides = (await getCollection("guides")).filter((g) => (g.body ?? "").includes(`(${path})`)).slice(0, 3).map(guideArticle);
 
 const shortcodes = [...new Set(Object.values(e.shortcodes as Record<string, string>))].map((s) => `:${s}:`);
 const tech = [
@@ -99,11 +111,11 @@ const schema = [
         <div class="answer"><strong class="k">Quick answer</strong><p>{d.summary}</p></div>
         <AdUnit slot="3886878228" name="emoji Quick answer" />
 
-        <h2 id="meaning">What does the {char} {shortName.toLowerCase()} emoji mean?</h2>
+        <h2 id="meaning">What does the {char} {headName} emoji mean?</h2>
         {d.meaning.map((p) => <p>{p}</p>)}
 
         <AdUnit slot="6561530067" name="emoji meaning by context" />
-        <h2 id="contexts">{char} meaning by context</h2>
+        <h2 id="contexts">{HeadName} emoji {char} meaning by context</h2>
         {d.contexts.map((c) => (<><h3>{c.label}</h3><p>{c.body}</p></>))}
 
         <h2 id="examples">Examples of {char} in real messages</h2>
@@ -123,12 +135,15 @@ const schema = [
 
         {confused.length > 0 && (
           <>
-            <h2 id="versus">{char} vs similar emojis</h2>
+            <h2 id="versus">{HeadName} emoji {char} vs similar emojis</h2>
             <ul class="versus">
               {confused.map((c) => (
                 <li>
                   <span class="pair" aria-hidden="true">{char} vs {c.emoji!.emoji}</span>
-                  <p><strong>{pages.has(c.slug) ? <a href={emojiUrl(c.slug)}>{c.emoji!.name}</a> : c.emoji!.name}:</strong> {c.difference}</p>
+                  <div>
+                    <h3><span class="sr-only">{char} vs {c.emoji!.emoji} </span>{pages.has(c.slug) ? <a href={emojiUrl(c.slug)}>{nameOf(c.emoji!)}</a> : nameOf(c.emoji!)}</h3>
+                    <p>{c.difference}</p>
+                  </div>
                 </li>
               ))}
             </ul>
@@ -150,7 +165,7 @@ const schema = [
 
         <h2 id="copy">Copy and paste {char}, codes and shortcodes</h2>
         <p>Tap the button to copy {char} to your clipboard, then paste it into any app. Developers can use the code points and escapes below.</p>
-        <p><button class="btn" type="button" data-copy={char}><span class="em" aria-hidden="true">{char}</span><span data-copy-label>Copy {shortName.toLowerCase()} emoji</span></button></p>
+        <p><button class="btn" type="button" data-copy={char}><span class="em" aria-hidden="true">{char}</span><span data-copy-label>Copy {headName} emoji</span></button></p>
         {e.skins.length > 0 && (
           <>
             <h3>Skin tone{e.skins.length > 5 ? " and other" : ""} variants</h3>
@@ -170,7 +185,7 @@ const schema = [
           </table>
         </div>
 
-        <h2 id="faq">{shortName} emoji FAQ</h2>
+        <h2 id="faq">{HeadName} emoji FAQ</h2>
         <Faq faqs={d.faqs} />
         <p class="note">Got a message with an emoji you can't read? Paste the whole thing into the <a href="/what-does-this-emoji-mean/">emoji meaning finder</a> and it explains every emoji in it.</p>
       </div>
@@ -204,8 +219,8 @@ const schema = [
 
     {guides.length > 0 && (
       <section aria-labelledby="guides-h">
-        <h2 id="guides-h">Guides that mention {char}</h2>
-        <ul class="grid cols-wide">{guides.map((g) => <li><GuideCard guide={g} /></li>)}</ul>
+        <h2 id="guides-h">Articles that mention {char}</h2>
+        <ul class="grid cols-3">{guides.map((a) => <li><ArticleCard article={a} /></li>)}</ul>
       </section>
     )}
   </article>

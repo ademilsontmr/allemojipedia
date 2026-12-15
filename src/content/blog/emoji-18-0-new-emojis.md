@@ -62,9 +62,9 @@ Approval by Unicode is only the first step. Each platform then has to draw its o
 
 - **Phones and computers** get new emojis through an operating system update, not through a keyboard app or an app update.
 - **Messaging apps that use their own emoji artwork** can show new designs on their own schedule, but the person you are messaging still needs a device that knows the character.
-- **Older devices** that stop receiving updates never gain the new emojis. Our guide to [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) explains what the other person sees.
+- **Older devices** that stop receiving updates never gain the new emojis. Our guide to [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) explains what the other person sees.
 
-If you want the background on how a proposal becomes an emoji, including what those L2 proposal numbers mean, read [how new emojis get approved](/guides/how-new-emojis-get-approved/). The emojis that reached phones this year came from the previous release; they are covered in [new emojis in 2026](/guides/new-emojis-2026/).
+If you want the background on how a proposal becomes an emoji, including what those L2 proposal numbers mean, read [how new emojis get approved](/blog/how-new-emojis-get-approved/). The emojis that reached phones this year came from the previous release; they are covered in [new emojis in 2026](/blog/new-emojis-2026/).
 
 ## What happens next
 

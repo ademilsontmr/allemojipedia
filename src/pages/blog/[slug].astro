@@ -1,10 +1,10 @@
 ---
 import Base from "@/layouts/Base.astro";
-import PostCard from "@/components/PostCard.astro";
+import ArticleCard from "@/components/ArticleCard.astro";
 import AdUnit from "@/components/AdUnit.astro";
 import { render } from "astro:content";
 import { SITE, abs, fmtDate } from "@/lib/site";
-import { allPosts, postUrl, iso, readMinutes, heroChars } from "@/lib/blog";
+import { allPosts, allArticles, postUrl, iso, readMinutes, heroChars } from "@/lib/blog";
 import { TWEMOJI_LICENSE } from "@/lib/twemoji.mjs";
 
 export async function getStaticPaths() {
@@ -14,13 +14,14 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const d = post.data;
 const { Content } = await render(post);
-const posts = await allPosts();
 const path = postUrl(post);
 const published = iso(d.pubDate);
 const updated = iso(d.updatedDate ?? d.pubDate);
 const og = `/og/blog/${post.id}.png`;
-let related = d.related.map((s) => posts.find((p) => p.id === s)).filter((p): p is NonNullable<typeof p> => !!p);
-if (related.length < 2) related = [...related, ...posts.filter((p) => p.id !== post.id && !related.includes(p))].slice(0, 2);
+// Related: the articles this post names first, then the newest other articles, three in all.
+const articles = await allArticles();
+const named = d.related.map((s) => articles.find((a) => a.id === s)).filter((a): a is NonNullable<typeof a> => !!a);
+const related = [...named, ...articles.filter((a) => a.id !== post.id && !named.includes(a))].slice(0, 3);
 const schema = [
   { "@type": "BlogPosting", "@id": abs(path) + "#article", headline: d.title, description: d.description, inLanguage: "en",
     datePublished: published, dateModified: updated, articleSection: d.category, mainEntityOfPage: abs(path),
@@ -51,9 +52,9 @@ const schema = [
       )}
     </div>
     {related.length > 0 && (
-      <section aria-labelledby="more-news">
-        <h2 id="more-news">More emoji news</h2>
-        <ul class="post-grid">{related.map((p) => <li><PostCard post={p} headingLevel="h3" /></li>)}</ul>
+      <section aria-labelledby="related">
+        <h2 id="related">Keep reading</h2>
+        <ul class="grid cols-3">{related.map((a) => <li><ArticleCard article={a} /></li>)}</ul>
       </section>
     )}
   </article>

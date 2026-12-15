@@ -3,7 +3,7 @@ import { getCollection } from "astro:content";
 import { SITE, abs, reviewDate } from "@/lib/site";
 import { emojiPages, categories, emojiUrl, categoryUrl, getEmoji, getEmojiByChar } from "@/lib/emoji";
 import { hasTwemoji, emojiImagePath, ogPath } from "@/lib/twemoji.mjs";
-import { allPosts, postUrl } from "@/lib/blog";
+import { allPosts, postUrl, allArticles, blogPageUrl, PER_PAGE } from "@/lib/blog";
 
 // One flat sitemap. lastmod is the real content date of each page, never the build date.
 export const GET: APIRoute = async () => {
@@ -16,16 +16,19 @@ export const GET: APIRoute = async () => {
   const emojiDates = [...pages.values()].map((e) => reviewDate(e.data));
   const guideDates = guides.map((g) => iso(g.data.updatedDate ?? g.data.pubDate));
   const latest = (dates: string[]) => dates.reduce((a, b) => (a > b ? a : b), SITE.launched);
+  const articles = await allArticles();
+  const blogPages = Array.from({ length: Math.max(0, Math.ceil(articles.length / PER_PAGE) - 1) }, (_, i) => iso(articles[(i + 1) * PER_PAGE].pubDate));
   const urls: [string, string][] = [
     ["/", latest([...emojiDates, ...guideDates])],
     ["/emojis/", latest(emojiDates)],
     ["/categories/", SITE.launched],
     ...categories.map((c): [string, string] => [categoryUrl(c.slug), latest([...pages.values()].filter((e) => getEmoji(e.data.slug)?.category === c.slug).map((e) => reviewDate(e.data)))]),
     ...[...pages.values()].map((e): [string, string] => [emojiUrl(e.data.slug), reviewDate(e.data)]),
-    ["/guides/", latest(guideDates)],
-    ...(posts.length ? [["/blog/", latest(postDates)] as [string, string]] : []),
+    ["/blog/", latest([...postDates, ...guideDates])],
+    // Later pages of the article list, dated by the newest article each one shows.
+    ...blogPages.map((d, i): [string, string] => [blogPageUrl(i + 2), d]),
     ...posts.map((p): [string, string] => [postUrl(p), iso(p.data.updatedDate ?? p.data.pubDate)]),
-    ...guides.map((g): [string, string] => [`/guides/${g.id}/`, iso(g.data.updatedDate ?? g.data.pubDate)]),
+    ...guides.map((g): [string, string] => [`/blog/${g.id}/`, iso(g.data.updatedDate ?? g.data.pubDate)]),
     ["/what-does-this-emoji-mean/", "2026-11-24"],
     ...symbolSets.map((x): [string, string] => [`/${x.id}/`, x.data.updated ?? x.data.published]),
     ["/emoji-copy-and-paste/", SITE.launched],
@@ -39,7 +42,7 @@ export const GET: APIRoute = async () => {
   // image build (scripts/build-images.mjs) really writes are listed.
   const images = new Map<string, string[]>();
   for (const e of pages.values()) { const x = getEmoji(e.data.slug); if (x && hasTwemoji(x.hex)) images.set(emojiUrl(x.slug), [ogPath("emojis", x.slug), emojiImagePath(x.slug)]); }
-  for (const g of guides) { const h = getEmojiByChar(g.data.heroEmoji); if (h && hasTwemoji(h.hex)) images.set(`/guides/${g.id}/`, [ogPath("guides", g.id)]); }
+  for (const g of guides) { const h = getEmojiByChar(g.data.heroEmoji); if (h && hasTwemoji(h.hex)) images.set(`/blog/${g.id}/`, [ogPath("blog", g.id)]); }
   for (const p of posts) images.set(postUrl(p), [`/og/blog/${p.id}.png`]);
   images.set("/what-does-this-emoji-mean/", ["/og/pages/what-does-this-emoji-mean.png"]);
   const imgXml = (p: string) => (images.get(p) ?? []).map((i) => `<image:image><image:loc>${abs(i)}</image:loc></image:image>`).join("");

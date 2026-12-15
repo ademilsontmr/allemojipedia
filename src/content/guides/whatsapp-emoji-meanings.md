@@ -39,13 +39,13 @@ This guide covers how emojis and reactions work in the app, how they look on dif
 
 Three practical facts explain most of what people notice.
 
-**WhatsApp has its own emoji artwork on Android and the web.** Most Android apps show the emoji font that comes with the phone, which means Google's designs on a Pixel and Samsung's on a Galaxy. WhatsApp draws its own set instead, so emojis in WhatsApp look the same on any Android phone and on WhatsApp Web. On iPhone, WhatsApp uses Apple's emoji designs. The characters underneath are identical, which is why messages never break between the two, but the drawings differ in small ways: the tilt of a smile, the shade of a heart, the look of a [face with rolling eyes](/emojis/face-with-rolling-eyes/). For the wider picture, see [iPhone vs. Android emojis](/guides/iphone-vs-android-emojis/).
+**WhatsApp has its own emoji artwork on Android and the web.** Most Android apps show the emoji font that comes with the phone, which means Google's designs on a Pixel and Samsung's on a Galaxy. WhatsApp draws its own set instead, so emojis in WhatsApp look the same on any Android phone and on WhatsApp Web. On iPhone, WhatsApp uses Apple's emoji designs. The characters underneath are identical, which is why messages never break between the two, but the drawings differ in small ways: the tilt of a smile, the shade of a heart, the look of a [face with rolling eyes](/emojis/face-with-rolling-eyes/). For the wider picture, see [iPhone vs. Android emojis](/blog/iphone-vs-android-emojis/).
 
-**New emojis arrive on a delay.** After the Unicode Consortium approves new emojis, each company has to draw and ship them. If a friend sends an emoji your version of WhatsApp or your phone does not yet support, you may see an empty box or a question mark. Updating the app (and, on iPhone, the operating system) normally fixes it. [Why emojis show as boxes](/guides/why-emojis-show-as-boxes/) explains the causes.
+**New emojis arrive on a delay.** After the Unicode Consortium approves new emojis, each company has to draw and ship them. If a friend sends an emoji your version of WhatsApp or your phone does not yet support, you may see an empty box or a question mark. Updating the app (and, on iPhone, the operating system) normally fixes it. [Why emojis show as boxes](/blog/why-emojis-show-as-boxes/) explains the causes.
 
 **Emoji-only messages are shown larger.** A message with only one or a few emojis and no text is displayed at a bigger size. Some emojis also animate when sent alone. The [red heart](/emojis/red-heart/) is the familiar case: sent by itself, it appears large and pulses. Which emojis animate has varied between app versions, so do not be surprised if a friend's phone shows something different from yours.
 
-To type them, use the emoji button next to the message box, where there is a search field and a row of recently used emojis. Pressing and holding a hand or person emoji opens the skin-tone options, described in [emoji skin tones explained](/guides/emoji-skin-tones-explained/). On WhatsApp Web and Desktop you can also type a colon followed by the start of an emoji's name, such as `:smile`, to pull up matching suggestions.
+To type them, use the emoji button next to the message box, where there is a search field and a row of recently used emojis. Pressing and holding a hand or person emoji opens the skin-tone options, described in [emoji skin tones explained](/blog/emoji-skin-tones-explained/). On WhatsApp Web and Desktop you can also type a colon followed by the start of an emoji's name, such as `:smile`, to pull up matching suggestions.
 
 ## Reactions: how they work and what they signal
 
@@ -88,7 +88,7 @@ The family group is WhatsApp's signature setting, and it has recognizable conven
 
 **Flowers and suns.** "Good morning" messages decorated with a [rose](/emojis/rose/), a [sunflower](/emojis/sunflower/), a [hibiscus](/emojis/hibiscus/), or a [sun with face](/emojis/sun-with-face/) are a daily ritual in many families, particularly in South Asia, Latin America, and parts of Africa and southern Europe. They carry no hidden meaning. They are a way of saying "thinking of you," and a heart or folded-hands reaction is a kind response.
 
-**The thumbs up.** From a parent it means yes, I read it, or good. It is not coldness. The generational dispute over this emoji is covered in the [passive-aggressive emojis guide](/guides/passive-aggressive-emojis/).
+**The thumbs up.** From a parent it means yes, I read it, or good. It is not coldness. The generational dispute over this emoji is covered in the [passive-aggressive emojis guide](/blog/passive-aggressive-emojis/).
 
 **Rows of the same emoji.** "Happy birthday 🎂🎂🎂🎉🎉🎉❤️❤️" is enthusiasm, measured in repetition.
 
@@ -105,15 +105,15 @@ Slang that works in a friend chat can go badly wrong with relatives:
 - Using 😂 on a message that was meant seriously. Because reactions are visible to all, the whole family sees it.
 - Sending the [upside-down face](/emojis/upside-down-face/) as irony to someone who takes it as a playful smile.
 
-The fix is simple: in mixed-age groups, use emojis that mean what they show. If you want the background on why the meanings split, see [Gen Z emoji slang](/guides/gen-z-emoji-slang/) and [laughing and crying emojis](/guides/laughing-and-crying-emojis/).
+The fix is simple: in mixed-age groups, use emojis that mean what they show. If you want the background on why the meanings split, see [Gen Z emoji slang](/blog/gen-z-emoji-slang/) and [laughing and crying emojis](/blog/laughing-and-crying-emojis/).
 
 ## Friends, partners, and one-to-one chats
 
-In private chats the general rules of texting apply, and the [emoji meanings in texting guide](/guides/emoji-meanings-in-texting/) covers them in depth. A few points are specific to how WhatsApp works.
+In private chats the general rules of texting apply, and the [emoji meanings in texting guide](/blog/emoji-meanings-in-texting/) covers them in depth. A few points are specific to how WhatsApp works.
 
 **Reactions versus replies.** In a one-to-one chat, reacting to a message instead of answering it can end the exchange. A heart reaction on "Had such a good time tonight" is warm but closes the topic; a written reply keeps the conversation going. If you are interested in someone, reply.
 
-**Hearts.** Because a lone red heart is displayed large and animated, it feels like a bigger gesture on WhatsApp than on other apps. Friends often prefer other colors for platonic affection; the differences are laid out in [heart emoji colors and meanings](/guides/heart-emoji-colors-meaning/).
+**Hearts.** Because a lone red heart is displayed large and animated, it feels like a bigger gesture on WhatsApp than on other apps. Friends often prefer other colors for platonic affection; the differences are laid out in [heart emoji colors and meanings](/blog/heart-emoji-colors-meaning/).
 
 **Voice notes and emojis.** WhatsApp users send a lot of voice messages. A common pattern is a voice note followed by a single emoji that sets its mood, such as 😂 or 🙈, so the listener knows what to expect before pressing play.
 
@@ -145,7 +145,7 @@ WhatsApp is used heavily across India, Brazil, much of Latin America, Europe, Af
 - **🤙** The [call me hand](/emojis/call-me-hand/) often means "hang loose" or "all good" rather than "phone me," notably in Brazil and Hawaii.
 - **😂** Laughter is also typed out differently, as "kkkk" in Brazil, "jajaja" in Spanish, and "555" in Thailand, sometimes alongside the emoji and sometimes instead of it.
 
-[Emojis across cultures](/guides/emojis-across-cultures/) and the [hand gesture guide](/guides/hand-gesture-emojis-meaning/) go further. When chatting across borders, faces and hearts are safer than hand signs.
+[Emojis across cultures](/blog/emojis-across-cultures/) and the [hand gesture guide](/blog/hand-gesture-emojis-meaning/) go further. When chatting across borders, faces and hearts are safer than hand signs.
 
 ## Stickers, avatars, and other things that are not emojis
 
@@ -155,7 +155,7 @@ WhatsApp offers several features that look like emojis but behave differently:
 - **Avatars** are personalized cartoon stickers of yourself, where the feature is available.
 - **GIFs** are short looping clips searched from inside the app.
 
-Only true emojis are text characters. That matters for accessibility, because a screen reader can announce an emoji by its name but may have little or nothing to say about a sticker. If someone in your group uses assistive technology, an emoji with words is the most inclusive choice; the [emoji accessibility guide](/guides/emoji-accessibility-screen-readers/) has the details.
+Only true emojis are text characters. That matters for accessibility, because a screen reader can announce an emoji by its name but may have little or nothing to say about a sticker. If someone in your group uses assistive technology, an emoji with words is the most inclusive choice; the [emoji accessibility guide](/blog/emoji-accessibility-screen-readers/) has the details.
 
 ## A quick guide to choosing the right emoji for the chat
 

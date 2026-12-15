@@ -1,0 +1,11 @@
+---
+// /blog/page/2/ onwards; page 1 is /blog/ itself, so /blog/page/1/ is never built.
+import BlogList from "@/components/BlogList.astro";
+import { allArticles, PER_PAGE } from "@/lib/blog";
+export async function getStaticPaths() {
+  const pages = Math.ceil((await allArticles()).length / PER_PAGE);
+  return Array.from({ length: Math.max(0, pages - 1) }, (_, i) => ({ params: { page: String(i + 2) } }));
+}
+const page = Number(Astro.params.page);
+---
+<BlogList page={page} />

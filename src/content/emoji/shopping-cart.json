@@ -1,0 +1,59 @@
+{
+  "slug": "shopping-cart",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "title": "Shopping Cart Emoji 🛒 Meaning: Groceries and Add to Cart",
+  "description": "The 🛒 shopping cart emoji means grocery runs, online shopping, “add to cart” impulse buys and big sales. See examples, combos and how it differs from 🛍️ and 🧺.",
+  "summary": "🛒 is a supermarket shopping cart, the kind with a wire basket and wheels. It covers grocery trips, store runs and especially online shopping, where “add to cart” has become its own phrase. It also marks sales, wish lists and the guilty thrill of an impulse purchase.",
+  "meaning": [
+    "Grocery shopping is where it began. A list in the family chat, “heading to the store, need anything? 🛒,” or a weekly meal-prep run all fit the picture of pushing a cart down the aisles. It is practical and unglamorous, closer to errands than to retail therapy. Big warehouse-store trips and the annual holiday food shop get a 🛒 too, sometimes with a groan.",
+    "Online shopping gave it a second life. Nearly every store website uses a cart icon for the checkout basket, so 🛒 now stands for “added to cart” as much as for physical shopping. People post links with “in my cart 🛒,” announce they have “carted” concert merch, or confess that their cart is full but they have not checked out yet. That limbo between wanting and buying is a big part of its humor.",
+    "Sales events push it into overdrive. Black Friday, Cyber Monday, back-to-school deals and limited product drops fill feeds with 🛒 posts about deals, restocks and sold-out items. Brands use it to say “shop now,” and fans use it to brag that they got the item before it vanished. Paired with 💸 it becomes a joke about watching money disappear, and with 🔥 it flags a deal too good to skip.",
+    "There is also a small piece of internet folk ethics attached to it: shopping cart theory, the idea that whether someone returns a cart to its corral reveals their character. Threads debating it often lean on 🛒. Beyond that, the emoji has no real slang meaning. A recipient can take it at face value as shopping, buying or carting something away."
+  ],
+  "contexts": [
+    {
+      "label": "In texting",
+      "body": "Households use it to coordinate grocery runs: shared lists, “I'm at the store” check-ins and last-minute requests for milk or eggs. A friend who spots a deal or wants to share a product link sends it too. Couples split errands with it. Being so practical, it carries no hidden subtext beyond shopping."
+    },
+    {
+      "label": "In online shopping",
+      "body": "“Added to cart” posts, wish lists, sale alerts and haul previews all use 🛒. Influencers and stores attach it to product links and launch announcements. Shoppers use it to share impulse buys or to admit a cart full of things they will probably never purchase. It often appears with 💳 or 💸 when the bill arrives."
+    },
+    {
+      "label": "On holidays",
+      "body": "Before Thanksgiving, Christmas and other big gatherings, 🛒 marks the major grocery haul and the crowded store. During holiday sales it signals deals and gift shopping. People also use it to complain about long checkout lines and empty shelves, or to celebrate getting everything on the list in one trip."
+    }
+  ],
+  "examples": [
+    { "text": "Going to the store after work 🛒 text me if we need anything", "meaning": "An offer to pick up groceries or household items for someone." },
+    { "text": "It's been in my cart for three weeks, I'm finally doing it 🛒", "meaning": "About to finally buy something after weeks of hesitating with it in the cart." },
+    { "text": "Sale ends tonight 🛒🔥", "meaning": "Urging followers or friends to shop a deal before it expires at midnight." },
+    { "text": "Went in for bread, left with a full cart 🛒😅", "meaning": "Laughing at an unplanned shopping trip that turned out much bigger than intended." },
+    { "text": "Returning your cart is the bare minimum 🛒", "meaning": "A comment on shopping cart etiquette, in the spirit of shopping cart theory." },
+    { "text": "Carted the tickets!! 🛒🎟️", "meaning": "The sender managed to add sought-after tickets to their online cart." }
+  ],
+  "combos": [
+    { "combo": "🛒💸", "meaning": "Spending too much money while shopping, and watching the total climb at checkout." },
+    { "combo": "🛒🥕", "meaning": "A grocery run for fresh food and produce, often for meal prep or healthy eating." },
+    { "combo": "🛒💳", "meaning": "Checking out and paying, often for an online order that has been sitting in the cart." },
+    { "combo": "🛒🛍️", "meaning": "A full shopping day, from the weekly groceries to clothes and gifts at the mall." }
+  ],
+  "confusedWith": [
+    { "slug": "shopping-bags", "difference": "🛍️ shows retail shopping bags with handles and leans toward clothes, gifts and shopping for fun. 🛒 is the supermarket cart and online checkout basket, so it suits groceries, errands and adding items to an online order." },
+    { "slug": "basket", "difference": "🧺 is a woven basket, used for laundry, picnics and crafts. It is not a store basket. For shopping trips, groceries or online carts, 🛒 is the one people recognize." }
+  ],
+  "avoid": [
+    "Never stretch it to mean a car or a ride; the wheels belong to a shopping cart.",
+    "Money-tight conversations are a bad fit, since it can read as encouragement to spend.",
+    "Hold off in posts about gifts and fashion hauls if you mean shopping bags, which 🛍️ shows better."
+  ],
+  "design": "A metal shopping cart seen from the side, with a wire or grid-patterned basket, a push handle at the back and small wheels underneath. Nearly every platform shows it empty, in silver or gray, though some add color to the handle or frame. The shape resembles the cart icon used on shopping websites, which helps it work for online orders. It was added in 2016, in Emoji 3.0.",
+  "faqs": [
+    { "q": "What does 🛒 mean in a text?", "a": "Usually that someone is grocery shopping, heading to a store or buying something online. Sometimes it means “add to cart,” pointing to a product they want, or announce a deal worth grabbing." },
+    { "q": "What does “carted” mean with 🛒?", "a": "To cart something is to add it to an online shopping cart, often for limited items like tickets or sneakers. Someone who says they carted it has it in their basket but may not have paid yet." },
+    { "q": "Should I use 🛒 or 🛍️?", "a": "🛒 is a supermarket cart and the online checkout basket, used for groceries and orders. 🛍️ shows shopping bags and leans toward clothes, gifts and recreational shopping at a mall." },
+    { "q": "Is 🛒 an old emoji?", "a": "🛒 arrived in 2016, as part of Emoji 3.0, which makes it newer than 🛍️ shopping bags, added in 2014. Designs show a similar silver wire cart on most platforms." }
+  ],
+  "related": ["shopping-bags", "money-with-wings", "credit-card", "money-bag", "carrot", "red-apple"]
+}

@@ -1,0 +1,15 @@
+---
+import { fmtDate } from "@/lib/site";
+import { iso, type Article } from "@/lib/blog";
+// Card titles are headings only where the card is the page's main content (the blog list). In
+// "related" blocks they are plain text, so other articles' titles do not crowd this page's outline.
+interface Props { article: Article; headingLevel?: "h2" | "h3" | "none" }
+const { article: a, headingLevel = "none" } = Astro.props;
+const H = headingLevel === "none" ? "strong" : headingLevel;
+---
+<a class="linkcard" href={a.url}>
+  <span class="em" aria-hidden="true">{a.hero}</span>
+  <H class="lc-title">{a.title}</H>
+  <span class="desc">{a.excerpt}</span>
+  <span class="meta">{a.category} · <time datetime={iso(a.pubDate)}>{fmtDate(a.pubDate)}</time> · {a.minutes} min read</span>
+</a>

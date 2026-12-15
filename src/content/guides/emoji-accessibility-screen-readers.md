@@ -43,7 +43,7 @@ Several things follow from that mechanism:
 
 - **Every emoji is announced, every time.** There is no skimming past them at a glance the way a sighted reader does.
 - **Names describe the image.** [Skull](/emojis/skull/) is announced as "skull," not "I'm dying laughing." [Nail polish](/emojis/nail-polish/) is "nail polish," not sass.
-- **Modifiers are spoken.** Skin tones and gender add words: "woman facepalming, medium-dark skin tone." The mechanics are in the guide to [emoji skin tones](/guides/emoji-skin-tones-explained/).
+- **Modifiers are spoken.** Skin tones and gender add words: "woman facepalming, medium-dark skin tone." The mechanics are in the guide to [emoji skin tones](/blog/emoji-skin-tones-explained/).
 - **Repeats are handled differently by different products.** Some read the name once per emoji, so five clapping hands is the phrase "clapping hands" five times. Others collapse a run into a count. You cannot know which your reader has.
 - **Unknown emojis may vanish.** If the screen reader's dictionary is older than the emoji, the listener can hear nothing, or a generic word such as "symbol." A brand-new emoji is therefore the riskiest one to hang meaning on.
 - **Braille displays show text.** A refreshable braille display typically renders the same description in braille cells, which can take up a large share of a short display line.
@@ -71,7 +71,7 @@ The gap between what you see and what a listener hears is easiest to grasp from 
 
 Three lessons sit in that table.
 
-First, a few official names are far from how people use the emoji. [Face with steam from nose](/emojis/face-with-steam-from-nose/) is used for frustration or determination, and the spoken name conveys neither. The [upside-down face](/emojis/upside-down-face/) signals irony to a sighted reader; "upside-down face" on its own signals very little. Experienced screen reader users learn the conventions, just as sighted users do, but newer users and newer slang do not always line up. The guide to [Gen Z emoji slang](/guides/gen-z-emoji-slang/) shows how far usage can drift from the name.
+First, a few official names are far from how people use the emoji. [Face with steam from nose](/emojis/face-with-steam-from-nose/) is used for frustration or determination, and the spoken name conveys neither. The [upside-down face](/emojis/upside-down-face/) signals irony to a sighted reader; "upside-down face" on its own signals very little. Experienced screen reader users learn the conventions, just as sighted users do, but newer users and newer slang do not always line up. The guide to [Gen Z emoji slang](/blog/gen-z-emoji-slang/) shows how far usage can drift from the name.
 
 Second, an emoji that replaces a word makes the listener translate. "I red heart N Y" is decodable. "Bring 🍕 and 🍺 to the 🏠 at 7" is a puzzle delivered one clue at a time.
 
@@ -132,8 +132,8 @@ Screen reader users are not the only audience to consider.
 - **Low vision.** At normal text size many faces are nearly indistinguishable: the difference between a [slightly smiling face](/emojis/slightly-smiling-face/) and a [neutral face](/emojis/neutral-face/) is a few pixels of mouth. People using screen magnification see a small part of the line at a time, so an emoji far from the words it relates to loses its context.
 - **Contrast.** A [white heart](/emojis/white-heart/) on a white background or a [black heart](/emojis/black-heart/) in dark mode can effectively disappear. Yellow faces on white have weak edges on some platforms. Do not rely on a low-contrast emoji to carry meaning.
 - **Color.** Colored circles, squares and hearts used as a code (red for stop, green for go) fail for many people with color vision deficiency unless a word accompanies them.
-- **Cognitive and language differences.** Some people find ambiguous emojis hard to interpret, including some autistic readers and many people reading in a second language. Others find a clear emoji helpful as a tone signal. The dependable approach is the same as above: plain words first, a conventional emoji as support. Sarcastic uses, such as the smile that means the opposite, are the ones most likely to misfire; see [passive-aggressive emojis](/guides/passive-aggressive-emojis/).
-- **Different artwork.** The same emoji is drawn differently by Apple, Google, Samsung and Microsoft, so even sighted readers do not all see what you sent. The guide to [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/) has examples.
+- **Cognitive and language differences.** Some people find ambiguous emojis hard to interpret, including some autistic readers and many people reading in a second language. Others find a clear emoji helpful as a tone signal. The dependable approach is the same as above: plain words first, a conventional emoji as support. Sarcastic uses, such as the smile that means the opposite, are the ones most likely to misfire; see [passive-aggressive emojis](/blog/passive-aggressive-emojis/).
+- **Different artwork.** The same emoji is drawn differently by Apple, Google, Samsung and Microsoft, so even sighted readers do not all see what you sent. The guide to [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/) has examples.
 
 ## For people who build websites, apps and emails
 
@@ -144,7 +144,7 @@ If you publish emojis in a product, you control how they are exposed to assistiv
 - **Buttons and links.** An emoji-only button needs an accessible name. Without one, the user hears only the emoji's description, or just "button."
 - **Page titles and headings.** The title is the first thing announced when a page loads, and headings are how screen reader users navigate. Emojis there are read every time. Keep them out or put them last.
 - **Custom emojis.** Workspace emojis in Slack, Discord and similar apps are images. They are announced by the name the uploader gave them, so `:shipit:` is meaningful and `:img_4032:` is not. Name them in plain words.
-- **Email subject lines.** The subject is announced in the inbox list for every message. A leading emoji delays the words; a trailing one does not. There is more on this in [emojis in marketing](/guides/emojis-in-marketing/).
+- **Email subject lines.** The subject is announced in the inbox list for every message. A leading emoji delays the words; a trailing one does not. There is more on this in [emojis in marketing](/blog/emojis-in-marketing/).
 - **CSS-inserted emojis.** Emojis added through CSS generated content are often still announced. Do not assume they are invisible to assistive technology.
 
 ## Hear it yourself in two minutes
@@ -176,4 +176,4 @@ Then paste your draft into a note and listen. If you find yourself impatient bef
 - Color-coded emojis are paired with a word.
 - Images, screenshots and custom emojis have text descriptions or sensible names.
 
-If you post for a team or an employer, the same list fits neatly beside the norms in [emojis at work](/guides/emojis-at-work-etiquette/).
+If you post for a team or an employer, the same list fits neatly beside the norms in [emojis at work](/blog/emojis-at-work-etiquette/).

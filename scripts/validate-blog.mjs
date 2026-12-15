@@ -10,7 +10,7 @@ const curated = new Set(JSON.parse(readFileSync("src/data/curated.json", "utf8")
 const guides = [...readFileSync("docs/guide-list.md", "utf8").matchAll(/^\| ([a-z0-9-]+) \|/gm)].map((m) => m[1]).filter((s) => s !== "slug");
 const symbolPages = [...readFileSync("docs/symbol-page-brief.md", "utf8").matchAll(/^\| ([a-z0-9-]+) \|/gm)].map((m) => m[1]).filter((s) => s !== "slug");
 const CATS = ["smileys-and-emotion", "people-and-body", "animals-and-nature", "food-and-drink", "travel-and-places", "activities", "objects", "symbols", "flags"];
-const STATIC = ["/", "/emojis/", "/categories/", "/guides/", "/blog/", "/flag-emoji-quiz/", "/emoji-copy-and-paste/", "/what-does-this-emoji-mean/", "/search/", "/about/", "/editorial-policy/", "/contact/"];
+const STATIC = ["/", "/emojis/", "/categories/", "/blog/", "/flag-emoji-quiz/", "/emoji-copy-and-paste/", "/what-does-this-emoji-mean/", "/search/", "/about/", "/editorial-policy/", "/contact/"];
 const NEEDS_SOURCES = ["Unicode Emoji Update", "Platform Emoji Update"];
 const seg = (s) => [...new Intl.Segmenter("en", { granularity: "grapheme" }).segment(s)].map((x) => x.segment).filter((x) => x.trim());
 const wc = (s) => String(s).trim().split(/\s+/).filter(Boolean).length;
@@ -50,8 +50,7 @@ for (const slug of want) {
     if (!l.endsWith("/")) err(slug, `link missing trailing slash: ${l}`);
     else if ((x = l.match(/^\/emojis\/([^/]+)\/$/))) { if (!curated.has(x[1])) err(slug, `emoji link not curated: ${l}`); }
     else if ((x = l.match(/^\/categories\/([^/]+)\/$/))) { if (!CATS.includes(x[1])) err(slug, `bad category link: ${l}`); }
-    else if ((x = l.match(/^\/guides\/([^/]+)\/$/))) { if (!guides.includes(x[1])) err(slug, `bad guide link: ${l}`); }
-    else if ((x = l.match(/^\/blog\/([^/]+)\/$/))) { if (!files.includes(x[1])) err(slug, `bad blog link: ${l}`); }
+    else if ((x = l.match(/^\/blog\/([^/]+)\/$/))) { if (!files.includes(x[1]) && !guides.includes(x[1])) err(slug, `bad blog link: ${l}`); }
     else if ((x = l.match(/^\/([a-z0-9-]+)\/$/)) && symbolPages.includes(x[1])) {}
     else if (!STATIC.includes(l)) err(slug, `unknown internal link: ${l}`);
   }

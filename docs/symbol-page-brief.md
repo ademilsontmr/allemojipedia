@@ -68,8 +68,8 @@ decorative strings are tiring to hear). Include at least one table.
 
 Internal links, 6-20, all ending in a slash: other symbol pages `/<slug>/` from the list above, emoji
 pages `/emojis/<slug>/` only for slugs in `src/data/curated.json`, category pages
-`/categories/<slug>/`, guides `/guides/<slug>/` from `docs/guide-list.md`, and `/emoji-copy-and-paste/`,
-`/what-does-this-emoji-mean/`, `/emojis/`, `/categories/`, `/guides/`. External links: at most 3, only
+`/categories/<slug>/`, guides `/blog/<slug>/` from `docs/guide-list.md`, and `/emoji-copy-and-paste/`,
+`/what-does-this-emoji-mean/`, `/emojis/`, `/categories/`, `/blog/`. External links: at most 3, only
 authoritative pages you are sure exist (e.g. https://www.unicode.org/charts/).
 
 ## Validate

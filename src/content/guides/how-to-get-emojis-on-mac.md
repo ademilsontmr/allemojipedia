@@ -34,7 +34,7 @@ keywords:
 
 To get emojis on a Mac, click into any text field and press **Control + Command + Space**; on newer Mac keyboards you can instead press the **Globe key** (🌐, the same key as fn). If you prefer the mouse, choose **Edit > Emoji & Symbols** from the menu bar. Either way a small emoji picker opens at your cursor, and you type a word to find what you want.
 
-The sections below cover the Globe key setting, the full Character Viewer, favorites, skin tones, your own emoji shortcuts and app-specific tricks. If you also use Windows, a phone or a Chromebook, our overview of [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/) covers those.
+The sections below cover the Globe key setting, the full Character Viewer, favorites, skin tones, your own emoji shortcuts and app-specific tricks. If you also use Windows, a phone or a Chromebook, our overview of [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/) covers those.
 
 ## Three ways to open the emoji keyboard on Mac
 
@@ -124,7 +124,7 @@ Hand and person emojis come in a default yellow plus five skin tones. On a Mac:
 - In the **compact picker**, click and hold the emoji until a row of variations appears, then click the tone you want.
 - In the **Character Viewer**, select the emoji and the available variations are shown alongside it.
 
-macOS remembers your choice for that emoji, so the next time you insert the [waving hand](/emojis/waving-hand/) or [folded hands](/emojis/folded-hands/), the tone you picked is the one offered first. Some multi-person emojis, such as handshakes and couples, let you set each person's tone separately on recent versions of macOS. Background on how the five tones were chosen, and the etiquette questions people ask about them, is in our guide to [emoji skin tones](/guides/emoji-skin-tones-explained/).
+macOS remembers your choice for that emoji, so the next time you insert the [waving hand](/emojis/waving-hand/) or [folded hands](/emojis/folded-hands/), the tone you picked is the one offered first. Some multi-person emojis, such as handshakes and couples, let you set each person's tone separately on recent versions of macOS. Background on how the five tones were chosen, and the etiquette questions people ask about them, is in our guide to [emoji skin tones](/blog/emoji-skin-tones-explained/).
 
 ## Make your own emoji shortcuts with text replacements
 
@@ -152,7 +152,7 @@ The system picker works almost everywhere, but some apps add their own options.
 
 **Messages.** Control + Command + Space works in the message field as usual. Messages also has Tapback reactions: Control-click or hover over a bubble to react. On recent versions of macOS, Tapbacks are not limited to the classic six symbols, and you can react with any emoji from the picker.
 
-**Mail.** Emojis are fine in the subject line and the body; use the shortcut or Edit > Emoji & Symbols. Remember that the recipient's mail program draws the emoji, so it may look different or, in old corporate software, show as a box. If you write work email, our [emoji etiquette guide for work](/guides/emojis-at-work-etiquette/) covers where they help and where they do not.
+**Mail.** Emojis are fine in the subject line and the body; use the shortcut or Edit > Emoji & Symbols. Remember that the recipient's mail program draws the emoji, so it may look different or, in old corporate software, show as a box. If you write work email, our [emoji etiquette guide for work](/blog/emojis-at-work-etiquette/) covers where they help and where they do not.
 
 **Notes, Pages, TextEdit and Keynote.** The picker works everywhere you can type. In documents, an emoji takes on the size of the surrounding text, so increase the font size if you want a big emoji on a slide.
 
@@ -183,10 +183,10 @@ Most problems have a short list of causes. Work through them in order.
 
 If the picker opens but emojis come out wrong, the cause is usually on the display side, not the input side:
 
-- **A box or a box with a question mark** means the emoji is newer than your macOS. Update in **System Settings > General > Software Update**. New emojis reach the Mac in the macOS update that pairs with the matching iPhone release; [new emojis in 2026](/guides/new-emojis-2026/) lists the most recent ones.
-- **Two emojis where one was intended** means a combined sequence your system or the recipient's does not support. The full explanation is in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/).
+- **A box or a box with a question mark** means the emoji is newer than your macOS. Update in **System Settings > General > Software Update**. New emojis reach the Mac in the macOS update that pairs with the matching iPhone release; [new emojis in 2026](/blog/new-emojis-2026/) lists the most recent ones.
+- **Two emojis where one was intended** means a combined sequence your system or the recipient's does not support. The full explanation is in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/).
 - **A black-and-white symbol** instead of a color emoji usually means the character was inserted from a text font or lost its emoji style. Delete it and insert it again from the emoji picker.
-- **It looks different to the other person.** Apple, Google, Samsung and Microsoft each draw their own art. See [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/) for what changes between them.
+- **It looks different to the other person.** Apple, Google, Samsung and Microsoft each draw their own art. See [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/) for what changes between them.
 
 ## Quick reference: Mac emoji shortcuts
 
@@ -206,4 +206,4 @@ If the picker opens but emojis come out wrong, the cause is usually on the displ
 | Change the Globe key's action | System Settings > Keyboard > Press 🌐 key to |
 | Shortcodes in Slack or Discord | Type a colon and a few letters, such as `:fire` |
 
-A good rule of thumb: learn Control + Command + Space first, because it works on every Mac and every keyboard. Then set the Globe key the way you like, add two or three text replacements for the emojis you send constantly, and keep macOS up to date so the newest emojis appear in your picker instead of as boxes. If you also own a [laptop](/emojis/laptop/) running Windows, or want to send emojis on your phone, the [all-device guide](/guides/how-to-type-emojis-on-any-device/) has those shortcuts side by side.
+A good rule of thumb: learn Control + Command + Space first, because it works on every Mac and every keyboard. Then set the Globe key the way you like, add two or three text replacements for the emojis you send constantly, and keep macOS up to date so the newest emojis appear in your picker instead of as boxes. If you also own a [laptop](/emojis/laptop/) running Windows, or want to send emojis on your phone, the [all-device guide](/blog/how-to-type-emojis-on-any-device/) has those shortcuts side by side.

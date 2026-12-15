@@ -2,7 +2,8 @@
 import Base from "@/layouts/Base.astro";
 import Faq from "@/components/Faq.astro";
 import AdUnit from "@/components/AdUnit.astro";
-import GuideCard from "@/components/GuideCard.astro";
+import ArticleCard from "@/components/ArticleCard.astro";
+import { guideArticle } from "@/lib/blog";
 import EmojiTile from "@/components/EmojiTile.astro";
 import { getCollection, render } from "astro:content";
 import { SITE, abs, fmtDate } from "@/lib/site";
@@ -11,39 +12,40 @@ import { hasTwemoji, ogPath, TWEMOJI_LICENSE } from "@/lib/twemoji.mjs";
 
 export async function getStaticPaths() {
   const guides = await getCollection("guides");
-  return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
+  return guides.map((guide) => ({ params: { guide: guide.id }, props: { guide } }));
 }
 const { guide } = Astro.props;
 const d = guide.data;
 const { Content, headings } = await render(guide);
 const all = await getCollection("guides");
 const pages = await emojiPages();
-const path = `/guides/${guide.id}/`;
+const path = `/blog/${guide.id}/`;
 const published = d.pubDate.toISOString().slice(0, 10);
 const updated = (d.updatedDate ?? d.pubDate).toISOString().slice(0, 10);
 const words = (guide.body ?? "").split(/\s+/).length;
 const minutes = Math.max(1, Math.round(words / 220));
 const heroE = getEmojiByChar(d.heroEmoji);
-const og = heroE && hasTwemoji(heroE.hex) ? ogPath("guides", guide.id) : SITE.ogImage;
+const og = heroE && hasTwemoji(heroE.hex) ? ogPath("blog", guide.id) : SITE.ogImage;
 const toc = headings.filter((h) => h.depth === 2);
-let related = d.related.map((s) => all.find((g) => g.id === s)).filter((g): g is NonNullable<typeof g> => !!g);
-if (related.length < 3) related = [...related, ...all.filter((g) => g.id !== guide.id && g.data.category === d.category && !related.includes(g))].slice(0, 3);
+let relatedGuides = d.related.map((s) => all.find((g) => g.id === s)).filter((g): g is NonNullable<typeof g> => !!g);
+if (relatedGuides.length < 3) relatedGuides = [...relatedGuides, ...all.filter((g) => g.id !== guide.id && g.data.category === d.category && !relatedGuides.includes(g))].slice(0, 3);
+const related = relatedGuides.map(guideArticle);
 const mentioned = [...new Set([...(guide.body ?? "").matchAll(/\(\/emojis\/([a-z0-9-]+)\/\)/g)].map((m) => m[1]))]
   .map((s) => getEmoji(s)).filter((e): e is NonNullable<typeof e> => !!e && pages.has(e.slug)).slice(0, 16);
 const schema = [
-  { "@type": "Article", "@id": abs(path) + "#article", headline: d.title, description: d.description, inLanguage: "en",
+  { "@type": "BlogPosting", "@id": abs(path) + "#article", headline: d.title, description: d.description, inLanguage: "en",
     datePublished: published, dateModified: updated, wordCount: words, articleSection: d.category, mainEntityOfPage: abs(path), image: { "@type": "ImageObject", url: abs(og), width: 1200, height: 630, ...(og === SITE.ogImage ? {} : TWEMOJI_LICENSE) },
-    isPartOf: { "@id": abs("/#website") }, keywords: d.keywords.join(", "),
+    isPartOf: { "@id": abs("/blog/#blog") }, keywords: d.keywords.join(", "),
     author: { "@type": "Organization", name: SITE.team, url: abs("/about/") }, publisher: { "@id": abs("/#org") } },
   { "@type": "FAQPage", mainEntity: d.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
 ];
 ---
-<Base title={d.title} description={d.description} path={path} ogType="article" articleSection={d.category} published={published} modified={updated} ogImage={og} ogImageAlt={d.title} keywords={d.keywords} section="guides" schema={schema}
-  crumbs={[{ name: "Guides", href: "/guides/" }, { name: d.title }]}>
+<Base title={d.title} description={d.description} path={path} ogType="article" articleSection={d.category} published={published} modified={updated} ogImage={og} ogImageAlt={d.title} keywords={d.keywords} section="blog" schema={schema}
+  crumbs={[{ name: "Blog", href: "/blog/" }, { name: d.title }]}>
   <article class="wrap">
     <header class="article-hero prose">
       <span class="em" aria-hidden="true">{d.heroEmoji}</span>
-      <p class="eyebrow">{d.category} guide</p>
+      <p class="eyebrow">{d.category}</p>
       <h1>{d.title}</h1>
       <p class="lead">{d.excerpt}</p>
       <p class="byline"><span>By the <a href="/about/">{SITE.team}</a></span><span>Updated <time datetime={updated}>{fmtDate(updated)}</time></span><span>{minutes} min read</span></p>
@@ -74,8 +76,8 @@ const schema = [
         <Faq faqs={d.faqs} />
       </div>
       <aside class="aside">
-        <nav class="card toc" aria-label="In this guide">
-          <p class="fh">In this guide</p>
+        <nav class="card toc" aria-label="In this article">
+          <p class="fh">In this article</p>
           <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}<li><a href="#faq">FAQ</a></li></ol>
         </nav>
         <AdUnit slot="4461593291" name="emoji sidebar" variant="sidebar" />
@@ -83,14 +85,14 @@ const schema = [
     </div>
     {mentioned.length > 0 && (
       <section aria-labelledby="mentioned">
-        <h2 id="mentioned">Emojis in this guide</h2>
+        <h2 id="mentioned">Emojis in this article</h2>
         <ul class="grid cols-tiles">{mentioned.map((e) => <li><EmojiTile emoji={e} hasPage={true} /></li>)}</ul>
       </section>
     )}
     {related.length > 0 && (
       <section aria-labelledby="related">
         <h2 id="related">Keep reading</h2>
-        <ul class="grid cols-wide">{related.map((g) => <li><GuideCard guide={g} /></li>)}</ul>
+        <ul class="grid cols-3">{related.map((a) => <li><ArticleCard article={a} /></li>)}</ul>
       </section>
     )}
   </article>

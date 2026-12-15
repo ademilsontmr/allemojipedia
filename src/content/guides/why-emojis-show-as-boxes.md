@@ -50,7 +50,7 @@ The first three rows cover the great majority of cases for ordinary phone users.
 
 ## The usual reason: the emoji is newer than your device
 
-The Unicode Consortium approves a new batch of emojis roughly once a year. Each company then has to draw its own versions and ship them in a software update, which takes months. The process is described in [how new emojis get approved](/guides/how-new-emojis-get-approved/). During the gap, and forever on devices that no longer get updates, a newer emoji sent to an older device has nothing to display.
+The Unicode Consortium approves a new batch of emojis roughly once a year. Each company then has to draw its own versions and ship them in a software update, which takes months. The process is described in [how new emojis get approved](/blog/how-new-emojis-get-approved/). During the gap, and forever on devices that no longer get updates, a newer emoji sent to an older device has nothing to display.
 
 What the fallback looks like depends on the system. Apple devices typically show a question mark in a box. Android and Windows typically show an empty rectangle, sometimes with an X. This placeholder is nicknamed "tofu" among font designers, and Google's Noto font family takes its name from the goal of "no tofu."
 
@@ -65,7 +65,7 @@ The table below shows recent emoji versions, examples from each, and the iOS rel
 | 16.0 | 2024 | [Face with bags under eyes](/emojis/face-with-bags-under-eyes/), fingerprint, shovel | iOS 18.4 |
 | 17.0 | 2025 | Distorted face, fight cloud, orca | An iOS 26 update in 2026 |
 
-If the box arrived in a message from someone who just updated their phone, the newest row is the likely culprit. The current batch is covered in [new emojis in 2026](/guides/new-emojis-2026/).
+If the box arrived in a message from someone who just updated their phone, the newest row is the likely culprit. The current batch is covered in [new emojis in 2026](/blog/new-emojis-2026/).
 
 Android is less uniform. Google's Pixel phones, Samsung phones and other brands each ship their own emoji font on their own schedule, and Samsung in particular draws its own designs, which tend to arrive with its One UI updates. Since Android 12, Google has been able to update emoji fonts separately from full operating system upgrades, and many apps use a Google-provided compatibility library that lets them display recent emojis on older Android versions. The result is that the same Android phone may show a new emoji correctly in one app and as a box in another.
 
@@ -91,7 +91,7 @@ This fallback is deliberate. Showing the parts preserves most of the meaning, wh
 
 ### Skin tones and the stray colored square
 
-Skin tones work in a similar way: the base emoji is followed by a modifier character. When the pairing is unsupported, you see the yellow emoji followed by a small colored square or a box. All current systems support tones on single-person emojis, so today this mostly happens with newer multi-person emojis. The details are in the guide to [emoji skin tones](/guides/emoji-skin-tones-explained/).
+Skin tones work in a similar way: the base emoji is followed by a modifier character. When the pairing is unsupported, you see the yellow emoji followed by a small colored square or a box. All current systems support tones on single-person emojis, so today this mostly happens with newer multi-person emojis. The details are in the guide to [emoji skin tones](/blog/emoji-skin-tones-explained/).
 
 ## Flags that appear as letters
 
@@ -99,7 +99,7 @@ A country flag emoji is made of two special letter characters, called regional i
 
 Microsoft's emoji font for Windows has never included country flags, so in programs that rely on it, including Chromium-based browsers in most configurations, you see "US" or "JP" in small capitals. Firefox on Windows bundles its own emoji font and does show flags, and so do apps such as WhatsApp desktop or Discord that draw emojis as images. This is a design choice on Microsoft's part, not a fault with your computer, and no setting changes it.
 
-The flags of England, Scotland and Wales use a different mechanism, a black flag followed by hidden tag characters, and on unsupported systems they appear as a plain black flag. Full details are in [flag emojis explained](/guides/flag-emojis-explained/).
+The flags of England, Scotland and Wales use a different mechanism, a black flag followed by hidden tag characters, and on unsupported systems they appear as a plain black flag. Full details are in [flag emojis explained](/blog/flag-emojis-explained/).
 
 ## Black-and-white symbols instead of color emojis
 
@@ -159,11 +159,11 @@ Emojis in a PDF, slide deck or design file depend on the fonts available where t
 
 **For anyone sending messages:**
 
-- Emojis released in the past year or two will be boxes for part of any large audience. For invitations, announcements and anything you send to customers, use established emojis. This matters most in [marketing messages](/guides/emojis-in-marketing/).
+- Emojis released in the past year or two will be boxes for part of any large audience. For invitations, announcements and anything you send to customers, use established emojis. This matters most in [marketing messages](/blog/emojis-in-marketing/).
 - Do not let a new emoji carry essential meaning. Put the information in words.
 - Mixed skin tone pairs, families and profession emojis are the most fragile. Simple faces and objects are the most durable.
 - If someone tells you they see a box, tell them the emoji's name instead of resending it.
-- Remember that even when an emoji displays, it may be drawn differently on the other person's phone. See [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+- Remember that even when an emoji displays, it may be drawn differently on the other person's phone. See [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 
 **For site and app owners:**
 
@@ -183,4 +183,4 @@ Emojis in a PDF, slide deck or design file depend on the fonts available where t
 - **Accented gibberish:** wrong text encoding on a page or file.
 - **Plain question marks:** the emoji was lost in storage or over SMS and must be resent.
 - **Works in one app, not another:** the apps use different emoji sets; update the one that fails.
-- **Want to know what it was:** copy the box and paste it into a search on an up-to-date device, or check how you would insert it yourself with [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/).
+- **Want to know what it was:** copy the box and paste it into a search on an up-to-date device, or check how you would insert it yourself with [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).

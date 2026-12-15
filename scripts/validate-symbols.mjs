@@ -10,7 +10,7 @@ const SLUGS = [...readFileSync("docs/symbol-page-brief.md", "utf8").matchAll(/^\
 const curated = new Set(JSON.parse(readFileSync("src/data/curated.json", "utf8")));
 const guides = [...readFileSync("docs/guide-list.md", "utf8").matchAll(/^\| ([a-z0-9-]+) \|/gm)].map((m) => m[1]).filter((s) => s !== "slug");
 const CATS = ["smileys-and-emotion", "people-and-body", "animals-and-nature", "food-and-drink", "travel-and-places", "activities", "objects", "symbols", "flags"];
-const STATIC = ["/", "/emojis/", "/categories/", "/guides/", "/flag-emoji-quiz/", "/emoji-copy-and-paste/", "/what-does-this-emoji-mean/", "/search/"];
+const STATIC = ["/", "/emojis/", "/categories/", "/blog/", "/flag-emoji-quiz/", "/emoji-copy-and-paste/", "/what-does-this-emoji-mean/", "/search/"];
 const seg = (s) => [...new Intl.Segmenter("en", { granularity: "grapheme" }).segment(s)].map((x) => x.segment).filter((x) => x.trim());
 const wc = (s) => String(s).trim().split(/\s+/).filter(Boolean).length;
 const files = readdirSync(DIR).filter((f) => f.endsWith(".md")).map((f) => f.slice(0, -3));
@@ -76,7 +76,7 @@ for (const slug of want) {
     if (!l.endsWith("/")) err(slug, `link missing trailing slash: ${l}`);
     else if ((x = l.match(/^\/emojis\/([^/]+)\/$/))) { if (!curated.has(x[1])) err(slug, `emoji link not curated: ${l}`); }
     else if ((x = l.match(/^\/categories\/([^/]+)\/$/))) { if (!CATS.includes(x[1])) err(slug, `bad category link: ${l}`); }
-    else if ((x = l.match(/^\/guides\/([^/]+)\/$/))) { if (!guides.includes(x[1])) err(slug, `bad guide link: ${l}`); }
+    else if ((x = l.match(/^\/blog\/([^/]+)\/$/))) { if (!guides.includes(x[1])) err(slug, `bad guide link: ${l}`); }
     else if ((x = l.match(/^\/([a-z0-9-]+)\/$/)) && SLUGS.includes(x[1])) { if (x[1] === slug) err(slug, "links to itself"); }
     else if (!STATIC.includes(l)) err(slug, `unknown internal link: ${l}`);
   }

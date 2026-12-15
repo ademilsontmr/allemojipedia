@@ -62,13 +62,13 @@ The [bell](/emojis/bell/) is a general-purpose emoji that Christmas borrows. In 
 
 ## Santa, Mrs. Claus, and Mx Claus
 
-There are three Santa-family emojis. Santa Claus 🎅 has been part of the standard Unicode set since 2010, Mrs. Claus 🤶 arrived in 2016, and Mx Claus 🧑‍🎄 was added in 2020 as a gender-neutral option. All three accept skin tone modifiers, which is how you get a Santa in any of the five tones as well as the default yellow. If you have never changed a tone, [emoji skin tones explained](/guides/emoji-skin-tones-explained/) shows where the setting lives on each keyboard.
+There are three Santa-family emojis. Santa Claus 🎅 has been part of the standard Unicode set since 2010, Mrs. Claus 🤶 arrived in 2016, and Mx Claus 🧑‍🎄 was added in 2020 as a gender-neutral option. All three accept skin tone modifiers, which is how you get a Santa in any of the five tones as well as the default yellow. If you have never changed a tone, [emoji skin tones explained](/blog/emoji-skin-tones-explained/) shows where the setting lives on each keyboard.
 
 A few usage notes:
 
 - **🎅 is the default "Christmas person."** People use it for Santa himself, for Secret Santa exchanges ("Who's my 🎅?"), and for anyone handing out presents.
 - **🤶 is often self-referential.** A parent wrapping gifts at midnight might caption the photo "🤶 on duty."
-- **🧑‍🎄 is a joined sequence.** It is built from the person emoji and the Christmas tree emoji, glued together invisibly. On an older phone or an app that has not been updated, it can break apart into a person followed by a tree. If your recipient has an old device, 🎅 is safer. The same splitting effect is explained in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/).
+- **🧑‍🎄 is a joined sequence.** It is built from the person emoji and the Christmas tree emoji, glued together invisibly. On an older phone or an app that has not been updated, it can break apart into a person followed by a tree. If your recipient has an old device, 🎅 is safer. The same splitting effect is explained in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/).
 
 There is no emoji for a Christmas elf. The elf emoji 🧝 is the pointed-eared fantasy kind, drawn like a character from a fantasy novel, though plenty of people use it for Santa's helpers anyway. Context makes it work: "🧝 wrapping station is open" is clear in December.
 
@@ -93,9 +93,9 @@ A surprising number of Christmas icons are missing from the Unicode set. As of E
 
 Two of these stand-ins are worth a closer look. The ribbon 🎀 is a pink bow on most platforms, so it suggests gift wrap more than a traditional red bow; put it next to a tree or a gift and nobody will mind. The mirror ball 🪩 has become a popular ornament substitute because it is round, shiny, and hangs from a string, but it also says "party," which fits New Year's Eve better than Christmas morning.
 
-If you want a missing symbol badly enough, Google's Emoji Kitchen can blend two emojis into a sticker, and some combinations come out convincingly festive. The [Emoji Kitchen guide](/guides/emoji-kitchen-guide/) explains where it works. A sticker is an image, not a character, so it cannot go in a caption or a subject line.
+If you want a missing symbol badly enough, Google's Emoji Kitchen can blend two emojis into a sticker, and some combinations come out convincingly festive. The [Emoji Kitchen guide](/blog/emoji-kitchen-guide/) explains where it works. A sticker is an image, not a character, so it cannot go in a caption or a subject line.
 
-New emojis are added through public proposals to the Unicode Consortium, and seasonal symbols face a specific hurdle: the selection criteria favor symbols that will be used year-round. That process is described in [how new emojis get approved](/guides/how-new-emojis-get-approved/).
+New emojis are added through public proposals to the Unicode Consortium, and seasonal symbols face a specific hurdle: the selection criteria favor symbols that will be used year-round. That process is described in [how new emojis get approved](/blog/how-new-emojis-get-approved/).
 
 ## Winter, snow, and cozy-season emojis
 
@@ -124,7 +124,7 @@ For many people Christmas is first a Christian feast marking the birth of Jesus,
 - **🙏 [Folded hands](/emojis/folded-hands/)** adds prayer, gratitude, or blessing: "Wishing you a blessed Christmas 🙏."
 - **👑 🐫 🎁** together suggest the Magi, whose visit is celebrated at Epiphany on January 6. In Spain and much of Latin America that day, Three Kings' Day, is the main occasion for giving gifts.
 
-Dates differ between churches as well. Some Orthodox churches follow the Julian calendar for fixed feasts and keep Christmas on January 7, so "Merry Christmas 🎄" on that date is correct, not late. For a fuller treatment of faith symbols through the church year, see [Christian emojis and their meanings](/guides/christian-emojis-meanings/).
+Dates differ between churches as well. Some Orthodox churches follow the Julian calendar for fixed feasts and keep Christmas on January 7, so "Merry Christmas 🎄" on that date is correct, not late. For a fuller treatment of faith symbols through the church year, see [Christian emojis and their meanings](/blog/christian-emojis-meanings/).
 
 ## Hanukkah, Kwanzaa, New Year, and other December holidays
 
@@ -177,7 +177,7 @@ For greetings that need to cover everybody, such as a company-wide message, stay
 - 🦌 + 🔴 = Rudolph
 - 🛍️ + 😅 + 🎁 = last-minute shopping
 
-Building sequences like these follows a few simple patterns, such as ordering emojis the way the event unfolds; [emoji combos and ideas](/guides/emoji-combos-ideas/) has the general method.
+Building sequences like these follows a few simple patterns, such as ordering emojis the way the event unfolds; [emoji combos and ideas](/blog/emoji-combos-ideas/) has the general method.
 
 ## Getting the tone right
 
@@ -187,11 +187,11 @@ Christmas emojis are low-risk, but a few habits make greetings land better.
 
 **Be gentle with people having a hard December.** The holidays are difficult for anyone grieving or alone. A row of 🎅🎉🎁 can feel loud. A candle and a white heart, as in "Thinking of you this Christmas 🕯️🤍," acknowledges the season without demanding cheer.
 
-**Do not replace words with pictures.** "Merry 🎄" is cute once. A sentence where every noun is an emoji is hard to read, and screen readers announce each emoji by its full name, so "🎄🎄🎄🎄🎄" becomes "Christmas tree" five times. The guide to [emoji accessibility and screen readers](/guides/emoji-accessibility-screen-readers/) explains what listeners hear.
+**Do not replace words with pictures.** "Merry 🎄" is cute once. A sentence where every noun is an emoji is hard to read, and screen readers announce each emoji by its full name, so "🎄🎄🎄🎄🎄" becomes "Christmas tree" five times. The guide to [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/) explains what listeners hear.
 
-**Expect designs to differ.** The tree, Santa, and the gift are drawn differently by Apple, Google, Samsung, and Microsoft. Gift wrap colors, the ornaments on the tree, and Santa's expression all vary. The meaning survives, but a color-coordinated caption on your phone may not match on someone else's, as [iPhone vs. Android emojis](/guides/iphone-vs-android-emojis/) shows.
+**Expect designs to differ.** The tree, Santa, and the gift are drawn differently by Apple, Google, Samsung, and Microsoft. Gift wrap colors, the ornaments on the tree, and Santa's expression all vary. The meaning survives, but a color-coordinated caption on your phone may not match on someone else's, as [iPhone vs. Android emojis](/blog/iphone-vs-android-emojis/) shows.
 
-**In marketing, use them as an accent.** A single 🎄 or 🎁 at the start of a subject line signals a seasonal offer at a glance. Every inbox is full of them in December, though, so the emoji will not make a message stand out by itself; see [emojis in marketing](/guides/emojis-in-marketing/) for what tends to work.
+**In marketing, use them as an accent.** A single 🎄 or 🎁 at the start of a subject line signals a seasonal offer at a glance. Every inbox is full of them in December, though, so the emoji will not make a message stand out by itself; see [emojis in marketing](/blog/emojis-in-marketing/) for what tends to work.
 
 ## A quick checklist before you send
 

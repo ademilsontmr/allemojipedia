@@ -45,7 +45,7 @@ Three groups are involved, and they do different jobs.
 
 **The Unicode Technical Committee (UTC)** gives final approval. Voting rights belong to the consortium's members, which include Apple, Google, Microsoft and Meta as well as other companies and institutions. This is the practical check on the system: there is little point approving a character that the major platforms will not agree to ship.
 
-After approval, the companies switch roles from voters to **vendors**. Unicode provides a name, a code point and a sample image. It does not provide the artwork on your phone. Each vendor's design team draws its own, which is why [emojis look different on iPhone and Android](/guides/iphone-vs-android-emojis/).
+After approval, the companies switch roles from voters to **vendors**. Unicode provides a name, a code point and a sample image. It does not provide the artwork on your phone. Each vendor's design team draws its own, which is why [emojis look different on iPhone and Android](/blog/iphone-vs-android-emojis/).
 
 ## What a proposal has to contain
 
@@ -87,7 +87,7 @@ The exclusion factors are just as specific. A proposal is in trouble if the idea
 - **A logo, brand, or specific product.** No company marks, no UI icons, no signage.
 - **A specific person or deity.** No historical figures, celebrities, or gods. General religious symbols such as the [latin cross](/emojis/latin-cross/) exist, but figures do not.
 - **Transient.** Memes and fads rarely qualify, because the emoji will outlive them.
-- **A flag.** In 2022 Unicode announced that it would no longer accept proposals for new flag emoji of any kind. Country flags are still added automatically when a region receives an official code. The reasoning is in [flag emojis explained](/guides/flag-emojis-explained/).
+- **A flag.** In 2022 Unicode announced that it would no longer accept proposals for new flag emoji of any kind. Country flags are still added automatically when a region receives an official code. The reasoning is in [flag emojis explained](/blog/flag-emojis-explained/).
 
 Being a good cause is not a selection factor either way. Proposals connected to representation have succeeded when they also showed broad use, and failed when they did not.
 
@@ -106,7 +106,7 @@ The dates shift a little each year, but the shape is consistent.
 | Vendor design | Before and after approval | Each platform draws its artwork, often starting from the draft list |
 | On your phone | Late year 3 to mid year 4 | Shipped in operating system and app updates |
 
-For a concrete case, the emoji approved in September 2025, including distorted face and fight cloud, came out of proposals submitted about two years earlier and reached most phones between late 2025 and 2026. That release is covered in [new emojis in 2026](/guides/new-emojis-2026/).
+For a concrete case, the emoji approved in September 2025, including distorted face and fight cloud, came out of proposals submitted about two years earlier and reached most phones between late 2025 and 2026. That release is covered in [new emojis in 2026](/blog/new-emojis-2026/).
 
 ### Why the last step is slow
 
@@ -116,13 +116,13 @@ Approval is a line in a data file. Getting the emoji to you requires:
 2. **Font and keyboard updates**, including search keywords in dozens of languages. Those names and keywords come from CLDR, Unicode's locale data project.
 3. **A software release.** Emoji fonts ship with the operating system on most devices, so they wait for a scheduled update. Apple has typically added each year's emoji in a spring point release. Android phones depend on the manufacturer, so a Pixel and a Samsung phone can get the same emoji months apart.
 
-Until both sender and receiver have updated, a new emoji may arrive as an empty box. That gap is explained in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/).
+Until both sender and receiver have updated, a new emoji may arrive as an empty box. That gap is explained in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/).
 
 ## New characters versus sequences
 
 Not every new emoji is a new character. Many are **sequences**: existing characters glued together so that supporting devices show a single image.
 
-- **Skin tones** are a base emoji followed by one of five modifier characters. See [emoji skin tones explained](/guides/emoji-skin-tones-explained/).
+- **Skin tones** are a base emoji followed by one of five modifier characters. See [emoji skin tones explained](/blog/emoji-skin-tones-explained/).
 - **ZWJ sequences** join emoji with an invisible zero width joiner. The [rainbow flag](/emojis/rainbow-flag/) is a white flag joined to a rainbow, and [heart on fire](/emojis/heart-on-fire/) is a heart joined to fire. Professions, families and most gendered emoji work this way.
 - **Flag sequences** pair regional indicator letters.
 
@@ -148,11 +148,11 @@ A few things people often assume are decided by Unicode are not.
 
 **The artwork.** When Apple turned its pistol into a [water pistol](/emojis/water-pistol/) in 2016, that was Apple's decision alone. Other vendors followed later of their own accord.
 
-**What an emoji means.** Unicode names characters; usage decides meaning. Nobody approved the [skull](/emojis/skull/) as a laughing emoji or the [eggplant](/emojis/eggplant/) as innuendo. For how meanings actually develop, see [Gen Z emoji slang](/guides/gen-z-emoji-slang/).
+**What an emoji means.** Unicode names characters; usage decides meaning. Nobody approved the [skull](/emojis/skull/) as a laughing emoji or the [eggplant](/emojis/eggplant/) as innuendo. For how meanings actually develop, see [Gen Z emoji slang](/blog/gen-z-emoji-slang/).
 
 **Which emoji a platform hides or blocks.** Platforms decide what appears in their keyboards and search suggestions in each region.
 
-**Stickers, mashups and generated images.** Google's [Emoji Kitchen](/guides/emoji-kitchen-guide/) combinations, messaging app stickers and AI-generated custom emoji are pictures sent as images. They need no approval, and they do not work as text in a document, a username or a search box.
+**Stickers, mashups and generated images.** Google's [Emoji Kitchen](/blog/emoji-kitchen-guide/) combinations, messaging app stickers and AI-generated custom emoji are pictures sent as images. They need no approval, and they do not work as text in a document, a username or a search box.
 
 ## A checklist before you write a proposal
 

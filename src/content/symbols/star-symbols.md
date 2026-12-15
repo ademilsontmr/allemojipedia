@@ -1,7 +1,7 @@
 ---
 title: "Star Symbols to Copy and Paste: ★ ☆ ✦ ✧ ⭐ ✨ and More"
 description: "Copy and paste star symbols in one tap: text stars ★ ☆ ✩ ✪, sparkles ✦ ✧, asterisk stars, star emojis ⭐ 🌟 ✨, rating stars and star dividers."
-h1: "Star symbols"
+h1: "Star symbols to copy and paste"
 lead: "Star symbols are Unicode characters like ★ ☆ ✦ ✧ ✩ ✪ and star emojis like ⭐ 🌟 ✨. Tap any symbol below to copy it, then paste it into a bio, username, caption, message or document. Text stars take the color of the surrounding text; star emojis keep their own colors."
 hero: "★"
 keywords: ["star symbols", "star symbol copy and paste", "star emoji copy and paste", "sparkle symbols"]
@@ -106,19 +106,19 @@ Copying from this page is the quickest route, but you can also type stars direct
 
 **Windows.** Press the Windows key and the period key together to open the emoji panel. Type "star" to find ⭐ 🌟 and the other star emojis. The panel also has a symbols section for text characters, where you can browse for ★ and ☆.
 
-**Mac.** Press Control + Command + Space to open the Character Viewer, then type "star" in the search field. It lists both text stars and emoji stars. If you only see emojis, expand the viewer to the full window with the button in its top-right corner, which shows the complete symbol categories. The [Mac emoji guide](/guides/how-to-get-emojis-on-mac/) covers the viewer in more detail.
+**Mac.** Press Control + Command + Space to open the Character Viewer, then type "star" in the search field. It lists both text stars and emoji stars. If you only see emojis, expand the viewer to the full window with the button in its top-right corner, which shows the complete symbol categories. The [Mac emoji guide](/blog/how-to-get-emojis-on-mac/) covers the viewer in more detail.
 
 **iPhone.** The standard keyboard has no ★ key, but you can make your own shortcut. Go to Settings, General, Keyboard, Text Replacement, tap +, paste ★ as the phrase, and set a shortcut such as "bstar". Typing the shortcut then offers the star. Star emojis are in the emoji keyboard; search for "star".
 
 **Android.** Gboard and most other keyboards let you search the emoji panel for "star." For text stars, Gboard's personal dictionary can store a shortcut that expands to ★ or ☆, the same way text replacement works on iPhone.
 
-For emoji shortcuts on every platform, including Chromebook and Linux, see [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/).
+For emoji shortcuts on every platform, including Chromebook and Linux, see [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).
 
 ## When stars do not display
 
 Every symbol needs a font on the reader's device that includes it. ★ and ☆ are in nearly every system font, so they are the safest choice. Less common variants such as ⚝, ⭑ and ⭒ are more likely to appear as an empty box or a question mark on older phones, in some apps, and in certain games. Small characters like ⊹ and ‧ can also look different from one font to the next, sometimes larger or lower than expected.
 
-If something you pasted shows up as a box, the character did not travel with a font that can draw it. Swap it for ★, ☆, ✦ or ✧. The guide on [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) explains the same problem for emojis.
+If something you pasted shows up as a box, the character did not travel with a font that can draw it. Swap it for ★, ☆, ✦ or ✧. The guide on [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) explains the same problem for emojis.
 
 The complete list of Unicode characters, including every star, is published in the [Unicode code charts](https://www.unicode.org/charts/).
 
@@ -138,4 +138,4 @@ A few habits keep pages and posts usable:
 - Keep decorative stars at the start or end of a name, not between every letter.
 - Use a short divider, or none, in places where people need to read the text, such as captions with important information.
 
-The [screen reader guide](/guides/emoji-accessibility-screen-readers/) covers emojis in more depth. For more symbols beyond stars, browse the [text symbols](/text-symbols/) hub, the [kaomoji](/kaomoji/) page for text faces, or [emoji copy and paste](/emoji-copy-and-paste/) for full emoji sets.
+The [screen reader guide](/blog/emoji-accessibility-screen-readers/) covers emojis in more depth. For more symbols beyond stars, browse the [text symbols](/text-symbols/) hub, the [kaomoji](/kaomoji/) page for text faces, or [emoji copy and paste](/emoji-copy-and-paste/) for full emoji sets.

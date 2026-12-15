@@ -66,7 +66,7 @@ Most workplace emoji use draws on a small, predictable group. If you are new to 
 | 💀 | "I'm dead" (laughing) | Colleagues unfamiliar with the slang read it literally |
 | 😉 | Kidding, or flirtation | Avoid outside close peers |
 
-A few notes on that table. The [thumbs up](/emojis/thumbs-up/) is the workhorse of workplace chat, but it has a generational wrinkle that the [passive-aggressive emojis guide](/guides/passive-aggressive-emojis/) covers in detail. The [skull](/emojis/skull/) and [loudly crying face](/emojis/loudly-crying-face/) as laughter are standard among younger staff and confusing to many others; the [Gen Z emoji slang guide](/guides/gen-z-emoji-slang/) explains where that came from. And the [winking face](/emojis/winking-face/) is the emoji most likely to turn an innocent sentence into one that sounds suggestive, which is reason enough to retire it at work.
+A few notes on that table. The [thumbs up](/emojis/thumbs-up/) is the workhorse of workplace chat, but it has a generational wrinkle that the [passive-aggressive emojis guide](/blog/passive-aggressive-emojis/) covers in detail. The [skull](/emojis/skull/) and [loudly crying face](/emojis/loudly-crying-face/) as laughter are standard among younger staff and confusing to many others; the [Gen Z emoji slang guide](/blog/gen-z-emoji-slang/) explains where that came from. And the [winking face](/emojis/winking-face/) is the emoji most likely to turn an innocent sentence into one that sounds suggestive, which is reason enough to retire it at work.
 
 Emojis that have no workplace use:
 
@@ -92,7 +92,7 @@ Slack also lets workspaces add custom emoji, unless an admin has restricted it. 
 
 Some teams go further and attach automations to reactions, so that a specific emoji files a ticket or copies a message to another channel. Whether that is available depends on your plan and on what your admins have set up. Where it exists, a reaction is an action with consequences, so check before you use an unfamiliar emoji in an operational channel.
 
-You can type any emoji in Slack by name between colons, such as `:thumbsup:`, and you can set a default skin tone in your preferences. For the mechanics on each operating system, see [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/).
+You can type any emoji in Slack by name between colons, such as `:thumbsup:`, and you can set a default skin tone in your preferences. For the mechanics on each operating system, see [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).
 
 ## Microsoft Teams: similar tools, more formal rooms
 
@@ -114,12 +114,12 @@ A workable rule set:
 
 - **Internal, casual email** to people you know: one emoji is fine. "Thanks for turning this around so fast 🙌" reads as warm.
 - **First contact, applications, proposals, contracts, complaints, HR matters:** none.
-- **Subject lines:** leave emojis out of person-to-person work email. Marketing email is a separate discipline with its own trade-offs, covered in [emojis in marketing](/guides/emojis-in-marketing/).
+- **Subject lines:** leave emojis out of person-to-person work email. Marketing email is a separate discipline with its own trade-offs, covered in [emojis in marketing](/blog/emojis-in-marketing/).
 - **Signatures:** skip them. A decorative emoji in a signature repeats on every message, including the serious ones.
 
 Both Gmail and Outlook now offer emoji reactions to email in at least some versions and account types. They are handy inside one organization, but treat them cautiously with outsiders. A recipient on a different mail system may not see the reaction at all, or may receive it as a separate, slightly odd email saying that you reacted. With external contacts, a short written reply is more reliable.
 
-There is also a rendering issue. Emojis are drawn differently by Apple, Google, Microsoft, and Samsung, and some desktop mail software shows older or flatter designs. A face that looks gently amused on your phone can look smug on the recipient's laptop, and a recent emoji may arrive as an empty box. [iPhone vs. Android emojis](/guides/iphone-vs-android-emojis/) shows how far the designs can drift, and [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) explains the missing-character problem.
+There is also a rendering issue. Emojis are drawn differently by Apple, Google, Microsoft, and Samsung, and some desktop mail software shows older or flatter designs. A face that looks gently amused on your phone can look smug on the recipient's laptop, and a recent emoji may arrive as an empty box. [iPhone vs. Android emojis](/blog/iphone-vs-android-emojis/) shows how far the designs can drift, and [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) explains the missing-character problem.
 
 ## With your boss: mirror, then stay one step behind
 
@@ -147,11 +147,11 @@ With clients, vendors, recruiters, and anyone else outside your organization, be
 
 Three kinds of difference cause most workplace emoji misreadings.
 
-**Culture.** Gestures do not travel evenly. The thumbs up has traditionally been considered rude in parts of the Middle East and West Africa, the [OK hand](/emojis/ok-hand/) is offensive in several countries, and folded hands can be read as thanks, a request, or prayer. On an international team, prefer faces and symbols such as the check mark over hand gestures. [Emojis across cultures](/guides/emojis-across-cultures/) has the country-by-country detail.
+**Culture.** Gestures do not travel evenly. The thumbs up has traditionally been considered rude in parts of the Middle East and West Africa, the [OK hand](/emojis/ok-hand/) is offensive in several countries, and folded hands can be read as thanks, a request, or prayer. On an international team, prefer faces and symbols such as the check mark over hand gestures. [Emojis across cultures](/blog/emojis-across-cultures/) has the country-by-country detail.
 
 **Generation.** Broadly, older colleagues tend to use emojis literally, so a smile is a smile, while younger colleagues are more likely to treat some of the same emojis as ironic or cold and to use the skull for laughter. Neither reading is wrong. When a message from someone of a different generation lands oddly, assume the literal, friendly meaning first.
 
-**Accessibility.** Screen readers announce each emoji by its name, so "Great job 👏👏👏👏👏" is read aloud as "clapping hands" five times. Use one, place it at the end of the sentence, and do not substitute emojis for words that carry meaning. Skin-tone choices come up here too: most people pick the tone closest to their own or leave the default yellow, as discussed in [emoji skin tones explained](/guides/emoji-skin-tones-explained/). More on writing for assistive technology is in the [emoji accessibility guide](/guides/emoji-accessibility-screen-readers/).
+**Accessibility.** Screen readers announce each emoji by its name, so "Great job 👏👏👏👏👏" is read aloud as "clapping hands" five times. Use one, place it at the end of the sentence, and do not substitute emojis for words that carry meaning. Skin-tone choices come up here too: most people pick the tone closest to their own or leave the default yellow, as discussed in [emoji skin tones explained](/blog/emoji-skin-tones-explained/). More on writing for assistive technology is in the [emoji accessibility guide](/blog/emoji-accessibility-screen-readers/).
 
 ## When to leave emojis out entirely
 

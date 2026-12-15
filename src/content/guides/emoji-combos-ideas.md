@@ -42,7 +42,7 @@ It helps to separate combos by what they are trying to do, because the rules dif
 - **Story combos** are read in order like a sentence. 🛫🏝️😎 says "flying to the beach, feeling great" to anyone, with no prior knowledge needed.
 - **Aesthetic combos** are decoration. 🍂☕🕯️ in a bio does not say anything in particular; it sets a tone.
 
-A fourth thing sometimes gets called a combo but is not: stickers made with Google's Emoji Kitchen, which merge two emojis into one picture. Those are images with their own limits, explained in our [Emoji Kitchen guide](/guides/emoji-kitchen-guide/). Everything in this article is plain text you can type anywhere.
+A fourth thing sometimes gets called a combo but is not: stickers made with Google's Emoji Kitchen, which merge two emojis into one picture. Those are images with their own limits, explained in our [Emoji Kitchen guide](/blog/emoji-kitchen-guide/). Everything in this article is plain text you can type anywhere.
 
 ## Phrase combos and what they mean
 
@@ -70,7 +70,7 @@ A few notes on these.
 
 ### The shy fingers
 
-[Backhand index pointing right](/emojis/backhand-index-pointing-right/) plus [backhand index pointing left](/emojis/backhand-index-pointing-left/) mimics fingertips tapping together. With the [pleading face](/emojis/pleading-face/) in front, it is a self-aware performance of bashfulness. It is rarely used in total earnest. Sent to a crush, it softens a direct ask, which is why it features in our [flirty emojis guide](/guides/flirty-emojis-guide/).
+[Backhand index pointing right](/emojis/backhand-index-pointing-right/) plus [backhand index pointing left](/emojis/backhand-index-pointing-left/) mimics fingertips tapping together. With the [pleading face](/emojis/pleading-face/) in front, it is a self-aware performance of bashfulness. It is rarely used in total earnest. Sent to a crush, it softens a direct ask, which is why it features in our [flirty emojis guide](/blog/flirty-emojis-guide/).
 
 ### The staring face
 
@@ -78,7 +78,7 @@ The [eye](/emojis/eye/) and [mouth](/emojis/mouth/) arrangement builds a face ou
 
 ### Laughing to death
 
-The [skull](/emojis/skull/) means "I'm dead", as in dying of laughter, and the [loudly crying face](/emojis/loudly-crying-face/) means crying from laughing. Together they are the strongest common laugh. Both have largely replaced the [face with tears of joy](/emojis/face-with-tears-of-joy/) among younger users; the full story is in [laughing and crying emojis](/guides/laughing-and-crying-emojis/).
+The [skull](/emojis/skull/) means "I'm dead", as in dying of laughter, and the [loudly crying face](/emojis/loudly-crying-face/) means crying from laughing. Together they are the strongest common laugh. Both have largely replaced the [face with tears of joy](/emojis/face-with-tears-of-joy/) among younger users; the full story is in [laughing and crying emojis](/blog/laughing-and-crying-emojis/).
 
 ### Tea and the frog
 
@@ -150,9 +150,9 @@ Guidelines that keep these from looking random:
 - **Limit the palette.** Two main colors plus white or black is plenty. The [white heart](/emojis/white-heart/), cloud and dove work together because they are all pale.
 - **Mix sizes and types.** One nature emoji, one object and one symbol looks more deliberate than three flowers.
 - **Use a divider or anchor.** In bios, a single emoji at the start of each line, such as a pushpin for location or a link before a URL, reads as tidy formatting.
-- **Remember the designs vary.** Colors differ between Apple, Google and Samsung artwork, so a set that is perfectly matched on your phone may clash a little on another. See [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+- **Remember the designs vary.** Colors differ between Apple, Google and Samsung artwork, so a set that is perfectly matched on your phone may clash a little on another. See [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 
-The heart colors carry their own associations if you are choosing one as an accent; our [heart colors guide](/guides/heart-emoji-colors-meaning/) lists them.
+The heart colors carry their own associations if you are choosing one as an accent; our [heart colors guide](/blog/heart-emoji-colors-meaning/) lists them.
 
 ## Ready-made combos for common occasions
 
@@ -187,11 +187,11 @@ Repetition is a separate tool. Three of the same emoji in a row, such as 😭�
 
 ## Where combos go wrong
 
-- **Private references sent to outsiders.** ☕🐸 is clear to someone who knows the meme and baffling to someone who does not. At work, stick to literal combos; our [workplace etiquette guide](/guides/emojis-at-work-etiquette/) explains where the line usually sits.
-- **Generational drift.** Combos age quickly. A set that felt current two years ago can read as trying too hard. [Gen Z emoji slang](/guides/gen-z-emoji-slang/) tracks which ones are current.
+- **Private references sent to outsiders.** ☕🐸 is clear to someone who knows the meme and baffling to someone who does not. At work, stick to literal combos; our [workplace etiquette guide](/blog/emojis-at-work-etiquette/) explains where the line usually sits.
+- **Generational drift.** Combos age quickly. A set that felt current two years ago can read as trying too hard. [Gen Z emoji slang](/blog/gen-z-emoji-slang/) tracks which ones are current.
 - **Platform rendering.** Very new emojis show as boxes on older phones, breaking the combo in the middle. Favor emojis that have been around for a few years.
 - **Accidental innuendo.** Food and water emojis next to each other are the usual culprits.
-- **Screen readers.** Each emoji is read aloud by its full name. A five-emoji bio line becomes a long list of nouns. Keep decorative strings short and put them at the end of the text, as recommended in our [accessibility guide](/guides/emoji-accessibility-screen-readers/).
+- **Screen readers.** Each emoji is read aloud by its full name. A five-emoji bio line becomes a long list of nouns. Keep decorative strings short and put them at the end of the text, as recommended in our [accessibility guide](/blog/emoji-accessibility-screen-readers/).
 
 ## Quick reference: pick a formula
 

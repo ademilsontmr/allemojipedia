@@ -16,7 +16,7 @@ import { categories, categoryUrl } from "@/lib/emoji";
       <ul class="chips" style="justify-content:center;margin-top:24px">
         <li><a class="chip" href="/emojis/">All emoji meanings</a></li>
         {categories.map((c) => <li><a class="chip" href={categoryUrl(c.slug)}><span class="em" aria-hidden="true">{c.icon}</span>{c.name}</a></li>)}
-        <li><a class="chip" href="/guides/">Guides</a></li>
+        <li><a class="chip" href="/blog/">Blog</a></li>
       </ul>
     </section>
   </div>

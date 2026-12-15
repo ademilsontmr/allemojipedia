@@ -44,7 +44,7 @@ related: ["three-other", "guide-slugs", "from-the-list"]
 - Internal links (12-25 per guide, natural anchors): emoji pages `/emojis/<slug>/` ONLY for slugs in
   `src/data/curated.json`; category pages `/categories/<category-slug>/` (smileys-and-emotion,
   people-and-body, animals-and-nature, food-and-drink, travel-and-places, activities, objects,
-  symbols, flags); the quiz `/flag-emoji-quiz/`; other guides `/guides/<slug>/` using only slugs
+  symbols, flags); the quiz `/flag-emoji-quiz/`; other guides `/blog/<slug>/` using only slugs
   from `docs/guide-list.md`. All internal links end with a trailing slash.
 - External links: at most 3, only to authoritative pages you are sure exist (e.g.
   https://unicode.org/emoji/charts/full-emoji-list.html, https://home.unicode.org/emoji/).

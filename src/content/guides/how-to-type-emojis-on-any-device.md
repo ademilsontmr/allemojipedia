@@ -66,7 +66,7 @@ For skin tones, open the people category and use the tone selector shown there. 
 
 Things to know on Windows:
 
-- **Flags show as letters.** Microsoft's emoji font does not include country flags, so a flag such as the [United States flag](/emojis/flag-united-states/) appears as the two letters "US" in many Windows apps. The character is still correct and displays as a flag for recipients on other platforms. Some browsers and apps ship their own emoji font and do show flags. Our guide to [flag emojis](/guides/flag-emojis-explained/) explains why.
+- **Flags show as letters.** Microsoft's emoji font does not include country flags, so a flag such as the [United States flag](/emojis/flag-united-states/) appears as the two letters "US" in many Windows apps. The character is still correct and displays as a flag for recipients on other platforms. Some browsers and apps ship their own emoji font and do show flags. Our guide to [flag emojis](/blog/flag-emojis-explained/) explains why.
 - **Touch keyboard.** On a tablet or touchscreen, the on-screen keyboard has its own emoji button. You can add the touch keyboard icon to the taskbar from taskbar settings.
 - **Older apps.** A few legacy programs do not draw color emoji and show a black-and-white outline or a box instead. The character is still there.
 - **Alt + X in Word.** In Microsoft Word, type an emoji's hexadecimal code point, for example `1F525`, and press Alt + X to convert it into the [fire emoji](/emojis/fire/). This works in Word and a few other Microsoft editors, not system-wide.
@@ -88,7 +88,7 @@ Useful extras:
 - **Text replacements.** In **System Settings > Keyboard > Text Replacements**, you can make a shortcut such as `:shrug:` expand to any emoji or string. Replacements sync to your iPhone and iPad through iCloud.
 - **Touch Bar models.** MacBook Pros with a Touch Bar show an emoji button there in apps like Messages.
 
-Exact layout of the picker has changed across macOS versions, so yours may look slightly different, but the shortcut has stayed the same for years. For favorites, text replacements by app and fixes when the Globe key misbehaves, see the full guide on [how to get emojis on a Mac](/guides/how-to-get-emojis-on-mac/).
+Exact layout of the picker has changed across macOS versions, so yours may look slightly different, but the shortcut has stayed the same for years. For favorites, text replacements by app and fixes when the Globe key misbehaves, see the full guide on [how to get emojis on a Mac](/blog/how-to-get-emojis-on-mac/).
 
 ## iPhone and iPad
 
@@ -105,7 +105,7 @@ Faster ways to work:
 
 - **Predictive emoji.** As you type a word like "pizza", the suggestion bar often offers the [pizza emoji](/emojis/pizza/). Tap it to replace the word, or type a space first to add the emoji after the word.
 - **Tap to replace.** In Messages, type your sentence, switch to the emoji keyboard, and words that have a matching emoji are highlighted. Tap a highlighted word to swap it.
-- **Skin tones.** Touch and hold a hand such as the [thumbs up](/emojis/thumbs-up/) and slide to a tone. For emojis with two people, you can set each person's tone separately. More in our [skin tones guide](/guides/emoji-skin-tones-explained/).
+- **Skin tones.** Touch and hold a hand such as the [thumbs up](/emojis/thumbs-up/) and slide to a tone. For emojis with two people, you can set each person's tone separately. More in our [skin tones guide](/blog/emoji-skin-tones-explained/).
 - **Text Replacement.** **Settings > General > Keyboard > Text Replacement** lets you set a short code that expands into an emoji or a whole string of them.
 - **Hardware keyboards.** With an iPad keyboard attached, the Globe key opens the emoji picker.
 
@@ -122,7 +122,7 @@ Android does not have one keyboard; it depends on the phone maker. The two you a
 3. Use the **search bar** at the top of the emoji panel, or scroll the categories.
 4. Tap **ABC** to return to letters.
 
-Touch and hold any emoji with a small triangle in the corner to choose a skin tone or gender variant. Gboard also suggests emojis in the strip above the keys as you type, if emoji suggestions are turned on in **Gboard settings > Emojis, Stickers & GIFs**. When you pick certain pairs of emojis, Gboard offers blended stickers; that feature has its own [Emoji Kitchen guide](/guides/emoji-kitchen-guide/).
+Touch and hold any emoji with a small triangle in the corner to choose a skin tone or gender variant. Gboard also suggests emojis in the strip above the keys as you type, if emoji suggestions are turned on in **Gboard settings > Emojis, Stickers & GIFs**. When you pick certain pairs of emojis, Gboard offers blended stickers; that feature has its own [Emoji Kitchen guide](/blog/emoji-kitchen-guide/).
 
 ### Samsung Keyboard
 
@@ -132,7 +132,7 @@ Touch and hold any emoji with a small triangle in the corner to choose a skin to
 
 Touch and hold for skin tones, as on Gboard. Other keyboards such as Microsoft SwiftKey follow the same pattern: a smiley key near the space bar, and a search field inside the panel.
 
-One Android-specific caveat: which emojis are available depends on your Android version and the phone maker's updates. If the newest emojis are missing from your keyboard, a system update is usually what adds them. Our article on [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) covers the receiving side of the same problem.
+One Android-specific caveat: which emojis are available depends on your Android version and the phone maker's updates. If the newest emojis are missing from your keyboard, a system update is usually what adds them. Our article on [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) covers the receiving side of the same problem.
 
 ## Chromebook
 
@@ -143,7 +143,7 @@ On current ChromeOS versions there are two routes:
 
 The picker has a search field at the top and tabs for emoji, symbols and kaomoji; newer versions add GIFs. Emojis that support skin tones show a small indicator; click and hold or open the variant menu to pick one. In tablet mode, the on-screen keyboard has its own smiley button.
 
-Some recent models, including many Chromebook Plus laptops, have a Quick Insert key that can also bring up emojis, depending on the model. If the shortcut does nothing, check that your device is up to date in **Settings > About ChromeOS**, since the picker was added and redesigned across several releases. Our [Chromebook emoji guide](/guides/how-to-do-emojis-on-chromebook/) goes further, including school-managed devices and tablet mode.
+Some recent models, including many Chromebook Plus laptops, have a Quick Insert key that can also bring up emojis, depending on the model. If the shortcut does nothing, check that your device is up to date in **Settings > About ChromeOS**, since the picker was added and redesigned across several releases. Our [Chromebook emoji guide](/blog/how-to-do-emojis-on-chromebook/) goes further, including school-managed devices and tablet mode.
 
 ## Linux
 
@@ -162,16 +162,16 @@ When you are in a browser or a chat app, the app's own tools are sometimes quick
 
 - **Shortcodes.** Slack, Discord, GitHub and many forums convert names between colons into emoji. Type a colon and a few letters, such as `:thu`, and an autocomplete menu appears. Shortcode names are not standardized: the [face with tears of joy](/emojis/face-with-tears-of-joy/) is `:joy:` on most of them, but names for newer emojis differ between apps.
 - **Google Docs.** Use **Insert > Emoji**, or type a colon followed by a word to search inline.
-- **Emoticon conversion.** Some apps turn typed emoticons into emoji, so `:)` becomes a [slightly smiling face](/emojis/slightly-smiling-face/). This can usually be switched off in the app's settings if it gets in the way, which matters at work because that particular smile [can read as cold](/guides/passive-aggressive-emojis/).
+- **Emoticon conversion.** Some apps turn typed emoticons into emoji, so `:)` becomes a [slightly smiling face](/emojis/slightly-smiling-face/). This can usually be switched off in the app's settings if it gets in the way, which matters at work because that particular smile [can read as cold](/blog/passive-aggressive-emojis/).
 - **Copy and paste.** An emoji is ordinary text. You can copy one from any web page, including the emoji pages on this site, and paste it anywhere that accepts text. Browse by category, for example [smileys and emotion](/categories/smileys-and-emotion/) or [symbols](/categories/symbols/), then copy what you need.
 
 ## When the emoji will not type or looks wrong
 
 - **The shortcut does nothing.** Make sure the cursor is in a text field. On Windows, check that another program has not claimed the shortcut. On a Mac, check the Globe key setting described above.
 - **You see a box, a question mark or two separate emojis.** The app or device does not support that emoji yet. Combined emojis such as family groups and professions are built from several characters and fall apart on older systems.
-- **The emoji looks different after sending.** That is normal. Apple, Google, Samsung and Microsoft each draw their own versions; see [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+- **The emoji looks different after sending.** That is normal. Apple, Google, Samsung and Microsoft each draw their own versions; see [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 - **A form rejects it.** Some websites, usernames and older databases do not accept emoji at all. No keyboard trick gets around that.
-- **A screen reader user is in the conversation.** Each emoji is read aloud by name, so a row of ten is tedious. Our [accessibility guide](/guides/emoji-accessibility-screen-readers/) has practical limits.
+- **A screen reader user is in the conversation.** Each emoji is read aloud by name, so a row of ten is tedious. Our [accessibility guide](/blog/emoji-accessibility-screen-readers/) has practical limits.
 
 ## A setup worth five minutes
 

@@ -6,10 +6,13 @@ const legacy = JSON.parse(readFileSync("src/data/legacy-emoji-slugs.json", "utf8
 const strip = (s) => s.replace(/️/g, "");
 const byChar = new Map(emojis.map((e) => [strip(e.emoji), e]));
 const hasPage = (slug) => existsSync(`dist/emojis/${slug}/index.html`);
-const hasGuide = (slug) => existsSync(`dist/guides/${slug}/index.html`);
+const hasGuide = (slug) => existsSync(`dist/blog/${slug}/index.html`);
+// A rule whose source is a page that exists would hide that page (Cloudflare Pages redirects even when
+// a file exists), and one whose source equals its target loops. Both are dropped.
+const pageExists = (p) => existsSync(`dist${p}index.html`);
 // Cloudflare Pages applies only the first 100 rules of this file in practice (verified 2026-11-19:
-// rule 101+ were ignored), so the file stays well under that. Old URLs all ended in "/", so only
-// the trailing-slash form is mapped. Old emoji slugs that equal a new slug go through one dynamic
+// rule 101+ were ignored), so the file stays well under that. Every URL ends in "/", so static rules
+// map only the trailing-slash form; slashless /emoji/ and /category/ URLs get the slash first. Old emoji slugs that equal a new slug go through one dynamic
 // rule; only renamed ones are listed. Old emojis without a new page end on the 404 page.
 const MAX_RULES = 95;
 const lines = [
@@ -19,12 +22,13 @@ const lines = [
   "# Old emoji pages whose slug changed",
 ];
 let n = 1;
-const add = (from, to) => { lines.push(`${from} ${to} 301`); n++; };
+const add = (from, to) => { if (from === to || pageExists(from)) return; lines.push(`${from} ${to} 301`); n++; };
 for (const [oldSlug, char] of Object.entries(legacy)) {
   const e = byChar.get(strip(char));
   if (e && e.slug !== oldSlug && hasPage(e.slug)) add(`/emoji/${oldSlug}/`, `/emojis/${e.slug}/`);
 }
-const guide = (from, slug, fallback = "/guides/") => add(`${from}/`, hasGuide(slug) ? `/guides/${slug}/` : fallback);
+// Guides moved from /guides/ to /blog/ on 2026-12-14, so every guide target is /blog/<slug>/.
+const guide = (from, slug, fallback = "/blog/") => add(`${from}/`, hasGuide(slug) ? `/blog/${slug}/` : fallback);
 // /blog/ is the news blog again (2026-11-24): only old posts with a successor are redirected, and no
 // /blog/* catch-all, because Cloudflare Pages applies redirects even when a page exists at the path.
 lines.push("", "# Old blog posts and hubs with a direct successor");
@@ -60,11 +64,17 @@ for (const [from, to] of [
   ["/copy-samsung-emojis", "/emoji-copy-and-paste/"], ["/blog/skull-emoji-meaning", "/emojis/skull/"],
   ["/emoji-combos/thank-you-prayer-combo", "/emojis/folded-hands/"], ["/people", "/categories/people-and-body/"], ["/sitemap", "/categories/"],
 ]) add(`${from}/`, to);
+lines.push("", "# Former /guides/ section (moved to /blog/ on 2026-12-14)");
+add("/guides/", "/blog/"); add("/guides", "/blog/"); add("/guides/rss.xml", "/blog/rss.xml");
 lines.push("", "# Dynamic rules (after every static rule above)");
 for (const r of [
-  "/emoji/:slug/ /emojis/:slug/ 301", "/emoji/:slug /emojis/:slug/ 301", "/category/:slug/ /categories/:slug/ 301",
-  "/emoji-meanings/* /emojis/ 301", "/emoji-combos/* /guides/ 301", "/people/* /categories/people-and-body/ 301",
-  "/platforms/* /guides/ 301", "/emoji-meanings-in-texting/* /emojis/ 301",
+  // Every URL ends in "/": a slashless old URL only gains the slash, so it then meets the static
+  // rules above (renamed emoji slugs) instead of skipping them and ending on a 404.
+  "/emoji/:slug/ /emojis/:slug/ 301", "/emoji/:slug /emoji/:slug/ 301",
+  "/category/:slug/ /categories/:slug/ 301", "/category/:slug /category/:slug/ 301",
+  "/guides/:slug/ /blog/:slug/ 301", "/guides/:slug /blog/:slug/ 301",
+  "/emoji-meanings/* /emojis/ 301", "/emoji-combos/* /blog/ 301", "/people/* /categories/people-and-body/ 301",
+  "/platforms/* /blog/ 301", "/emoji-meanings-in-texting/* /emojis/ 301",
 ]) { lines.push(r); n++; }
 lines.push("");
 if (n > MAX_RULES) throw new Error(`Too many redirect rules for Cloudflare Pages: ${n} > ${MAX_RULES}`);

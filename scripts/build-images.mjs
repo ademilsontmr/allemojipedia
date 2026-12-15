@@ -1,5 +1,6 @@
 // Runs after `astro build`. Copies the Twemoji SVG for every emoji page to dist/img/emoji/ and renders
-// a 1200x630 social/Article image for every emoji page and guide to dist/og/. Pages only reference
+// a 1200x630 social/Article image for every emoji page, guide and news post to dist/og/. Guides and
+// news posts both live under /blog/ and share dist/og/blog/ (their slugs never collide). Pages only reference
 // these files when hasTwemoji() is true, so this script and the pages always agree.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from "node:fs";
 import { Resvg } from "@resvg/resvg-js";
@@ -9,8 +10,9 @@ const emojis = JSON.parse(readFileSync("src/data/emojis.json", "utf8"));
 const byChar = new Map(emojis.map((e) => [e.emoji.replace(/️/g, ""), e]));
 const bySlug = new Map(emojis.map((e) => [e.slug, e]));
 const pages = readdirSync("dist/emojis").filter((d) => existsSync(`dist/emojis/${d}/index.html`));
-const guides = readdirSync("dist/guides").filter((d) => existsSync(`dist/guides/${d}/index.html`));
-for (const d of ["dist/img/emoji", "dist/og/emojis", "dist/og/guides"]) mkdirSync(d, { recursive: true });
+const guides = readdirSync("src/content/guides").map((f) => f.replace(/\.md$/, "")).filter((d) => existsSync(`dist/blog/${d}/index.html`));
+const posts = readdirSync("src/content/blog").map((f) => f.replace(/\.md$/, "")).filter((d) => existsSync(`dist/blog/${d}/index.html`));
+for (const d of ["dist/img/emoji", "dist/og/emojis", "dist/og/blog"]) mkdirSync(d, { recursive: true });
 
 const inner = (hex) => readFileSync(twemojiFile(hex), "utf8").replace(/^[\s\S]*?<svg[^>]*>/, "").replace(/<\/svg>\s*$/, "");
 const card = (hex, hue) => `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
@@ -35,7 +37,7 @@ for (const slug of guides) {
   const hero = (readFileSync(`src/content/guides/${slug}.md`, "utf8").match(/^heroEmoji:\s*"?([^"\n]+)"?/m) || [])[1];
   const e = hero && byChar.get(hero.trim().replace(/️/g, ""));
   if (!e || !hasTwemoji(e.hex)) continue;
-  render(card(e.hex, 245), `dist/og/guides/${slug}.png`);
+  render(card(e.hex, 245), `dist/og/blog/${slug}.png`);
   g++;
 }
 // Blog posts: a collage of up to six hero emojis that have Twemoji artwork.
@@ -57,9 +59,8 @@ const collage = (hexes) => {
 </svg>`;
 };
 let b = 0;
-if (existsSync("dist/blog")) {
-  mkdirSync("dist/og/blog", { recursive: true });
-  for (const slug of readdirSync("dist/blog").filter((d) => existsSync(`dist/blog/${d}/index.html`))) {
+{
+  for (const slug of posts) {
     const hero = (readFileSync(`src/content/blog/${slug}.md`, "utf8").match(/^hero:\s*"?([^"\n]+)"?/m) || [])[1] || "";
     const hexes = seg(hero).map((c) => byChar.get(c.replace(/\uFE0F/g, ""))).filter((e) => e && hasTwemoji(e.hex)).map((e) => e.hex).slice(0, 6);
     if (!hexes.length) throw new Error(`blog/${slug}: hero has no emoji with Twemoji artwork`);

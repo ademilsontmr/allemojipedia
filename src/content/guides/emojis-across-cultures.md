@@ -37,7 +37,7 @@ One caution applies throughout. Culture is not uniform within a country, and you
 
 ## Hand gestures that are rude somewhere
 
-A gesture emoji is a picture of a real gesture, and real gestures have regional histories. These are the ones most likely to cause trouble. For the everyday meanings of each, see the guide to [hand gesture emojis](/guides/hand-gesture-emojis-meaning/).
+A gesture emoji is a picture of a real gesture, and real gestures have regional histories. These are the ones most likely to cause trouble. For the everyday meanings of each, see the guide to [hand gesture emojis](/blog/hand-gesture-emojis-meaning/).
 
 | Emoji | Common meaning in the US and UK | Where it can mean something else |
 |---|---|---|
@@ -66,7 +66,7 @@ Some detail on the most common ones:
 
 ## Emojis that carry Japanese meanings
 
-Emoji began on Japanese mobile phones in the late 1990s, and the first Unicode emoji set was designed for compatibility with the Japanese carriers. Many pictures therefore encode Japanese gestures, school customs and manga drawing conventions that readers elsewhere have reinterpreted. The background is in the [history of emoji](/guides/history-of-emoji/).
+Emoji began on Japanese mobile phones in the late 1990s, and the first Unicode emoji set was designed for compatibility with the Japanese carriers. Many pictures therefore encode Japanese gestures, school customs and manga drawing conventions that readers elsewhere have reinterpreted. The background is in the [history of emoji](/blog/history-of-emoji/).
 
 | Emoji | Meaning in its Japanese origin | Common reading elsewhere |
 |---|---|---|
@@ -96,7 +96,7 @@ Several objects make sense only with this background: the green-and-yellow shiel
 
 Chinese social platforms, WeChat above all, developed their own conventions, and several are close to the opposite of Western usage. These are widely reported by Chinese users and language teachers, and they are strongest among younger people.
 
-- The [slightly smiling face](/emojis/slightly-smiling-face/) is often read as insincere, cold or contemptuous: a polite mask over displeasure. Younger users may take it as "I have nothing more to say to you." Older users frequently send it as a sincere smile, which produces family misunderstandings in China much like the ones English speakers have over the same emoji. See [passive-aggressive emojis](/guides/passive-aggressive-emojis/) for the Western version of this split.
+- The [slightly smiling face](/emojis/slightly-smiling-face/) is often read as insincere, cold or contemptuous: a polite mask over displeasure. Younger users may take it as "I have nothing more to say to you." Older users frequently send it as a sincere smile, which produces family misunderstandings in China much like the ones English speakers have over the same emoji. See [passive-aggressive emojis](/blog/passive-aggressive-emojis/) for the Western version of this split.
 - The [waving hand](/emojis/waving-hand/) can read as "goodbye, we are done here" instead of "hello."
 - For warmth, a face with obvious joy, such as the [grinning face with smiling eyes](/emojis/grinning-face-with-smiling-eyes/), is the safer pick.
 
@@ -108,7 +108,7 @@ WeChat and other platforms also have built-in sticker sets that are not Unicode 
 
 **Red more broadly.** Red is the color of luck and celebration in Chinese culture, which is why the red envelope 🧧 is a gift of money. Writing a living person's name in red, however, is avoided in Korea and parts of China because of associations with death.
 
-**White.** White is a color of mourning in several East and South Asian traditions, and white flowers are funeral flowers in many countries. A [white heart](/emojis/white-heart/) is unlikely to offend anyone, but white floral imagery in a congratulations message can strike the wrong note. The [heart color guide](/guides/heart-emoji-colors-meaning/) covers the Western conventions.
+**White.** White is a color of mourning in several East and South Asian traditions, and white flowers are funeral flowers in many countries. A [white heart](/emojis/white-heart/) is unlikely to offend anyone, but white floral imagery in a congratulations message can strike the wrong note. The [heart color guide](/blog/heart-emoji-colors-meaning/) covers the Western conventions.
 
 **Numbers.** Four sounds like "death" in Chinese, Japanese and Korean and is avoided, while eight is lucky in Chinese culture. In Chinese texting, 520 sounds like "I love you" and 88 like "bye-bye." In Thai, the number five is pronounced "ha," so 555 is laughter.
 
@@ -129,7 +129,7 @@ Animal emojis are common as affectionate nicknames, and that is where they misfi
 
 ## Flags and politics
 
-Flag emojis are their own minefield. Which territories have a flag emoji follows an international code list, not a political judgment by Unicode, and vendors sometimes hide particular flags in particular regions; Apple, for example, does not show the Taiwan flag on devices set to mainland China. Using a flag to label a language (a British or American flag for "English," a Spanish flag for Spanish spoken in Mexico) regularly irritates people who speak the language elsewhere. The mechanics are covered in [flag emojis explained](/guides/flag-emojis-explained/), and you can test your recognition with the [flag emoji quiz](/flag-emoji-quiz/).
+Flag emojis are their own minefield. Which territories have a flag emoji follows an international code list, not a political judgment by Unicode, and vendors sometimes hide particular flags in particular regions; Apple, for example, does not show the Taiwan flag on devices set to mainland China. Using a flag to label a language (a British or American flag for "English," a Spanish flag for Spanish spoken in Mexico) regularly irritates people who speak the language elsewhere. The mechanics are covered in [flag emojis explained](/blog/flag-emojis-explained/), and you can test your recognition with the [flag emoji quiz](/flag-emoji-quiz/).
 
 ## How to write for an international audience
 
@@ -137,10 +137,10 @@ A few habits remove most of the risk without making your messages sterile.
 
 1. **Let words carry approval and refusal.** "Yes, approved" beats a gesture. Add the emoji afterward if you like.
 2. **Prefer faces to hands.** A clearly happy face is understood nearly everywhere. Hands are where the regional insults are.
-3. **Avoid irony.** Sarcastic smiles, the upside-down face and "skull for laughing" depend on shared slang. See [Gen Z emoji slang](/guides/gen-z-emoji-slang/) for how local that can be.
+3. **Avoid irony.** Sarcastic smiles, the upside-down face and "skull for laughing" depend on shared slang. See [Gen Z emoji slang](/blog/gen-z-emoji-slang/) for how local that can be.
 4. **Do not use an emoji to represent a nationality or religion you are not part of.** It is almost always received as stereotype.
 5. **Mirror the other person.** If a contact in São Paulo sends you a thumbs up, you can send one back. Their usage tells you their reading.
-6. **Ask when it matters.** Before a campaign or a mass announcement in another market, have a local reader check it. That step is routine in [marketing with emojis](/guides/emojis-in-marketing/).
+6. **Ask when it matters.** Before a campaign or a mass announcement in another market, have a local reader check it. That step is routine in [marketing with emojis](/blog/emojis-in-marketing/).
 
 ### Quick reference: lower risk and higher risk
 

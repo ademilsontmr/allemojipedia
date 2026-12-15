@@ -77,7 +77,7 @@ The trouble is that it does only just enough to count as a smile. When the words
 - "Fine 🙂"
 - "As I said earlier 🙂"
 
-Many younger users now treat it as the default face for irony or contained annoyance, while many older users send it as their everyday friendly smile. Neither reading is wrong, which is exactly what makes it risky between generations. The full story of how it and a few other emojis picked up a cold reputation is in [passive-aggressive emojis](/guides/passive-aggressive-emojis/).
+Many younger users now treat it as the default face for irony or contained annoyance, while many older users send it as their everyday friendly smile. Neither reading is wrong, which is exactly what makes it risky between generations. The full story of how it and a few other emojis picked up a cold reputation is in [passive-aggressive emojis](/blog/passive-aggressive-emojis/).
 
 Its mirror image, the [upside-down face](/emojis/upside-down-face/) 🙃, is the same drawing flipped over, and it has lost its literal meaning almost entirely. It signals irony, silliness, or "everything is going wrong and I am smiling anyway."
 
@@ -93,7 +93,7 @@ The [smiling face with smiling eyes](/emojis/smiling-face-with-smiling-eyes/) is
 - "Happy to help 😊"
 - "That made my day 😊"
 
-It suits thanks, compliments, good wishes, and any message where 🙂 might be misread. The blush gives it a faintly bashful quality, so in flirting it reads as sweet and interested without being forward; [the flirty emojis guide](/guides/flirty-emojis-guide/) places it at the gentle end of the scale.
+It suits thanks, compliments, good wishes, and any message where 🙂 might be misread. The blush gives it a faintly bashful quality, so in flirting it reads as sweet and interested without being forward; [the flirty emojis guide](/blog/flirty-emojis-guide/) places it at the gentle end of the scale.
 
 ### ☺️ Smiling face
 
@@ -134,7 +134,7 @@ The [grinning squinting face](/emojis/grinning-squinting-face/) 😆 has eyes sc
 
 The [grinning face with sweat](/emojis/grinning-face-with-sweat/) 😅 adds a single drop of sweat to 😄. It means relief or nervous laughter: "Made the train with ten seconds to spare 😅" or "Sorry, just saw this 😅." It softens small confessions well. Leaned on too often in apologies, it starts to look like laughing off responsibility.
 
-Beyond these, laughter has its own vocabulary with its own generational politics; [laughing and crying emojis](/guides/laughing-and-crying-emojis/) compares 😂, 🤣, 😭, and 💀.
+Beyond these, laughter has its own vocabulary with its own generational politics; [laughing and crying emojis](/blog/laughing-and-crying-emojis/) compares 😂, 🤣, 😭, and 💀.
 
 ## Other smiles in the family
 
@@ -154,7 +154,7 @@ None of these substitutes for a plain friendly smile, and all of them can be fou
 
 **Thanking someone.** 😊 is the standard. "Thanks 🙂" is fine with people who use 🙂 themselves; "Thanks 😊" is fine with everyone.
 
-**At work.** 🙂 and 😊 for routine politeness, 😄 for good news. Keep 😁 and 😅 for colleagues you know well. Conventions vary by team and tool, which [emojis at work etiquette](/guides/emojis-at-work-etiquette/) covers in more detail.
+**At work.** 🙂 and 😊 for routine politeness, 😄 for good news. Keep 😁 and 😅 for colleagues you know well. Conventions vary by team and tool, which [emojis at work etiquette](/blog/emojis-at-work-etiquette/) covers in more detail.
 
 **With family, especially older relatives.** Expect 🙂 and 😀 to be meant warmly. A parent who ends every message with 🙂 is smiling at you.
 
@@ -166,9 +166,9 @@ None of these substitutes for a plain friendly smile, and all of them can be fou
 
 ## How smiles change across platforms and over time
 
-Unicode defines each emoji as a character with a name, and each company draws its own picture. So the 🙂 you send from a Samsung phone is rendered by the recipient's device in Apple's, Google's, or Microsoft's style, and apps such as WhatsApp use their own artwork on some platforms. Vendors have gradually brought their smiley designs closer together, which has reduced the worst mismatches, but small differences in eye shape and mouth curve remain. For subtle smiles those small differences are the whole message. [iPhone vs. Android emojis](/guides/iphone-vs-android-emojis/) shows where the designs still diverge.
+Unicode defines each emoji as a character with a name, and each company draws its own picture. So the 🙂 you send from a Samsung phone is rendered by the recipient's device in Apple's, Google's, or Microsoft's style, and apps such as WhatsApp use their own artwork on some platforms. Vendors have gradually brought their smiley designs closer together, which has reduced the worst mismatches, but small differences in eye shape and mouth curve remain. For subtle smiles those small differences are the whole message. [iPhone vs. Android emojis](/blog/iphone-vs-android-emojis/) shows where the designs still diverge.
 
-Meanings also drift. The flat reading of 🙂 and the awkward reading of 😁 both grew out of usage, not out of anything Unicode specified. The broader pattern of how context changes what an emoji means is covered in [emoji meanings in texting](/guides/emoji-meanings-in-texting/).
+Meanings also drift. The flat reading of 🙂 and the awkward reading of 😁 both grew out of usage, not out of anything Unicode specified. The broader pattern of how context changes what an emoji means is covered in [emoji meanings in texting](/blog/emoji-meanings-in-texting/).
 
 ## A rule of thumb for picking the right smile
 

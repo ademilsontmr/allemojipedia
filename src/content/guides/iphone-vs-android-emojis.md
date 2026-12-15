@@ -57,7 +57,7 @@ Two details in that table explain a lot of everyday confusion.
 
 First, **"Android emojis" are not one thing.** A Pixel and a Galaxy both run Android but show different artwork. When someone says an emoji "looks weird on Android", ask which phone.
 
-Second, **apps can override the phone.** WhatsApp on a Galaxy does not show Samsung's emojis; it shows WhatsApp's. Discord shows Twemoji on every platform. So the same emoji can look three different ways on a single phone depending on which app is open. Our [WhatsApp guide](/guides/whatsapp-emoji-meanings/) covers how that plays out in chats.
+Second, **apps can override the phone.** WhatsApp on a Galaxy does not show Samsung's emojis; it shows WhatsApp's. Discord shows Twemoji on every platform. So the same emoji can look three different ways on a single phone depending on which app is open. Our [WhatsApp guide](/blog/whatsapp-emoji-meanings/) covers how that plays out in chats.
 
 ## The emojis that have caused real mix-ups
 
@@ -94,7 +94,7 @@ If you compare emoji sets from 2014 with today's, the direction is obvious: vend
 
 Vendors have a practical reason. An emoji that reads differently on arrival is a failed message, and users blame the phone. Designers at the major companies now check proposed artwork against the other sets, and the Unicode Consortium's documentation for new emojis includes guidance about what the image should and should not imply.
 
-Convergence is not uniformity. Each set keeps its own palette and rendering style, and subtle faces still vary. The [smirking face](/emojis/smirking-face/), [flushed face](/emojis/flushed-face/), [pleading face](/emojis/pleading-face/) and [slightly smiling face](/emojis/slightly-smiling-face/) all sit close enough to another emotion that a different eyebrow angle or blush changes how warm, sly or sarcastic they feel. Those are the same faces that cause misreadings between people on the same platform, as our guide to [the most misread emojis in texting](/guides/emoji-meanings-in-texting/) explains.
+Convergence is not uniformity. Each set keeps its own palette and rendering style, and subtle faces still vary. The [smirking face](/emojis/smirking-face/), [flushed face](/emojis/flushed-face/), [pleading face](/emojis/pleading-face/) and [slightly smiling face](/emojis/slightly-smiling-face/) all sit close enough to another emotion that a different eyebrow angle or blush changes how warm, sly or sarcastic they feel. Those are the same faces that cause misreadings between people on the same platform, as our guide to [the most misread emojis in texting](/blog/emoji-meanings-in-texting/) explains.
 
 ## When new emojis arrive on each platform
 
@@ -105,17 +105,17 @@ The Unicode Consortium approves a new batch of emojis roughly once a year, typic
 - **Samsung** bundles new emojis with One UI updates, so timing depends on when a given Galaxy model receives that version.
 - **Microsoft** adds them in Windows 11 updates, typically later than the phone makers.
 
-The practical consequence is a gap of several months each year when a new emoji exists on some phones and not others. During that gap, a recipient on an older system sees a box, a question mark, or nothing. Our guide to the [new emojis for 2026](/guides/new-emojis-2026/) tracks the current batch, and [how new emojis get approved](/guides/how-new-emojis-get-approved/) explains the process behind it.
+The practical consequence is a gap of several months each year when a new emoji exists on some phones and not others. During that gap, a recipient on an older system sees a box, a question mark, or nothing. Our guide to the [new emojis for 2026](/blog/new-emojis-2026/) tracks the current batch, and [how new emojis get approved](/blog/how-new-emojis-get-approved/) explains the process behind it.
 
 ## What gets lost between phones
 
 Different artwork is the mild case. Sometimes part of the emoji fails to arrive at all.
 
-- **Missing characters.** If the receiving font lacks an emoji, it shows a placeholder box, often called tofu. See [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) for fixes.
+- **Missing characters.** If the receiving font lacks an emoji, it shows a placeholder box, often called tofu. See [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) for fixes.
 - **Sequences that split apart.** Many emojis are several characters glued together with an invisible joiner: families, couples, professions, and flags like the [rainbow flag](/emojis/rainbow-flag/), which is a white flag joined to a rainbow. A device that knows the parts but not the combination shows the pieces side by side.
-- **Skin tones.** A device too old to support the tone modifiers shows the yellow emoji followed by a colored square. This is rare on current phones. Our [skin tones guide](/guides/emoji-skin-tones-explained/) has the details.
-- **Flags on Windows.** Microsoft's font has no country flags, so they appear as two-letter codes on many Windows apps. That is a Windows limitation, covered in [flag emojis explained](/guides/flag-emojis-explained/).
-- **Things that are not emojis.** Apple's Genmoji and Memoji stickers and Google's Emoji Kitchen blends are images, not Unicode characters. They arrive as pictures, or do not arrive inline at all, depending on the app and the messaging protocol. The [Emoji Kitchen guide](/guides/emoji-kitchen-guide/) goes into this.
+- **Skin tones.** A device too old to support the tone modifiers shows the yellow emoji followed by a colored square. This is rare on current phones. Our [skin tones guide](/blog/emoji-skin-tones-explained/) has the details.
+- **Flags on Windows.** Microsoft's font has no country flags, so they appear as two-letter codes on many Windows apps. That is a Windows limitation, covered in [flag emojis explained](/blog/flag-emojis-explained/).
+- **Things that are not emojis.** Apple's Genmoji and Memoji stickers and Google's Emoji Kitchen blends are images, not Unicode characters. They arrive as pictures, or do not arrive inline at all, depending on the app and the messaging protocol. The [Emoji Kitchen guide](/blog/emoji-kitchen-guide/) goes into this.
 - **Reactions.** Tapping a reaction on a message in iMessage or Google Messages relies on both sides supporting the same feature. Between iPhone and Android this has improved considerably since Apple adopted RCS in iOS 18, but on plain SMS, or with older software on either end, a reaction can still arrive as a separate line of text describing it.
 - **Animation and effects.** Animated emoji in apps such as Telegram, and full-screen effects in iMessage, are features of those apps. They do not carry over to other apps or to SMS.
 

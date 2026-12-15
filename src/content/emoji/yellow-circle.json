@@ -1,0 +1,106 @@
+{
+  "slug": "yellow-circle",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "title": "Yellow Circle Emoji 🟡 Meaning: Away, Caution, Pending",
+  "description": "The 🟡 yellow circle emoji is the amber light of emoji: caution, in progress, away, or at risk. It also marks yellow team colors. See how people use it.",
+  "summary": "The 🟡 yellow circle emoji is a solid yellow dot. It usually works as the middle light in a traffic-light scheme, meaning caution, pending, in progress, or at risk. People also use it for an away or idle status, for teams and flags with yellow in them, and as a simple yellow color swatch.",
+  "meaning": [
+    "Put 🟡 between 🔴 and 🟢 and everyone understands it: the in-between state. Project trackers mark tasks at risk or underway with it, checklists use it for items that are started but not finished, and people rating their own week or energy level choose yellow for \"okay, not great.\" It signals \"watch this\" without the alarm of red.",
+    "Before 2019 there was no yellow circle at all. Emoji users had 🔴 and 🔵, plus black and white, and had to improvise with 🌕 or 🔶 when they needed yellow. The colored circles and squares added that year finally made full traffic-light sets possible, which explains why 🟡 caught on so quickly in work tools and status updates.",
+    "Status indicators are a second home. Many chat apps show a yellow marker when someone is idle or away, and people copy that convention into their display names or messages: \"🟡 back in 20.\" It reads as present but not available right now, a softer message than a red do-not-disturb.",
+    "Then there is color for its own sake. Fans of clubs that wear yellow pair it with a second circle for their colors, flag-color posts use it when no flag emoji fits, and designers sharing palettes drop a 🟡 to mean literally yellow. In these cases it carries no status at all."
+  ],
+  "contexts": [
+    {
+      "label": "At work",
+      "body": "The red-amber-green reporting scheme uses 🟡 for amber: behind schedule, blocked, or needing attention soon. Standup notes and spreadsheets copied into chat lean on the dot because it reads instantly. In Microsoft Teams, yellow is the presence color for away, so the emoji maps neatly onto that habit."
+    },
+    {
+      "label": "In sports",
+      "body": "Supporters combine 🟡 with ⚫, 🔵, or 🟢 to show kit colors when their club has no emoji of its own. Cyclists and fans of the Tour de France sometimes use it to evoke the leader's yellow jersey. For a yellow card in football, the square 🟨 is the closer match."
+    },
+    {
+      "label": "In texting",
+      "body": "A 🟡 in reply to \"how are you?\" usually means \"so-so\": not bad, not great. Friends organizing a group trip might sort replies into 🟢 yes, 🟡 maybe, 🔴 no. On its own, without a scheme around it, it may just be a yellow decoration or a sun stand-in."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Website redesign 🟡 waiting on final copy",
+      "meaning": "A project update saying the task is in progress but delayed."
+    },
+    {
+      "text": "🟡 in and out of meetings, slow to reply",
+      "meaning": "The sender is around but not fully available."
+    },
+    {
+      "text": "Saturday hike: 🟢 Ana, Lee 🟡 Marco 🔴 Jules",
+      "meaning": "A poll result sorting friends into yes, maybe, and no."
+    },
+    {
+      "text": "Energy check: 🟡 surviving on coffee",
+      "meaning": "The sender feels okay but tired; middling mood."
+    },
+    {
+      "text": "Matchday 🟡⚫ let's bring it home",
+      "meaning": "A fan showing support for a black-and-yellow team."
+    }
+  ],
+  "combos": [
+    {
+      "combo": "🔴🟡🟢",
+      "meaning": "Traffic-light rating: stop, caution, go, or critical, at risk, on track."
+    },
+    {
+      "combo": "🟡⏳",
+      "meaning": "Pending; something is waiting on a reply, an approval, or more time."
+    },
+    {
+      "combo": "🟢🟡",
+      "meaning": "Green and yellow, used for teams and countries with those colors, such as Brazil."
+    },
+    {
+      "combo": "🟡💛",
+      "meaning": "An all-yellow aesthetic, popular in color-themed posts and moodboards."
+    }
+  ],
+  "confusedWith": [
+    {
+      "slug": "full-moon",
+      "difference": "🌕 is a moon with craters and shading, used for nighttime, astrology, and werewolf jokes. Before 🟡 existed it was a common yellow-dot substitute, but it carries lunar meaning that the plain circle does not."
+    },
+    {
+      "slug": "yellow-square",
+      "difference": "🟨 is the square counterpart added at the same time. It is the better match for a football yellow card and for grid-based word games, while 🟡 is the standard pick for status dots."
+    },
+    {
+      "slug": "orange-circle",
+      "difference": "🟠 sits next to 🟡 on the keyboard and can look similar at small sizes. Some people use orange for \"amber\" in status reports, so check the key if a team mixes both."
+    }
+  ],
+  "avoid": [
+    "Never let 🟡 alone signal a risk that needs action; spell out what is blocked and by whom.",
+    "Avoid yellow-versus-green status codes as the only cue for colleagues with color vision deficiency; add a word like \"at risk.\""
+  ],
+  "design": "A flat, solid yellow disc. Platforms differ only slightly in shade, from lemon to a warmer golden yellow, and some add a faint gradient. It matches the size of the other colored circles, so 🔴🟡🟢 lines up evenly. The character defaults to emoji presentation, so it appears in color without a variation selector.",
+  "faqs": [
+    {
+      "q": "What does 🟡 mean in a status or display name?",
+      "a": "Usually away, idle, or busy but reachable. It borrows the yellow presence indicator used by several chat apps, telling others that you may reply slowly. Pair it with a short note so the meaning is clear."
+    },
+    {
+      "q": "When was the yellow circle emoji added?",
+      "a": "It arrived in 2019 as part of Emoji 12.0, alongside orange, green, purple, and brown circles and matching colored squares. Before that, only red and blue circles existed among the colored dots."
+    },
+    {
+      "q": "What does 🟡 mean on a project tracker?",
+      "a": "It marks the amber state in red-amber-green reporting: work that is in progress, slipping, or at risk but not yet failing. Teams often define exactly what triggers yellow, so check the legend."
+    },
+    {
+      "q": "Is 🟡 the same as a yellow card?",
+      "a": "Not quite. The yellow card in football is rectangular, and 🟨 represents it better. Fans do sometimes use 🟡 for a booking in live commentary, but the square is the clearer choice."
+    }
+  ],
+  "related": ["red-circle", "green-circle", "blue-circle", "black-circle", "yellow-heart", "warning"]
+}

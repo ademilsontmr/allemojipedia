@@ -102,7 +102,7 @@ Compared with 😂, the skull is dry. It has no smile, so it suits deadpan humor
 
 Related symbols extend the bit. The [skull and crossbones](/emojis/skull-and-crossbones/) ☠️ is used the same way by some people, though it leans more toward literal danger and poison warnings. The [coffin](/emojis/coffin/) ⚰️ and [headstone](/emojis/headstone/) 🪦 take the "I have died" joke one step further.
 
-The skull still has its literal meanings: death, danger, Halloween, horror, and heavy metal aesthetics. Misunderstandings happen mostly between generations. A parent who receives "💀" in reply to a family photo may be alarmed; the teenager meant "this is hilarious." The wider vocabulary this belongs to, including how other symbols were repurposed, is explained in [Gen Z emoji slang](/guides/gen-z-emoji-slang/).
+The skull still has its literal meanings: death, danger, Halloween, horror, and heavy metal aesthetics. Misunderstandings happen mostly between generations. A parent who receives "💀" in reply to a family photo may be alarmed; the teenager meant "this is hilarious." The wider vocabulary this belongs to, including how other symbols were repurposed, is explained in [Gen Z emoji slang](/blog/gen-z-emoji-slang/).
 
 One real caution: do not send 💀 in response to news about illness, accidents, or an actual death. There the literal meaning takes over, and the joke reading does not rescue it.
 
@@ -161,7 +161,7 @@ A few practical consequences follow:
 
 - **Nobody is wrong.** 😂 from a forty-year-old and 😭 from a nineteen-year-old can express the identical reaction.
 - **Do not overcorrect.** An adult who suddenly switches to 💀 to seem current may come across as trying too hard. Using the emoji that is natural to you reads better than using the fashionable one awkwardly.
-- **Platforms differ.** Comment sections on TikTok lean heavily on 😭 and 💀, while family WhatsApp groups run on 😂 and 🤣. See [TikTok emoji meanings](/guides/tiktok-emoji-meanings/) and [WhatsApp emoji meanings](/guides/whatsapp-emoji-meanings/) for the local habits.
+- **Platforms differ.** Comment sections on TikTok lean heavily on 😭 and 💀, while family WhatsApp groups run on 😂 and 🤣. See [TikTok emoji meanings](/blog/tiktok-emoji-meanings/) and [WhatsApp emoji meanings](/blog/whatsapp-emoji-meanings/) for the local habits.
 - **Trends keep moving.** Whatever is current will be replaced. The meanings in this guide describe usage as of late 2026.
 
 ## How strong is the laugh? An intensity ladder
@@ -175,9 +175,9 @@ Repetition and choice of emoji together work like volume control. Roughly, from 
 5. **😭 or 💀**: funniest thing today.
 6. **😭😭😭, 💀💀💀, or a mix like 😭💀**: cannot recover.
 
-Baselines matter more than the absolute level. Someone who ends every sentence with 😂 is not laughing each time; the emoji has become punctuation that keeps the tone light. For that person, a message with no emoji is the notable one. Reading tone from changes in a person's habits is covered more fully in [emoji meanings in texting](/guides/emoji-meanings-in-texting/).
+Baselines matter more than the absolute level. Someone who ends every sentence with 😂 is not laughing each time; the emoji has become punctuation that keeps the tone light. For that person, a message with no emoji is the notable one. Reading tone from changes in a person's habits is covered more fully in [emoji meanings in texting](/blog/emoji-meanings-in-texting/).
 
-The plainer smiling and grinning faces sit below this ladder, and [smiley face emojis explained](/guides/smiley-face-emojis-explained/) compares them one by one.
+The plainer smiling and grinning faces sit below this ladder, and [smiley face emojis explained](/blog/smiley-face-emojis-explained/) compares them one by one.
 
 ## Choosing the right one for your audience
 
@@ -185,7 +185,7 @@ The plainer smiling and grinning faces sit below this ladder, and [smiley face e
 
 **Family chats and mixed ages.** 😂 and 🤣 are understood by all. If you send 😭 or 💀 to an older relative, be ready to explain that nobody is hurt.
 
-**Work.** 😂 and 😆 are safe for humor among colleagues. 💀 is fine on many informal teams but can puzzle or unsettle people who do not know the slang, and 😭 about a workload can be read as a real complaint. When writing to clients or senior people, 😄 or words are safer. [Emojis at work etiquette](/guides/emojis-at-work-etiquette/) has more on reading the room.
+**Work.** 😂 and 😆 are safe for humor among colleagues. 💀 is fine on many informal teams but can puzzle or unsettle people who do not know the slang, and 😭 about a workload can be read as a real complaint. When writing to clients or senior people, 😄 or words are safer. [Emojis at work etiquette](/blog/emojis-at-work-etiquette/) has more on reading the room.
 
 **Someone sharing something sincere.** No laughing emoji unless they laughed first. Respond to the feeling, not the comic potential.
 

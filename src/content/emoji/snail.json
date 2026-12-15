@@ -1,0 +1,59 @@
+{
+  "slug": "snail",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "title": "Snail Emoji 🐌 Meaning: Slow Replies and Snail Mail",
+  "description": "The 🐌 snail emoji means slow: late replies, crawling Wi-Fi, lazy mornings and snail mail. It also covers garden snails, escargot and snail mucin skincare.",
+  "summary": "🐌 is a garden snail with a spiral shell and eyes on stalks. Its main job is to say “slow”: a reply that took days, a download that will not finish, traffic, or a deliberately unhurried pace. It also stands for paper letters (snail mail), gardens after rain, escargot and snail-based skincare.",
+  "meaning": [
+    "Slowness is the snail's whole personality, and the emoji inherits it. People tack 🐌 onto an apology for answering late, onto a complaint about a laggy video call, or onto a progress update that is barely progress. It is a gentle way to admit or point out sluggishness. Because snails are small and harmless, the jab rarely stings; calling a friend's reply time 🐌 is teasing, not an accusation.",
+    "That slowness can also be a choice. Rest-day posts, cozy weekends and slow-living accounts use the snail as a mascot for taking things at a calm pace, often with a mushroom, a leaf or a cup of tea. In this register it is affectionate and a little whimsical, close to the cottagecore look that celebrates moss, rain and small creatures. “Snail pace and proud” is a boast, not a complaint.",
+    "Snail mail, the old nickname for letters sent through the post, gives it a second steady use. Pen pals, wedding stationers, postcard swaps and anyone mailing a birthday card can put 🐌 next to ✉️ to say the message is physical and will take a while. Small online shops sometimes use it to warn that standard shipping is the slow option.",
+    "Literal uses fill in the rest: gardeners spotting snails eating their lettuce, kids finding one on the sidewalk after rain, French food posts about escargot, and skincare fans talking about snail mucin, a popular ingredient in Korean beauty products. Since there is no separate slug emoji, 🐌 also gets drafted for slugs, shell or no shell. Fans of SpongeBob SquarePants may use it for Gary, SpongeBob's pet snail."
+  ],
+  "contexts": [
+    {
+      "label": "In texting",
+      "body": "The classic use is self-deprecating: “sorry for the 🐌 reply” after leaving someone on read for a day. It can also tease a friend who is always the last to arrive or the last to answer the group chat. A single snail after “on my way” means the sender is running late and knows it."
+    },
+    {
+      "label": "At work",
+      "body": "In team chats it flags things that are moving slowly: a sluggish build, a VPN crawling, an approval stuck in a queue. It is mild enough for most workplaces. Be careful pointing it at a specific colleague's output, where a joke about speed can read as a performance complaint."
+    },
+    {
+      "label": "In gaming",
+      "body": "Players use it for lag, slow internet, a teammate who wanders behind, or a character with poor movement speed. Racing and speedrun communities aim it at painfully slow runs. It is also a handy reaction when a server queue or a patch download seems to take forever."
+    }
+  ],
+  "examples": [
+    { "text": "Sorry, just seeing this 🐌", "meaning": "An apology for replying late, framed lightly so it does not sound like a big deal." },
+    { "text": "Wifi at this hotel is 🐌🐌🐌", "meaning": "The connection is painfully slow." },
+    { "text": "Your postcard is on its way 🐌✉️", "meaning": "A physical card was mailed and will arrive in its own time." },
+    { "text": "Sunday plan: absolutely nothing 🐌🍄", "meaning": "A deliberately slow, cozy rest day." },
+    { "text": "Found 12 snails on my basil this morning 🐌😤", "meaning": "Literal garden frustration about snails eating plants." },
+    { "text": "This snail mucin serum is actually working 🐌✨", "meaning": "A skincare review about a product made with snail secretion." }
+  ],
+  "combos": [
+    { "combo": "🐌✉️", "meaning": "Snail mail: a letter, card or package sent by regular post." },
+    { "combo": "🐌💨", "meaning": "Ironic speed, as in a snail trying very hard to hurry." },
+    { "combo": "🐌🍄", "meaning": "Forest-floor whimsy and slow, cozy cottagecore moods." },
+    { "combo": "🐌⏳", "meaning": "Waiting forever for something that is crawling along." }
+  ],
+  "confusedWith": [
+    { "slug": "turtle", "difference": "🐢 is the other classic slow animal, but it carries steadiness and patience, as in the tortoise who beat the hare. 🐌 leans more toward sluggish and lagging, and it alone covers snail mail and gardens." },
+    { "slug": "bug", "difference": "🐛 is a green caterpillar, used for bugs in code, growth and very hungry caterpillars. It is soft and crawling too, but has no shell and no association with slowness." }
+  ],
+  "avoid": [
+    "Do not use it to rush someone who is grieving, ill or dealing with something hard.",
+    "Skip it when criticizing a coworker's pace in a channel others can see.",
+    "Avoid it on posts by people with snail allergies or phobias, where cute garden photos are unwelcome."
+  ],
+  "design": "A snail in side view, gliding left or right, with a coiled spiral shell on its back and two eyestalks raised from its head. Shells are usually brown, tan or orange and bodies gray, green or yellow, depending on the vendor. All major platforms keep the same basic profile, so it reads as a snail everywhere. It has been in the emoji set since 2010.",
+  "faqs": [
+    { "q": "What does 🐌 mean from a guy or a girl?", "a": "Usually that they are slow to reply and know it, or that they are teasing you for being slow. It has no romantic or hidden meaning. If they add it after taking hours to answer, it is a lighthearted apology." },
+    { "q": "What does 🐌✉️ mean?", "a": "Snail mail. It means a letter, card or parcel sent through the regular postal service, as opposed to email or a text, and it often signals that something nice is on its way." },
+    { "q": "Is there a slug emoji?", "a": "No. Unicode has no dedicated slug, so people use 🐌 for slugs as well. Some add a note like “no shell” or pair it with 🌧️ for rainy garden sightings." },
+    { "q": "Is the snail emoji rude?", "a": "Rarely. It is a soft tease about slowness. It can feel pointed if aimed repeatedly at one person's work or used when someone is going through something that rightly takes time." }
+  ],
+  "related": ["turtle", "hourglass-not-done", "envelope", "sloth", "mushroom", "honeybee"]
+}

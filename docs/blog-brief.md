@@ -36,7 +36,7 @@ related: ["other-post-slugs"]
 ## Body
 
 500-1,800 words, 3-8 `##` sections, no H1. 4-20 internal links ending in a slash: emoji pages
-`/emojis/<slug>/` (curated slugs only), guides `/guides/<slug>/`, other posts `/blog/<slug>/`, symbol pages,
+`/emojis/<slug>/` (curated slugs only), guides `/blog/<slug>/`, other posts `/blog/<slug>/`, symbol pages,
 categories and the main hubs. At most 4 external links in the body (sources go in frontmatter).
 
 Validate with `node scripts/validate-blog.mjs <slug>`.

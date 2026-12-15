@@ -66,7 +66,7 @@ Typical uses:
 - Reacting to a photo, a price or a plot twist you were not ready for.
 - Describing sensory overload, lack of sleep or too much caffeine.
 
-Because it is new, there is no settled slang meaning yet. Expect that to change; faces with exaggerated expressions tend to pick up ironic uses quickly, as covered in [Gen Z emoji slang](/guides/gen-z-emoji-slang/).
+Because it is new, there is no settled slang meaning yet. Expect that to change; faces with exaggerated expressions tend to pick up ironic uses quickly, as covered in [Gen Z emoji slang](/blog/gen-z-emoji-slang/).
 
 ### Fight cloud
 
@@ -90,7 +90,7 @@ Technically it is not a new character. It is a sequence: a person emoji joined t
 
 ### New skin tone combinations
 
-Two older emoji that show a pair of people, people with bunny ears and people wrestling, previously came only in the default yellow. Emoji 17.0 lets each person have a different skin tone, the same treatment couples and handshakes received in earlier releases. This accounts for most of the release's large raw count. How the modifiers work is covered in [emoji skin tones explained](/guides/emoji-skin-tones-explained/).
+Two older emoji that show a pair of people, people with bunny ears and people wrestling, previously came only in the default yellow. Emoji 17.0 lets each person have a different skin tone, the same treatment couples and handshakes received in earlier releases. This accounts for most of the release's large raw count. How the modifiers work is covered in [emoji skin tones explained](/blog/emoji-skin-tones-explained/).
 
 ## Orca, trombone, landslide, treasure chest and apple core
 
@@ -115,7 +115,7 @@ A wooden chest, usually drawn open with gold inside. This is the most flexible o
 - **Savings and windfalls**, as a friendlier alternative to the [money bag](/emojis/money-bag/).
 - **Pirate themes**, with the [pirate flag](/emojis/pirate-flag/).
 
-For marketers it is an obvious fit for giveaways and loyalty rewards, with the usual caution that a brand-new emoji will not display for a share of your audience yet. See [emojis in marketing](/guides/emojis-in-marketing/) before putting one in a subject line.
+For marketers it is an obvious fit for giveaways and loyalty rewards, with the usual caution that a brand-new emoji will not display for a share of your audience yet. See [emojis in marketing](/blog/emojis-in-marketing/) before putting one in a subject line.
 
 ### Apple core
 
@@ -137,23 +137,23 @@ Emoji are part of your operating system's font. Installing a keyboard app does n
 
 **The web.** Sites like X and Discord draw emoji with their own image sets, so support depends on the site, not your device.
 
-Step-by-step ways to open the emoji picker on each system are in [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/).
+Step-by-step ways to open the emoji picker on each system are in [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).
 
 ## What the other person sees
 
 Sending a new emoji is a small gamble until most devices have updated. Three outcomes are possible.
 
-1. **They see the emoji**, though possibly drawn quite differently. New faces vary most between platforms in their first year. Compare designs in [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+1. **They see the emoji**, though possibly drawn quite differently. New faces vary most between platforms in their first year. Compare designs in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 2. **They see a box or a question mark.** Their system has no image for that code point. This happens with the eight new characters.
 3. **They see separate pieces.** For sequences such as the ballet dancer or the new skin tone pairs, older devices show the components side by side.
 
-The causes and fixes are in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/). A practical rule for the first year: use new emoji freely with friends, and avoid relying on them to carry the meaning in work messages, customer emails or anything a screen reader user must understand. Screen readers on older software may announce nothing at all for a character they do not recognize, which is discussed in [emoji accessibility and screen readers](/guides/emoji-accessibility-screen-readers/).
+The causes and fixes are in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/). A practical rule for the first year: use new emoji freely with friends, and avoid relying on them to carry the meaning in work messages, customer emails or anything a screen reader user must understand. Screen readers on older software may announce nothing at all for a character they do not recognize, which is discussed in [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/).
 
 ## Why there are so few new emojis each year
 
 Eight new characters is small compared with releases a decade ago, and it is intentional. The group that reviews proposals at Unicode has moved toward approving fewer emoji, favoring ones that have several meanings or fill a real gap, and expanding existing emoji through sequences instead of new characters. The previous release, in 2024, was similarly small; its best-known addition was the [face with bags under eyes](/emojis/face-with-bags-under-eyes/).
 
-Every emoji in the 17.0 set went through the same route: a written proposal with evidence of expected use, review, a published candidate list, and final approval about two years after submission. The full process, including what gets rejected, is in [how new emojis get approved](/guides/how-new-emojis-get-approved/), and the longer backstory is in the [history of emoji](/guides/history-of-emoji/).
+Every emoji in the 17.0 set went through the same route: a written proposal with evidence of expected use, review, a published candidate list, and final approval about two years after submission. The full process, including what gets rejected, is in [how new emojis get approved](/blog/how-new-emojis-get-approved/), and the longer backstory is in the [history of emoji](/blog/history-of-emoji/).
 
 ## What comes after Emoji 17.0
 

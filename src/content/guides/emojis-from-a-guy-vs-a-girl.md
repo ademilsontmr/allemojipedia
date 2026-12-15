@@ -74,7 +74,7 @@ The table gives the common reading of each emoji when a crush sends it, plus the
 | 👀 | Interested, curious | Also means "ooh, gossip" |
 | 😂 / 😭 / 💀 | They find you funny | Laughing is friendly, not specifically romantic |
 
-For the color-by-color detail on hearts, see [heart emoji colors](/guides/heart-emoji-colors-meaning/). The short version is that red carries the most romantic weight and yellow or blue the least.
+For the color-by-color detail on hearts, see [heart emoji colors](/blog/heart-emoji-colors-meaning/). The short version is that red carries the most romantic weight and yellow or blue the least.
 
 ## Common questions about emojis from a guy
 
@@ -112,7 +112,7 @@ The [smiling face with smiling eyes](/emojis/smiling-face-with-smiling-eyes/) is
 
 ### She sent 🥺 or 👉👈
 
-The [pleading face](/emojis/pleading-face/) is playful softness: asking for something, reacting to something sweet, or teasing. It is widely used in jokes, as the [Gen Z emoji slang guide](/guides/gen-z-emoji-slang/) explains, so do not treat it as a confession.
+The [pleading face](/emojis/pleading-face/) is playful softness: asking for something, reacting to something sweet, or teasing. It is widely used in jokes, as the [Gen Z emoji slang guide](/blog/gen-z-emoji-slang/) explains, so do not treat it as a confession.
 
 ## When "guy vs. girl" is the wrong frame
 
@@ -121,8 +121,8 @@ The question assumes a man texting a woman or the reverse, and assumes each text
 - **Same-gender crushes.** Friends of the same gender often use very affectionate emojis with each other, which makes a single heart even less informative. The baseline comparison matters more here, not less.
 - **Nonbinary people and people who ignore gender norms.** Averages by gender do not apply. Individual habits do.
 - **Age.** A 19-year-old and a 45-year-old use the same emoji differently. Generation often predicts style better than gender does.
-- **Culture and language.** Norms about affectionate emojis vary by country and community; see [emojis across cultures](/guides/emojis-across-cultures/).
-- **Platform.** A fire reaction on an Instagram story is a one-tap default. A typed message is more deliberate. The [Instagram guide](/guides/instagram-emoji-meanings/) explains story reactions.
+- **Culture and language.** Norms about affectionate emojis vary by country and community; see [emojis across cultures](/blog/emojis-across-cultures/).
+- **Platform.** A fire reaction on an Instagram story is a one-tap default. A typed message is more deliberate. The [Instagram guide](/blog/instagram-emoji-meanings/) explains story reactions.
 
 In every one of these cases, the method stays the same: establish what is normal for this person and watch for a change directed at you.
 
@@ -152,7 +152,7 @@ If most of these are present, warm emojis are confirmation. If none are, even a 
 
 At some point analysis stops producing new information. Three moves give you a clear answer faster.
 
-1. **Raise the warmth by one step and see if they match it.** If you normally send 😊, try 🥰 or a mild compliment. People who are interested tend to mirror and build. People who are not will stay level or cool off. The [flirty emojis guide](/guides/flirty-emojis-guide/) lays out the levels.
+1. **Raise the warmth by one step and see if they match it.** If you normally send 😊, try 🥰 or a mild compliment. People who are interested tend to mirror and build. People who are not will stay level or cool off. The [flirty emojis guide](/blog/flirty-emojis-guide/) lays out the levels.
 2. **Make a small, specific invitation.** "Want to get coffee Saturday?" is low pressure and hard to misread. A yes, or a no with an alternative time, is interest. A vague "maybe sometime" with no follow-up usually is not.
 3. **Ask directly if you already know each other well.** "I like talking to you; is this a friends thing or something more?" is uncomfortable for ten seconds and saves weeks.
 
@@ -167,4 +167,4 @@ Whatever the answer, accept it at face value. If someone says they see you as a 
 - Do their effort, questions and plans point the same direction?
 - Would the message read the same from a friend of theirs you know well?
 
-If the answers point to "unusual, only for you, repeated, and backed by effort," the emoji probably means what you hope. If they point to "habit," enjoy the friendliness and look at behavior for your answer. For broader principles on tone and subtext, see [what emojis mean in texting](/guides/emoji-meanings-in-texting/).
+If the answers point to "unusual, only for you, repeated, and backed by effort," the emoji probably means what you hope. If they point to "habit," enjoy the friendliness and look at behavior for your answer. For broader principles on tone and subtext, see [what emojis mean in texting](/blog/emoji-meanings-in-texting/).

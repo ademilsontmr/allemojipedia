@@ -32,8 +32,8 @@ for (const slug of want) {
     let x;
     if ((x = l.match(/^\/emojis\/([^/]+)\/$/))) { if (!curated.has(x[1])) err(slug, `emoji link not curated: ${l}`); }
     else if ((x = l.match(/^\/categories\/([^/]+)\/$/))) { if (!CATS.includes(x[1])) err(slug, `bad category link: ${l}`); }
-    else if ((x = l.match(/^\/guides\/([^/]+)\/$/))) { if (!guides.includes(x[1])) err(slug, `bad guide link: ${l}`); }
-    else if (!["/flag-emoji-quiz/", "/categories/", "/guides/", "/emojis/", "/"].includes(l)) err(slug, `unknown internal link: ${l}`);
+    else if ((x = l.match(/^\/blog\/([^/]+)\/$/))) { if (!guides.includes(x[1])) err(slug, `bad guide link: ${l}`); }
+    else if (!["/flag-emoji-quiz/", "/categories/", "/blog/", "/emojis/", "/"].includes(l)) err(slug, `unknown internal link: ${l}`);
   }
   for (const r of (fm.match(/^related:\s*\[(.*)\]/m) || ["", ""])[1].split(",").map((s) => s.trim().replace(/"/g, "")).filter(Boolean)) if (!guides.includes(r) || r === slug) err(slug, `bad related: ${r}`);
   for (const m of fm.matchAll(/^\s*emojis:\s*"(.*)"\s*$/gm)) {

@@ -90,7 +90,7 @@ There is no single emoji for 2027, or for any year. Unicode encodes symbols, not
 
 To type it yourself:
 
-1. Open the emoji keyboard on your phone or computer. If you are not sure where it is, [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/) covers the shortcuts for each system.
+1. Open the emoji keyboard on your phone or computer. If you are not sure where it is, [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/) covers the shortcuts for each system.
 2. Search for "keycap" or for the digit itself, such as "2."
 3. Tap 2️⃣, 0️⃣, 2️⃣, and 7️⃣ in order, with no spaces between them.
 4. Copy the result into a note so you can paste it again on New Year's Eve.
@@ -103,11 +103,11 @@ Each keycap emoji is a sequence of three characters: the ordinary digit, an invi
 
 - **A plain digit next to an empty box or outline.** The font or app has no drawing for the keycap mark. This is most likely on older operating systems and some desktop apps.
 - **A plain black-and-white digit inside a thin square.** The variation selector was dropped, often by a form, a spreadsheet, or a social media scheduling tool, so the system falls back to text style.
-- **Keys that look different on each phone.** Apple, Google, Samsung, and Microsoft all draw keycaps in their own style, and some designs are more legible than others. [iPhone vs. Android emojis](/guides/iphone-vs-android-emojis/) explains why.
+- **Keys that look different on each phone.** Apple, Google, Samsung, and Microsoft all draw keycaps in their own style, and some designs are more legible than others. [iPhone vs. Android emojis](/blog/iphone-vs-android-emojis/) explains why.
 
-If you see boxes on your own screen, [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) walks through the fixes. When the message really matters, such as a company announcement or a card, write "2027" in plain text and put a single 🎆 after it. It will display correctly everywhere.
+If you see boxes on your own screen, [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) walks through the fixes. When the message really matters, such as a company announcement or a card, write "2027" in plain text and put a single 🎆 after it. It will display correctly everywhere.
 
-Screen readers are another reason to keep keycap years short. Each digit is announced separately, so a screen reader user may hear something close to "keycap two, keycap zero, keycap two, keycap seven" instead of "twenty twenty-seven." For one festive line that is fine; for a headline, plain text is kinder. [Emoji accessibility and screen readers](/guides/emoji-accessibility-screen-readers/) has more on this.
+Screen readers are another reason to keep keycap years short. Each digit is announced separately, so a screen reader user may hear something close to "keycap two, keycap zero, keycap two, keycap seven" instead of "twenty twenty-seven." For one festive line that is fine; for a headline, plain text is kinder. [Emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/) has more on this.
 
 ## Countdown and midnight messages
 
@@ -146,14 +146,14 @@ These are written to be copied and adjusted. Two to four emojis per message is u
 
 ### For coworkers and clients
 
-Work messages need less sparkle, not none. One or two calm emojis is a good rule, and [emojis at work](/guides/emojis-at-work-etiquette/) covers how the norms shift between Slack, Teams, and email.
+Work messages need less sparkle, not none. One or two calm emojis is a good rule, and [emojis at work](/blog/emojis-at-work-etiquette/) covers how the norms shift between Slack, Teams, and email.
 
 - "Happy New Year, team ✨ Thank you for all the work this year. Looking forward to 2027."
 - "Wishing you and your family a happy and healthy new year 🎆"
 - "Thank you for your partnership this year. Best wishes for 2027 ✨"
 - "Happy New Year! 🎉 Quick reminder that the office reopens on January 4."
 
-Avoid the champagne bottle, the partying face, and anything flirtatious in client messages. Sparkles and fireworks are the safest pair, and a plain-text "Happy New Year" with no emoji is never wrong for a formal email. If you are writing a marketing email or push notification, [emojis in marketing](/guides/emojis-in-marketing/) covers subject lines and how emojis render in inboxes.
+Avoid the champagne bottle, the partying face, and anything flirtatious in client messages. Sparkles and fireworks are the safest pair, and a plain-text "Happy New Year" with no emoji is never wrong for a formal email. If you are writing a marketing email or push notification, [emojis in marketing](/blog/emojis-in-marketing/) covers subject lines and how emojis render in inboxes.
 
 ## Resolutions and fresh-start posts
 
@@ -166,7 +166,7 @@ Some formats that read naturally:
 - **The honest version:** "Resolution: drink water 💧 That's it. That's the list."
 - **The look-back:** "2026: lessons learned 📚 2027: let's go 🌅"
 
-If you want a symbol for "starting over," the counterclockwise arrows button 🔄 means refresh or restart, and the 🆕 button is a literal "new." For ideas on stringing these into small stories, see [emoji combos and ideas](/guides/emoji-combos-ideas/).
+If you want a symbol for "starting over," the counterclockwise arrows button 🔄 means refresh or restart, and the 🆕 button is a literal "new." For ideas on stringing these into small stories, see [emoji combos and ideas](/blog/emoji-combos-ideas/).
 
 ## Luck and wishes for the year ahead
 
@@ -176,7 +176,7 @@ Some luck emojis are more playful. The crystal ball works for "predictions for 2
 
 ## New Year traditions and their emojis around the world
 
-January 1 is not the only new year, and many places mark it with their own customs. These are traditions that have clear emoji matches. [Emojis across cultures](/guides/emojis-across-cultures/) covers more of the ways meaning shifts between countries.
+January 1 is not the only new year, and many places mark it with their own customs. These are traditions that have clear emoji matches. [Emojis across cultures](/blog/emojis-across-cultures/) covers more of the ways meaning shifts between countries.
 
 | Tradition | Where | Emojis people use |
 |---|---|---|
@@ -213,4 +213,4 @@ Use this as a shortcut when you are typing at 11:58 p.m.
 | Warm wishes for a coworker | ✨ (one emoji, plain words) |
 | Happy Lunar New Year (February) | 🧧🏮 |
 
-A practical rule of thumb: pick one emoji that sets the mood, one that adds meaning, and let the words do the rest. "Happy New Year 🎆 Cheers to 2027 🥂" reads as festive on every phone, survives every app, and leaves room for the message. If you are already planning December greetings too, the [Christmas emojis guide](/guides/christmas-emojis-meanings/) covers the rest of the season.
+A practical rule of thumb: pick one emoji that sets the mood, one that adds meaning, and let the words do the rest. "Happy New Year 🎆 Cheers to 2027 🥂" reads as festive on every phone, survives every app, and leaves room for the message. If you are already planning December greetings too, the [Christmas emojis guide](/blog/christmas-emojis-meanings/) covers the rest of the season.

@@ -65,7 +65,7 @@ This guide decodes the common ones, shows how to separate the similar ones, and 
 
 The [thumbs up](/emojis/thumbs-up/) is the fastest way to say yes. It answers logistics perfectly: "Meet at 6?" "👍." It is also a standard reaction in messaging apps and workplace tools, where it means "seen and agreed."
 
-It causes friction in two situations. Alone, in reply to a long or emotional message, it can feel like the conversation is being closed without a real answer; that reading is more common among younger users and is explored in [passive-aggressive emojis](/guides/passive-aggressive-emojis/). And in a negotiation, it may count for more than you intended: in 2023 a Canadian court in Saskatchewan held that a farmer's 👍 in reply to a photographed contract amounted to accepting it. That was one case decided on its particular facts, not a general rule, but it is a good reminder that a thumbs up says "I agree."
+It causes friction in two situations. Alone, in reply to a long or emotional message, it can feel like the conversation is being closed without a real answer; that reading is more common among younger users and is explored in [passive-aggressive emojis](/blog/passive-aggressive-emojis/). And in a negotiation, it may count for more than you intended: in 2023 a Canadian court in Saskatchewan held that a farmer's 👍 in reply to a photographed contract amounted to accepting it. That was one case decided on its particular facts, not a general rule, but it is a good reminder that a thumbs up says "I agree."
 
 Its opposite, thumbs down 👎, is blunt. It is fine for voting on options and harsh as a reply to someone's idea.
 
@@ -120,7 +120,7 @@ The hand with index finger and thumb crossed 🫰 is the finger heart popularize
 
 Palms up together 🤲 shows cupped, open hands. It is associated with prayer, particularly in Islam, and is also used for offering, receiving, or asking gently.
 
-For how these compare with the hearts themselves, see [heart emoji colors and their meanings](/guides/heart-emoji-colors-meaning/).
+For how these compare with the hearts themselves, see [heart emoji colors and their meanings](/blog/heart-emoji-colors-meaning/).
 
 ## Attitude and energy: 🤘 🤙 🤌 👊 ✊ 💪 💅
 
@@ -173,13 +173,13 @@ Hand gestures are among the least universal signals people have. The table lists
 
 The [middle finger](/emojis/middle-finger/) 🖕 needs no translation. Between close friends it can be a joke; anywhere else it is as rude as the real thing, and in a workplace it can be a disciplinary matter.
 
-With international colleagues, clients, or new acquaintances, the lowest-risk positive signals are 🙂, 😊, and plain words. A deeper country-by-country treatment is in [emojis across cultures](/guides/emojis-across-cultures/).
+With international colleagues, clients, or new acquaintances, the lowest-risk positive signals are 🙂, 😊, and plain words. A deeper country-by-country treatment is in [emojis across cultures](/blog/emojis-across-cultures/).
 
 ## Skin tones and hand emojis
 
 Hand emojis appear in a default yellow and in five skin tones based on the Fitzpatrick scale. On most keyboards you press and hold a hand to choose a tone, and the keyboard remembers the choice for that emoji. People generally pick the tone closest to their own or stay with yellow, which is meant to be neutral.
 
-A technical note: for years the handshake could not take skin tones at all, because it shows two hands. Support for separate tones on each hand came later, so mixed-tone handshakes may not display on old devices. The details, along with common etiquette questions, are in [emoji skin tones explained](/guides/emoji-skin-tones-explained/).
+A technical note: for years the handshake could not take skin tones at all, because it shows two hands. Support for separate tones on each hand came later, so mixed-tone handshakes may not display on old devices. The details, along with common etiquette questions, are in [emoji skin tones explained](/blog/emoji-skin-tones-explained/).
 
 ## Hand emojis at work
 
@@ -188,7 +188,7 @@ A technical note: for years the handshake could not take skin tones at all, beca
 - **Leave out:** 🖕 in any form, 🤏 jokes, and the clap between words.
 - **As reactions:** a 👍 reaction on a message is lighter than a 👍 reply. It confirms you saw it without ending the thread.
 
-More on tone in professional settings is in [emojis at work etiquette](/guides/emojis-at-work-etiquette/).
+More on tone in professional settings is in [emojis at work etiquette](/blog/emojis-at-work-etiquette/).
 
 ## A rule of thumb for choosing a gesture
 

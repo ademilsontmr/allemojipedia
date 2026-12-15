@@ -70,7 +70,7 @@ In a profile bio, ✝️ is a simple statement that the person is Christian. In 
 
 ### Folded hands 🙏
 
-The [folded hands](/emojis/folded-hands/) emoji is the workhorse of faith messaging. "Praying for you 🙏," "Prayers please 🙏," and "Thank you, Lord 🙏" are all standard. It came from Japanese emoji sets, where pressed palms express please and thank you, and it still carries those everyday meanings worldwide. So "Could you send the file 🙏" is not a prayer, and "🙏" as a reply to good news is usually thanks. The words around it settle the question. The emoji accepts skin tones, and its wider uses are covered in the guide to [hand gesture emoji meanings](/guides/hand-gesture-emojis-meaning/).
+The [folded hands](/emojis/folded-hands/) emoji is the workhorse of faith messaging. "Praying for you 🙏," "Prayers please 🙏," and "Thank you, Lord 🙏" are all standard. It came from Japanese emoji sets, where pressed palms express please and thank you, and it still carries those everyday meanings worldwide. So "Could you send the file 🙏" is not a prayer, and "🙏" as a reply to good news is usually thanks. The words around it settle the question. The emoji accepts skin tones, and its wider uses are covered in the guide to [hand gesture emoji meanings](/blog/hand-gesture-emojis-meaning/).
 
 Related gestures appear in worship contexts too. Raising hands 🙌 is common for praise, "Hallelujah," and good news. Palms up together 🤲 shows open, cupped hands; it is strongly associated with Muslim prayer and is also used by Christians for receiving, offering, or petition. The person kneeling 🧎 can stand for kneeling in prayer.
 
@@ -129,7 +129,7 @@ There is no wreath emoji, so people count the weeks in candles: 🕯️ for the 
 
 ### Christmas and Epiphany
 
-Christmas celebrates the birth of Jesus. Faith-centered greetings favor the [glowing star](/emojis/glowing-star/) 🌟 for the Star of Bethlehem, the baby angel, the church, and a [white heart](/emojis/white-heart/) for the liturgical color: "Christ is born! 🌟🤍." Epiphany, on January 6 in the traditional calendar, recalls the visit of the Magi, so crowns, camels, gifts, and stars appear. Some Orthodox churches that keep the Julian calendar celebrate Christmas on January 7. The secular set of trees, Santas, and snowmen is covered in [Christmas emojis and their meanings](/guides/christmas-emojis-meanings/).
+Christmas celebrates the birth of Jesus. Faith-centered greetings favor the [glowing star](/emojis/glowing-star/) 🌟 for the Star of Bethlehem, the baby angel, the church, and a [white heart](/emojis/white-heart/) for the liturgical color: "Christ is born! 🌟🤍." Epiphany, on January 6 in the traditional calendar, recalls the visit of the Magi, so crowns, camels, gifts, and stars appear. Some Orthodox churches that keep the Julian calendar celebrate Christmas on January 7. The secular set of trees, Santas, and snowmen is covered in [Christmas emojis and their meanings](/blog/christmas-emojis-meanings/).
 
 ### Lent and Holy Week
 
@@ -179,7 +179,7 @@ Milestones in church life have settled into recognizable combinations:
 - **Ordination or religious vows:** 🙏 ✝️ 📖
 - **Funeral and condolence:** 🕯️ 🕊️ 🙏 ✝️
 
-For condolences, a helpful rule is to match the family's own language. If the announcement says "funeral Mass" or quotes scripture, "Praying for you all ✝️🕯️" will be welcome. If you do not know their beliefs, 🕯️ 🕊️ 🤍 offers the same sympathy without presuming. Heart colors carry their own conventions outside church use, which the guide to [heart emoji colors](/guides/heart-emoji-colors-meaning/) lays out.
+For condolences, a helpful rule is to match the family's own language. If the announcement says "funeral Mass" or quotes scripture, "Praying for you all ✝️🕯️" will be welcome. If you do not know their beliefs, 🕯️ 🕊️ 🤍 offers the same sympathy without presuming. Heart colors carry their own conventions outside church use, which the guide to [heart emoji colors](/blog/heart-emoji-colors-meaning/) lays out.
 
 ## Using faith emojis respectfully
 
@@ -188,7 +188,7 @@ Religious symbols are read as sincere statements, so a few habits are worth keep
 - **Do not use the cross as decoration or as a joke.** To believers it refers to an execution and to the center of their faith.
 - **Keep the mood of the day.** Good Friday and Ash Wednesday are solemn; Easter and Christmas are joyful. Emojis that fit one clash with the other.
 - **Be accurate about traditions.** ☦️ for an Orthodox friend, the right date for their Easter, 📿 for a Catholic praying the rosary. Small accuracy reads as respect.
-- **Remember that readers differ.** In mixed groups, such as a workplace chat, religious symbols can feel out of place to some colleagues; [emojis at work](/guides/emojis-at-work-etiquette/) discusses where the lines usually sit. Symbols also shift meaning between countries, as [emojis across cultures](/guides/emojis-across-cultures/) shows.
+- **Remember that readers differ.** In mixed groups, such as a workplace chat, religious symbols can feel out of place to some colleagues; [emojis at work](/blog/emojis-at-work-etiquette/) discusses where the lines usually sit. Symbols also shift meaning between countries, as [emojis across cultures](/blog/emojis-across-cultures/) shows.
 - **Offering prayer is not the same as imposing it.** "Praying for you 🙏" from a believer is a kindness in most settings. If you know the recipient would rather not, "Thinking of you 🤍" says what you mean.
 
 

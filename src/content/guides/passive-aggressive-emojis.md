@@ -57,9 +57,9 @@ How it reads depends heavily on the sentence:
 - "Per my last message 🙂": the textbook passive-aggressive use.
 - "It's fine 🙂" with nothing else: almost never fine.
 
-The reason it carries irony so well is that it is the minimum possible smile. It does exactly enough to count as polite. When the words are also minimally polite, the combination suggests effortful restraint. For a full comparison of how each smile differs, see [smiley face emojis explained](/guides/smiley-face-emojis-explained/).
+The reason it carries irony so well is that it is the minimum possible smile. It does exactly enough to count as polite. When the words are also minimally polite, the combination suggests effortful restraint. For a full comparison of how each smile differs, see [smiley face emojis explained](/blog/smiley-face-emojis-explained/).
 
-Design plays a part as well. The face looks a little different across Apple, Google, Samsung, and Microsoft, and on some platforms the smile is flatter than on others. A message that looks mild on the sender's phone can look frostier on the recipient's, a problem described in [iPhone vs. Android emojis](/guides/iphone-vs-android-emojis/).
+Design plays a part as well. The face looks a little different across Apple, Google, Samsung, and Microsoft, and on some platforms the smile is flatter than on others. A message that looks mild on the sender's phone can look frostier on the recipient's, a problem described in [iPhone vs. Android emojis](/blog/iphone-vs-android-emojis/).
 
 ## The lone thumbs up 👍
 
@@ -79,7 +79,7 @@ The distinction is context, not the symbol:
 
 Two details help. First, the thumbs up as a *reaction* (the small icon attached to a message in WhatsApp, iMessage, Slack, or Teams) is read far more generously than a thumbs up sent as its own message, because reactions are built for quick acknowledgment. Second, adding even two words changes the tone completely: "Perfect 👍" or "Thanks, got it 👍" is hard to read as cold.
 
-At work the thumbs up remains the default acknowledgment, and treating it as an insult there will cause more problems than it solves. The [workplace emoji etiquette guide](/guides/emojis-at-work-etiquette/) covers that setting, and the [hand gesture guide](/guides/hand-gesture-emojis-meaning/) covers the other gestures, including the countries where a thumbs up has traditionally been offensive.
+At work the thumbs up remains the default acknowledgment, and treating it as an insult there will cause more problems than it solves. The [workplace emoji etiquette guide](/blog/emojis-at-work-etiquette/) covers that setting, and the [hand gesture guide](/blog/hand-gesture-emojis-meaning/) covers the other gestures, including the countries where a thumbs up has traditionally been offensive.
 
 ## The upside-down face 🙃
 
@@ -130,9 +130,9 @@ Before deciding that someone is being passive-aggressive, check the evidence. A 
 
 **Read the sentence without the emoji.** If "Thanks for the heads up" would sound neutral alone, the smile is probably just a smile. If the sentence is already sharp, the emoji is sharpening it.
 
-**Consider who is sending.** Age, profession, and first language all shape emoji habits. Someone who writes formal messages all day, or who learned English as a second language, may reach for the simplest smile because it is the first one in the picker. Cultural conventions vary as well; in some countries certain smiles and gestures carry meanings that differ from American usage, as [emojis across cultures](/guides/emojis-across-cultures/) describes.
+**Consider who is sending.** Age, profession, and first language all shape emoji habits. Someone who writes formal messages all day, or who learned English as a second language, may reach for the simplest smile because it is the first one in the picker. Cultural conventions vary as well; in some countries certain smiles and gestures carry meanings that differ from American usage, as [emojis across cultures](/blog/emojis-across-cultures/) describes.
 
-**Consider the channel.** In a work tool, short replies and thumbs-ups are the norm. In a late-night text exchange with a partner, the same reply carries more weight. The broader principles are in [emoji meanings in texting](/guides/emoji-meanings-in-texting/).
+**Consider the channel.** In a work tool, short replies and thumbs-ups are the norm. In a late-night text exchange with a partner, the same reply carries more weight. The broader principles are in [emoji meanings in texting](/blog/emoji-meanings-in-texting/).
 
 If the signals still point both ways, assume the generous reading. Most cold-looking emojis are habit, haste, or a different dialect.
 

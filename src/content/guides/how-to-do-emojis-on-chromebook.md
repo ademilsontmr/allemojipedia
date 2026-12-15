@@ -34,7 +34,7 @@ keywords:
 
 To do emojis on a Chromebook, click into any text box and press **Search + Shift + Space** (on newer keyboards the Search key is labeled **Launcher**). If you prefer the mouse or touchpad, right-click inside the text box and choose **Emoji** from the menu. Both open the same ChromeOS emoji picker, where you can type a word like "heart" to find what you want and click it to insert.
 
-That covers most people. The rest of this guide explains what is inside the picker, how to get emojis in tablet mode and on school Chromebooks, how they behave in Google apps and Android apps, and what to check when the shortcut does nothing. If you also use a Windows PC, Mac or phone, our overview of [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/) has the shortcuts for each.
+That covers most people. The rest of this guide explains what is inside the picker, how to get emojis in tablet mode and on school Chromebooks, how they behave in Google apps and Android apps, and what to check when the shortcut does nothing. If you also use a Windows PC, Mac or phone, our overview of [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/) has the shortcuts for each.
 
 ## Two ways to open the emoji picker
 
@@ -97,7 +97,7 @@ Emojis of hands and people can be shown in five skin tones besides the default y
 
 Recent versions remember the tone you picked and show it in your recently used row, so you set it once for the hands you use most. How the picker stores that preference has changed over time; if your choice does not stick, pick the tone again from the variant menu.
 
-The same variant menu covers gender options where an emoji has them, and some emojis with two people let you set a tone for each person, depending on your version. For background on where the five tones come from and the etiquette questions around them, see our guide to [emoji skin tones](/guides/emoji-skin-tones-explained/).
+The same variant menu covers gender options where an emoji has them, and some emojis with two people let you set a tone for each person, depending on your version. For background on where the five tones come from and the etiquette questions around them, see our guide to [emoji skin tones](/blog/emoji-skin-tones-explained/).
 
 ## Tablet mode and the on-screen keyboard
 
@@ -139,7 +139,7 @@ The ChromeOS shortcut inserts emojis straight into a Doc. Docs also has **Insert
 
 ### Gmail
 
-In the compose window, the toolbar at the bottom includes an emoji button, and the ChromeOS shortcut works in both the subject line and the body. Be aware that emojis in subject lines and bodies are drawn by the recipient's device, so a message that looks one way on your Chromebook may look different in Outlook or on an iPhone. Our guide to [emojis at work](/guides/emojis-at-work-etiquette/) covers when they fit in email and when they do not.
+In the compose window, the toolbar at the bottom includes an emoji button, and the ChromeOS shortcut works in both the subject line and the body. Be aware that emojis in subject lines and bodies are drawn by the recipient's device, so a message that looks one way on your Chromebook may look different in Outlook or on an iPhone. Our guide to [emojis at work](/blog/emojis-at-work-etiquette/) covers when they fit in email and when they do not.
 
 ### Google Chat and other chat apps
 
@@ -157,9 +157,9 @@ If you have turned on the Linux development environment, apps running there do n
 
 ChromeOS draws emojis with **Noto Color Emoji**, the same Google design family used on Pixel phones and many other Android devices. That is why the [grinning face](/emojis/grinning-face/) or [red heart](/emojis/red-heart/) on your Chromebook matches what a Pixel user sees, and not what an iPhone user sees.
 
-When you send an emoji, you send a Unicode character, not a picture. The other person's device then draws it with its own artwork: Apple's on iPhone and Mac, Microsoft's on Windows, Samsung's on Galaxy phones. Most emojis read the same everywhere, but some differ in expression or detail. Our comparison of [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/) shows where the designs drift apart.
+When you send an emoji, you send a Unicode character, not a picture. The other person's device then draws it with its own artwork: Apple's on iPhone and Mac, Microsoft's on Windows, Samsung's on Galaxy phones. Most emojis read the same everywhere, but some differ in expression or detail. Our comparison of [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/) shows where the designs drift apart.
 
-New emojis reach Chromebooks through ChromeOS updates, after the Unicode Consortium approves them and Google draws its versions. A Chromebook that has reached the end of its update period keeps its existing emoji set. If a friend sends something newer, your screen may show a box or a pair of separate emojis instead; [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) explains each symptom. You can see which emojis are the latest in [new emojis in 2026](/guides/new-emojis-2026/).
+New emojis reach Chromebooks through ChromeOS updates, after the Unicode Consortium approves them and Google draws its versions. A Chromebook that has reached the end of its update period keeps its existing emoji set. If a friend sends something newer, your screen may show a box or a pair of separate emojis instead; [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) explains each symptom. You can see which emojis are the latest in [new emojis in 2026](/blog/new-emojis-2026/).
 
 ## When the emoji shortcut does nothing
 

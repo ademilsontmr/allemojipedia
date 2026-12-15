@@ -1,0 +1,107 @@
+{
+  "slug": "copyright",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "title": "Copyright Emoji ©️: What the Symbol Means and How to Type It",
+  "description": "The ©️ copyright emoji is the © sign used in ownership notices and photo credits. Learn what it signals, how to type it, and how it differs from ®️ and ™️.",
+  "summary": "The ©️ copyright emoji is the familiar C in a circle, the sign that marks a creative work as owned by someone. People use it in footers, photo credits, and artwork captions, and jokingly to \"claim\" a phrase or idea they came up with. It is a notice, not a registration.",
+  "meaning": [
+    "© has meant copyright for far longer than emoji have existed, and the emoji carries exactly that meaning. Placed before a year and a name, as in \"© 2026 Jamie Ortiz,\" it tells readers who claims ownership of a text, photo, song, or design. The conventional notice has those three parts: the symbol or the word Copyright, the year of first publication, and the owner's name.",
+    "What the symbol does not do is create the right. In the many countries that follow the Berne Convention, copyright arises automatically when an original work is fixed in some form, with no registration or notice required. The © is a reminder and a statement of claim. Laws differ on details such as registration and damages, so anyone with a real dispute should look at the rules where they live.",
+    "Online, the emoji also has a joking life. Someone who coins a funny phrase in a group chat might follow it with ©️ to declare it theirs, like \"chaos goblin era ©️ me.\" Friends use it to tease a person who always says the same thing, attributing the catchphrase to them. Nobody takes these claims seriously; they are a playful way of giving credit.",
+    "Many people type the plain character rather than picking it from the emoji keyboard, and both are the same code point. The difference is only in presentation, which explains why the symbol can look like a crisp gray emoji in one app and an ordinary piece of text in another."
+  ],
+  "contexts": [
+    {
+      "label": "On websites and documents",
+      "body": "The footer line \"© 2026 Company Name. All rights reserved.\" appears on countless websites, reports, and slide decks. Here the plain text character is standard, and the emoji form is rarely used because a color glyph would look out of place next to small legal text."
+    },
+    {
+      "label": "For artists and photographers",
+      "body": "Illustrators, photographers, and musicians add © with their name to captions and watermarks to discourage reposting without credit. On Instagram and Tumblr the convention \"© artist name, do not repost\" is common under original art, although it relies on goodwill and platform reporting tools rather than on the symbol itself."
+    },
+    {
+      "label": "In group chats",
+      "body": "The emoji becomes a joke: claiming a pun, crediting a friend for a nickname they invented, or mock-threatening to sue over a stolen meme idea. In this setting ©️ reads as \"I said it first\" and is entirely lighthearted, a way of handing out credit for wit rather than asserting any real right."
+    }
+  ],
+  "examples": [
+    {
+      "text": "All photos © Dana Reyes, please ask before sharing",
+      "meaning": "A photographer stating ownership and asking for permission before reuse."
+    },
+    {
+      "text": "\"Sunday scaries but make it Monday\" ©️ me, 2026",
+      "meaning": "A playful claim to have invented a phrase."
+    },
+    {
+      "text": "That's a Priya line ©️ you can't just steal it",
+      "meaning": "Teasing someone for using a friend's signature saying."
+    },
+    {
+      "text": "Art and characters © me, no reposts or AI training",
+      "meaning": "An artist asserting rights over original work and setting terms for its use."
+    },
+    {
+      "text": "Remember to update the © year in the footer before launch",
+      "meaning": "A work reminder about keeping a website's copyright notice current."
+    }
+  ],
+  "combos": [
+    {
+      "combo": "©️®️™️",
+      "meaning": "The full set of ownership marks, often used jokingly to over-protect a silly idea."
+    },
+    {
+      "combo": "©️🎨",
+      "meaning": "Original artwork; a credit line or a warning against reposting."
+    },
+    {
+      "combo": "©️📸",
+      "meaning": "Photo credit, identifying who took or owns an image."
+    },
+    {
+      "combo": "😤©️",
+      "meaning": "Mock outrage that someone used your joke or idea without credit."
+    }
+  ],
+  "confusedWith": [
+    {
+      "slug": "registered",
+      "difference": "®️ is an R in a circle, the registered trademark sign. It relates to brand names and logos rather than creative works, and it is generally used only once a trademark has been officially registered."
+    },
+    {
+      "slug": "trade-mark",
+      "difference": "™️ marks a name, slogan, or logo claimed as a trademark, registered or not. It identifies a brand, whereas ©️ claims ownership of an expressive work like writing, music, images, or software."
+    }
+  ],
+  "avoid": [
+    "Do not assume adding ©️ to someone else's photo or meme makes it yours; the notice only states a claim, it does not transfer ownership.",
+    "Avoid the color emoji version in formal legal notices or printed documents, where the plain text © is expected.",
+    "Do not treat a missing © as proof that a work is free to use."
+  ],
+  "design": "The emoji is a capital C inside a ring. It has no background tile and is usually drawn in gray or black, matching ®️ and ™️. U+00A9 is an ordinary text character with plain presentation by default, so you see the emoji style only when the variation selector U+FE0F follows it; many keyboards and fonts leave it as text.",
+  "faqs": [
+    {
+      "q": "How do I type the © symbol?",
+      "a": "On a Mac, press Option+G. On Windows, hold Alt and type 0169 on the numeric keypad, or use the emoji panel with Windows+period. Word processors often autocorrect (c) to ©, and phone emoji keyboards list it under symbols."
+    },
+    {
+      "q": "Why does © look different from ©️ on my phone?",
+      "a": "Both are the same character. The emoji version has an invisible variation selector attached that asks for colorful emoji styling. Apps that ignore it, or text typed without it, show the standard font glyph instead."
+    },
+    {
+      "q": "Do I need the © symbol to own my work?",
+      "a": "In countries that are party to the Berne Convention, protection generally applies automatically once an original work exists in fixed form, without any symbol. A notice still helps by telling people who the owner is. For a specific situation, check local law or ask a lawyer."
+    },
+    {
+      "q": "Is there a copyleft emoji?",
+      "a": "No. A reversed C in a circle, the copyleft sign used by some open licenses, exists as a Unicode character, but it is not an emoji and many fonts do not display it."
+    },
+    {
+      "q": "What does ©️ mean after a phrase in a text?",
+      "a": "The sender is joking that they invented the phrase and own it, or crediting a friend who says it often. It is a playful \"I said it first\" with no legal meaning."
+    }
+  ],
+  "related": ["registered", "trade-mark", "memo", "camera-with-flash", "musical-note", "books"]
+}

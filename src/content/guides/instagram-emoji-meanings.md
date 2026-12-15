@@ -59,7 +59,7 @@ Instagram comment sections are compliment-heavy. Long written comments are rare,
 
 - 🔥 **Fire.** Looks great, or is great. Works for people, food, cars, art, goals, anything.
 - 😍 **[Smiling face with heart eyes](/emojis/smiling-face-with-heart-eyes/).** "Gorgeous" or "I love this." Friends use it platonically all the time, especially between women.
-- ❤️ **[Red heart](/emojis/red-heart/).** General affection and support. Other colors carry their own shades of meaning, covered in [heart emoji colors and meanings](/guides/heart-emoji-colors-meaning/).
+- ❤️ **[Red heart](/emojis/red-heart/).** General affection and support. Other colors carry their own shades of meaning, covered in [heart emoji colors and meanings](/blog/heart-emoji-colors-meaning/).
 - 👏 **[Clapping hands](/emojis/clapping-hands/).** Congratulations or respect for an achievement.
 - 🙌 **[Raising hands](/emojis/raising-hands/).** Celebration, "yes, this."
 - 💯 **[Hundred points](/emojis/hundred-points/).** Full agreement.
@@ -101,9 +101,9 @@ In captions, emojis do structural work. Because captions cannot contain clickabl
 
 Creators also use emojis as bullet points and section dividers in long captions, since Instagram's caption formatting is limited. A single emoji at the start of each line makes a list scannable.
 
-Short emoji-only captions are their own genre. A photo dump labeled "🌊☀️🍉" tells you the mood without a sentence. For ideas on building those, see [emoji combos and ideas](/guides/emoji-combos-ideas/). For brand accounts, the considerations are different, and [emojis in marketing](/guides/emojis-in-marketing/) covers what tends to help and what looks like spam.
+Short emoji-only captions are their own genre. A photo dump labeled "🌊☀️🍉" tells you the mood without a sentence. For ideas on building those, see [emoji combos and ideas](/blog/emoji-combos-ideas/). For brand accounts, the considerations are different, and [emojis in marketing](/blog/emojis-in-marketing/) covers what tends to help and what looks like spam.
 
-One accessibility point applies to captions especially. Screen readers read every emoji aloud by name, so a caption that begins with eight emojis makes a blind follower sit through eight descriptions before any words. Put emojis at the end of lines and keep the count modest; the [emoji accessibility guide](/guides/emoji-accessibility-screen-readers/) explains why.
+One accessibility point applies to captions especially. Screen readers read every emoji aloud by name, so a caption that begins with eight emojis makes a blind follower sit through eight descriptions before any words. Put emojis at the end of lines and keep the count modest; the [emoji accessibility guide](/blog/emoji-accessibility-screen-readers/) explains why.
 
 ## DM reactions and what they mean
 
@@ -146,14 +146,14 @@ How story reactions tend to read:
 - 😍 or 🔥 on a selfie or a dressed-up photo: a compliment. Between friends it is hype. From an acquaintance, a former partner, or someone who never otherwise messages you, it is often a deliberate way to open a conversation.
 - 😮 on almost anything: surprise, sometimes a prompt for you to explain.
 
-A story reaction is popular as a flirting move precisely because it is deniable: it can be passed off as a casual tap. One reaction means little. A pattern of reactions to every selfie from the same person means more. The [flirty emojis guide](/guides/flirty-emojis-guide/) and [emojis from a guy vs. a girl](/guides/emojis-from-a-guy-vs-a-girl/) cover how to read that without overreading it.
+A story reaction is popular as a flirting move precisely because it is deniable: it can be passed off as a casual tap. One reaction means little. A pattern of reactions to every selfie from the same person means more. The [flirty emojis guide](/blog/flirty-emojis-guide/) and [emojis from a guy vs. a girl](/blog/emojis-from-a-guy-vs-a-girl/) cover how to read that without overreading it.
 
 ## Bio and username emojis
 
 Bios are short, so emojis act as compressed labels. Reading them is mostly literal:
 
 - 📍 plus a city: where the person lives.
-- Flag emojis: nationality, heritage, or languages spoken. Two flags usually mean dual heritage. If you cannot identify one, the [flag emojis guide](/guides/flag-emojis-explained/) can help.
+- Flag emojis: nationality, heritage, or languages spoken. Two flags usually mean dual heritage. If you cannot identify one, the [flag emojis guide](/blog/flag-emojis-explained/) can help.
 - Zodiac symbols such as ♌ [Leo](/emojis/leo/) or ♏ [Scorpio](/emojis/scorpio/): star sign.
 - 🎓 with a year or school: graduation class.
 - 🏳️‍🌈 and 🏳️‍⚧️: the [rainbow flag](/emojis/rainbow-flag/) and [transgender flag](/emojis/transgender-flag/) signal identity or allyship.

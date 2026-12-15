@@ -54,7 +54,7 @@ The codes are the two-letter codes of the ISO 3166-1 standard, the same ones use
 
 When emoji were standardized in 2010, the Japanese carrier sets they came from contained only ten flags: Japan, South Korea, Germany, China, the United States, France, Spain, Italy, Russia and the United Kingdom. Encoding just those ten as characters would have invited an endless argument over which flags deserved to come next, and would have put the Unicode Consortium in the position of deciding what counts as a country.
 
-The pair system avoids both problems. Unicode encoded 26 neutral letters and pointed to an existing international list. Which flags exist is decided by the list of region codes, and what each flag looks like is decided by each platform's designers. Unicode itself does not contain a single flag image. More of that background is in the [history of emoji](/guides/history-of-emoji/).
+The pair system avoids both problems. Unicode encoded 26 neutral letters and pointed to an existing international list. Which flags exist is decided by the list of region codes, and what each flag looks like is decided by each platform's designers. Unicode itself does not contain a single flag image. More of that background is in the [history of emoji](/blog/history-of-emoji/).
 
 ## Subdivision flags: England, Scotland and Wales
 
@@ -87,7 +87,7 @@ The remaining flags in the [flags category](/categories/flags/) are not region f
 - The [transgender flag](/emojis/transgender-flag/) is a white flag joined to the [transgender symbol](/emojis/transgender-symbol/).
 - The [pirate flag](/emojis/pirate-flag/) is a black flag joined to a [skull and crossbones](/emojis/skull-and-crossbones/).
 
-When a device does not support one of these, it shows the parts separately: a white flag next to a rainbow, for example. That fallback is deliberate and is the general behavior described in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/).
+When a device does not support one of these, it shows the parts separately: a white flag next to a rainbow, for example. That fallback is deliberate and is the general behavior described in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/).
 
 ## Why Windows shows letters instead of flags
 
@@ -107,7 +107,7 @@ What you see therefore depends on the program:
 
 Non-country flags such as the rainbow flag and pirate flag do display on Windows, because the font includes those.
 
-Nothing is wrong with the text itself. If you copy the two letters from Notepad into a message and send it to a phone, the recipient sees the flag. If you need to see flags on Windows, read the text in Firefox or in an app that supplies its own images. For typing them, see [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/).
+Nothing is wrong with the text itself. If you copy the two letters from Notepad into a message and send it to a phone, the recipient sees the flag. If you need to see flags on Windows, read the text in Firefox or in an app that supplies its own images. For typing them, see [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).
 
 ## Which flags exist, and the odd ones on the list
 
@@ -119,7 +119,7 @@ Because the list of flags follows region codes instead of a definition of "count
 
 **Places almost nobody lives** have flags too: Antarctica, Bouvet Island, and Heard and McDonald Islands.
 
-**Duplicates** are a side effect. Some territories have a region code but no distinct flag, so platforms show the flag of the governing country. Bouvet Island and Svalbard and Jan Mayen display Norway's flag. The US Outlying Islands display the US flag. Heard and McDonald Islands display Australia's. On most platforms, Clipperton Island and Saint Martin display the French tricolor. They look identical to the [Norway-style](/guides/flags-that-look-alike/) or [France](/emojis/flag-france/) flags in your keyboard, but they are different characters, which matters if you search or filter by flag.
+**Duplicates** are a side effect. Some territories have a region code but no distinct flag, so platforms show the flag of the governing country. Bouvet Island and Svalbard and Jan Mayen display Norway's flag. The US Outlying Islands display the US flag. Heard and McDonald Islands display Australia's. On most platforms, Clipperton Island and Saint Martin display the French tricolor. They look identical to the [Norway-style](/blog/flags-that-look-alike/) or [France](/emojis/flag-france/) flags in your keyboard, but they are different characters, which matters if you search or filter by flag.
 
 **Exceptions to the rule** are a handful of codes that are reserved in the ISO standard without being full entries, such as Ascension Island, Tristan da Cunha, the Canary Islands, and Ceuta and Melilla. The newest flag came this way: Sark, one of the Channel Islands, received a reserved code (CQ), and its flag was added in Emoji 16.0 in 2024.
 
@@ -134,7 +134,7 @@ Two paths remain open:
 1. **New region codes.** When a country or territory is given an official two-letter code, its flag becomes a valid sequence automatically, and platforms add artwork in a later update.
 2. **Design changes.** When a country changes its flag, no new emoji is needed. The code stays the same and each vendor updates its picture, on its own schedule. For a while after any change, different phones may show different designs for the same flag.
 
-So a campaign for a regional or cause-based flag emoji is very unlikely to succeed today. The general rules are in [how new emojis get approved](/guides/how-new-emojis-get-approved/).
+So a campaign for a regional or cause-based flag emoji is very unlikely to succeed today. The general rules are in [how new emojis get approved](/blog/how-new-emojis-get-approved/).
 
 ## Common flag emoji problems and what causes them
 
@@ -142,11 +142,11 @@ So a campaign for a regional or cause-based flag emoji is very unlikely to succe
 
 **Several flags in a row turn into the wrong flags.** Regional indicators are paired off from left to right. If one stray indicator is inserted or deleted in a row of flags with no spaces, every pair after it shifts by one letter, and the rest of the line becomes different flags or loose letters. Putting a space between flags prevents this.
 
-**The flag looks different on another phone.** Each vendor draws its own. Some draw flags as waving cloth, some as flat rectangles or circles, and shades of blue and red vary. That can make similar flags harder to tell apart, a problem covered in [flags that look alike](/guides/flags-that-look-alike/). The broader design differences are in [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+**The flag looks different on another phone.** Each vendor draws its own. Some draw flags as waving cloth, some as flat rectangles or circles, and shades of blue and red vary. That can make similar flags harder to tell apart, a problem covered in [flags that look alike](/blog/flags-that-look-alike/). The broader design differences are in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 
 **A character counter says the flag is 4, 7 or 14 characters.** A country flag is two code points, and each takes two units in the UTF-16 encoding many systems count with. Subdivision flags are much longer. If a form has a tight limit, flags will use more of it than they appear to.
 
-**A screen reader reads "flag: United States."** That is correct behavior; flags are announced by their region name. A username decorated with ten flags is tedious to listen to, a point made in [emoji accessibility and screen readers](/guides/emoji-accessibility-screen-readers/).
+**A screen reader reads "flag: United States."** That is correct behavior; flags are announced by their region name. A username decorated with ten flags is tedious to listen to, a point made in [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/).
 
 ## Using flag emojis well
 
@@ -155,7 +155,7 @@ A flag is a blunt symbol, and a few habits avoid most misunderstandings.
 - **Do not use flags for languages.** The [Spain flag](/emojis/flag-spain/) does not represent Spanish speakers in [Mexico](/emojis/flag-mexico/), and the UK flag does not represent English speakers in [Australia](/emojis/flag-australia/) or [Nigeria](/emojis/flag-nigeria/). Write the language name.
 - **Check look-alikes before posting.** The [Ireland flag](/emojis/flag-ireland/) and the Ivory Coast flag are mirror images, and the mix-up is common every March.
 - **Remember that Windows users may see letters.** If the flag carries the meaning of your message, add the country name.
-- **Be aware of context.** Flags in a bio or display name are read as statements of identity or political position, especially for flags tied to current conflicts, such as [Ukraine](/emojis/flag-ukraine/). That may be exactly what you intend; it is worth being deliberate about it. Regional readings are discussed in [emojis across cultures](/guides/emojis-across-cultures/).
+- **Be aware of context.** Flags in a bio or display name are read as statements of identity or political position, especially for flags tied to current conflicts, such as [Ukraine](/emojis/flag-ukraine/). That may be exactly what you intend; it is worth being deliberate about it. Regional readings are discussed in [emojis across cultures](/blog/emojis-across-cultures/).
 
 If you want to test how well you know them, try the [flag emoji quiz](/flag-emoji-quiz/).
 

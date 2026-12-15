@@ -18,15 +18,18 @@ interface Props {
   keywords?: string[];
   ogImageAlt?: string;
   modified?: string;
-  section?: "emojis" | "categories" | "guides" | "blog" | "quiz" | "search";
+  section?: "emojis" | "categories" | "blog" | "quiz" | "search";
   /** schema.org type for the page node added when `schema` is empty (e.g. "AboutPage"). */
   pageType?: string;
   /** Use the title as given, without the short-title brand suffix. */
   exactTitle?: boolean;
   /** Article section for article:section (emoji category, guide or blog category). */
   articleSection?: string;
+  /** Neighbouring pages of a paginated list (rel="prev"/"next"). */
+  prev?: string;
+  next?: string;
 }
-const { title, description, path, crumbs = [], schema = [], ogType = "website", noindex = false, section, published, modified, ogImage = SITE.ogImage, ogImageAlt = ogImage === SITE.ogImage ? `${SITE.name}: ${SITE.tagline}` : undefined, keywords = [], pageType = "WebPage", exactTitle = false, articleSection } = Astro.props;
+const { title, description, path, crumbs = [], schema = [], ogType = "website", noindex = false, section, published, modified, ogImage = SITE.ogImage, ogImageAlt = ogImage === SITE.ogImage ? `${SITE.name}: ${SITE.tagline}` : undefined, keywords = [], pageType = "WebPage", exactTitle = false, articleSection, prev, next } = Astro.props;
 const canonical = abs(path);
 // Long titles already fill the search snippet; only short ones get the brand suffix.
 const fullTitle = exactTitle || path === "/" || [...title].length > 46 ? title : `${title} | ${SITE.name}`;
@@ -64,11 +67,14 @@ const graph: Record<string, unknown>[] = [
 ];
 if (trail.length)
   graph.push({ "@type": "BreadcrumbList", "@id": crumbId, itemListElement: trail.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: abs(c.href ?? path) })) });
-const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
+// Google wants full datetimes with a time zone on schema dates; content files keep plain YYYY-MM-DD.
+const DATE_KEYS = new Set(["datePublished", "dateModified", "uploadDate"]);
+const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, (k, v) =>
+  DATE_KEYS.has(k) && typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) ? `${v}T00:00:00+00:00` : v,
+).replace(/</g, "\\u003c");
 const nav = [
   { href: "/emojis/", label: "Emojis", key: "emojis" },
   { href: "/categories/", label: "Categories", key: "categories" },
-  { href: "/guides/", label: "Guides", key: "guides" },
   { href: "/blog/", label: "Blog", key: "blog" },
   { href: "/flag-emoji-quiz/", label: "Flag quiz", key: "quiz" },
 ];
@@ -82,6 +88,8 @@ const nav = [
     <meta name="description" content={description} />
     {keywords.length > 0 && <meta name="keywords" content={keywords.join(", ")} />}
     <link rel="canonical" href={canonical} />
+    {prev && <link rel="prev" href={abs(prev)} />}
+    {next && <link rel="next" href={abs(next)} />}
     {!noindex && <link rel="alternate" hreflang="en" href={canonical} />}
     {!noindex && <link rel="alternate" hreflang="x-default" href={canonical} />}
     <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1"} />
@@ -111,7 +119,6 @@ const nav = [
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
-    <link rel="alternate" type="application/rss+xml" title={`${SITE.name} guides`} href="/guides/rss.xml" />
     <link rel="alternate" type="application/rss+xml" title={`${SITE.name} blog`} href="/blog/rss.xml" />
     <link rel="manifest" href="/site.webmanifest" />
     <script type="application/ld+json" set:html={jsonLd} />
@@ -160,8 +167,7 @@ const nav = [
               <li><a href="/emojis/">All emoji meanings</a></li>
               <li><a href="/what-does-this-emoji-mean/">What does this emoji mean?</a></li>
               <li><a href="/categories/">Browse by category</a></li>
-              <li><a href="/guides/">Guides</a></li>
-              <li><a href="/blog/">Emoji news</a></li>
+              <li><a href="/blog/">Emoji blog: guides and news</a></li>
               <li><a href="/emoji-copy-and-paste/">Emoji copy and paste</a></li>
               <li><a href="/text-symbols/">Text symbols</a></li>
               <li><a href="/kaomoji/">Kaomoji</a></li>

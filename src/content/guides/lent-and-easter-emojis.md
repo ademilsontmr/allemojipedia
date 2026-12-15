@@ -49,7 +49,7 @@ keywords:
 
 Lent and Easter are written in emoji with a small, steady set of symbols: the [Latin cross](/emojis/latin-cross/) ✝️, [folded hands](/emojis/folded-hands/) 🙏 and a [purple heart](/emojis/purple-heart/) 💜 for the forty days of Lent, a palm tree 🌴 for Palm Sunday, a quiet ✝️ and candle 🕯️ for Good Friday, and ✝️ 🌅 🕊️ 🤍 ✨ for Easter morning. The main rule is to let the emojis follow the mood of the day: restrained through Lent and Holy Week, joyful from Easter Sunday on.
 
-This guide walks through the season in order, using the 2027 dates on the Western (Latin) calendar: Ash Wednesday on February 10, Palm Sunday on March 21, Good Friday on March 26, Easter Sunday on March 28, and Pentecost on May 16. For the symbols themselves and their history, see the companion guide to [Christian emojis and their meanings](/guides/christian-emojis-meanings/); this one focuses on what to post, and when.
+This guide walks through the season in order, using the 2027 dates on the Western (Latin) calendar: Ash Wednesday on February 10, Palm Sunday on March 21, Good Friday on March 26, Easter Sunday on March 28, and Pentecost on May 16. For the symbols themselves and their history, see the companion guide to [Christian emojis and their meanings](/blog/christian-emojis-meanings/); this one focuses on what to post, and when.
 
 ## The season at a glance: 2027 dates and emojis
 
@@ -97,7 +97,7 @@ A few details that make posts more accurate:
 - **No Alleluia.** In the Latin rite, the Alleluia is not sung or said during Lent. Some people keep it out of their posts until the Easter Vigil, too.
 - **Hourglass.** The hourglass ⏳ is a simple way to count down: "Day 12 of 40 ⏳💜."
 
-Outside church, 💜 alone usually reads as plain affection; the guide to [heart emoji colors](/guides/heart-emoji-colors-meaning/) covers the everyday readings.
+Outside church, 💜 alone usually reads as plain affection; the guide to [heart emoji colors](/blog/heart-emoji-colors-meaning/) covers the everyday readings.
 
 ## Prayer, fasting and almsgiving in emoji
 
@@ -197,7 +197,7 @@ Easter in many countries has two layers: the Christian feast and a spring holida
 | 🍫 | Chocolate bar | None | Easter candy |
 | 🌷 | Tulip | Easter flowers in church | Spring |
 
-The [rabbit](/emojis/rabbit/) 🐇 and rabbit face 🐰 have no Christian meaning; the Easter bunny comes from European folk custom. That does not make them wrong to use, and Christian families send them all the time. But a post that uses only 🐰🥚🍫 reads as "spring candy holiday," while one that adds ✝️ or 🌅 reads as the feast. For audiences of mixed faiths, such as a workplace channel, the secular set plus "Happy Easter" is the inclusive default; the guide to [emojis at work](/guides/emojis-at-work-etiquette/) covers that kind of setting.
+The [rabbit](/emojis/rabbit/) 🐇 and rabbit face 🐰 have no Christian meaning; the Easter bunny comes from European folk custom. That does not make them wrong to use, and Christian families send them all the time. But a post that uses only 🐰🥚🍫 reads as "spring candy holiday," while one that adds ✝️ or 🌅 reads as the feast. For audiences of mixed faiths, such as a workplace channel, the secular set plus "Happy Easter" is the inclusive default; the guide to [emojis at work](/blog/emojis-at-work-etiquette/) covers that kind of setting.
 
 ## The Easter season to Pentecost
 

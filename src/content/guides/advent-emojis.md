@@ -49,7 +49,7 @@ keywords:
 
 There is no Advent wreath emoji or Advent candle emoji, so people build the wreath themselves: one 🕯️ for each Sunday, a bit of green such as 🌲 or 🌿, and colored hearts for the candles, 💜 for violet and 🩷 for the rose candle of the third Sunday. In 2026, Advent begins on Sunday, November 29, so the first line to post is something like 🌿🕯️💜 "First Sunday of Advent."
 
-This guide covers what Advent is, how to build the wreath in emoji, what the four candles are commonly said to mean, the O Antiphons of the last week, and ready-to-post captions for each Sunday. The broader set of faith symbols is in [Christian emojis and their meanings](/guides/christian-emojis-meanings/), and the manger scene is in [nativity emojis](/guides/nativity-emojis/).
+This guide covers what Advent is, how to build the wreath in emoji, what the four candles are commonly said to mean, the O Antiphons of the last week, and ready-to-post captions for each Sunday. The broader set of faith symbols is in [Christian emojis and their meanings](/blog/christian-emojis-meanings/), and the manger scene is in [nativity emojis](/blog/nativity-emojis/).
 
 ## What Advent is, and the 2026 dates
 
@@ -95,13 +95,13 @@ Color carries much of the meaning in Advent emoji, so it helps to know where eac
 
 **Violet.** The color of the season in the Catholic Church and many Protestant churches. Vestments and altar cloths are violet, and three of the four wreath candles usually are too. In emoji: 💜, 🟣, or 🟪. The heart is the friendliest; the circle and square look more like a color swatch, which suits a parish calendar graphic.
 
-**Rose.** On the third Sunday, Gaudete Sunday, Catholic priests may wear rose vestments, and the wreath's third candle is rose or pink. The pink heart 🩷 is the standard stand-in. Unicode has no pink circle or square, so 🩷 is the only plain pink color block. It arrived in Emoji 15.0 (2022); if a reader's phone shows a box, the guide on [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) explains the fix.
+**Rose.** On the third Sunday, Gaudete Sunday, Catholic priests may wear rose vestments, and the wreath's third candle is rose or pink. The pink heart 🩷 is the standard stand-in. Unicode has no pink circle or square, so 🩷 is the only plain pink color block. It arrived in Emoji 15.0 (2022); if a reader's phone shows a box, the guide on [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) explains the fix.
 
 **Blue.** Some Lutheran, Anglican, Episcopal, and Methodist churches use blue for Advent, often described as the color of hope or of the night sky before dawn. Their wreaths may have four blue candles. In emoji: the [blue heart](/emojis/blue-heart/) 💙, 🔵, or 🟦. Blue is also associated with Mary, which is why 💙 shows up in posts for the Immaculate Conception on December 8, a Catholic feast that falls in Advent.
 
 **White.** Many wreaths have a white Christ candle in the center, lit on Christmas Eve or Christmas Day. 🤍 marks it in emoji, and white is the liturgical color of the Christmas season that follows.
 
-For what each heart color signals outside church, see [heart emoji colors and their meanings](/guides/heart-emoji-colors-meaning/). Outside a religious context, 💜 can read as affection or a fandom color, which is another reason to put words like "Advent" beside it.
+For what each heart color signals outside church, see [heart emoji colors and their meanings](/blog/heart-emoji-colors-meaning/). Outside a religious context, 💜 can read as affection or a fandom color, which is another reason to put words like "Advent" beside it.
 
 ## The four candles: hope, peace, joy, love
 
@@ -180,7 +180,7 @@ These are written to work for a parish page, a school, or a family group chat. A
 - The waiting is over. Light the white candle 🕯️🤍🌟
 - Advent ends tonight. Christmas begins 🌟👶🤍
 
-The Christmas Eve lines are where nativity and Christmas emojis take over; for those, see [Christmas emojis and their meanings](/guides/christmas-emojis-meanings/) and the manger-scene captions in the nativity guide.
+The Christmas Eve lines are where nativity and Christmas emojis take over; for those, see [Christmas emojis and their meanings](/blog/christmas-emojis-meanings/) and the manger-scene captions in the nativity guide.
 
 ## Weekday Advent posts and family ideas
 
@@ -200,11 +200,11 @@ Short combos to keep handy:
 - 🌅🌱 hope, new beginnings
 - 📖🕯️ evening reading by candlelight
 
-For more on stringing emojis into a readable sequence, the guide to [emoji combos](/guides/emoji-combos-ideas/) has general rules that apply here too.
+For more on stringing emojis into a readable sequence, the guide to [emoji combos](/blog/emoji-combos-ideas/) has general rules that apply here too.
 
 ## Dos and don'ts for Advent posts
 
-Advent is a short season with a distinct mood, and the commonest mistake is treating it as early Christmas. The secular holiday season starts after [Thanksgiving](/guides/thanksgiving-emojis/) and [Black Friday](/guides/black-friday-emojis/), and that is fine for shopping posts, but church and family faith posts usually keep the waiting. For a full overview of the season's customs and readings, this [complete Catholic guide to Advent](https://guidecatholic.com/blog/complete-catholic-advent-guide/) is a good companion.
+Advent is a short season with a distinct mood, and the commonest mistake is treating it as early Christmas. The secular holiday season starts after [Thanksgiving](/blog/thanksgiving-emojis/) and [Black Friday](/blog/black-friday-emojis/), and that is fine for shopping posts, but church and family faith posts usually keep the waiting. For a full overview of the season's customs and readings, this [complete Catholic guide to Advent](https://guidecatholic.com/blog/complete-catholic-advent-guide/) is a good companion.
 
 **Do:**
 

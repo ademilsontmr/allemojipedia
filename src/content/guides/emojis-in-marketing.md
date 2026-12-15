@@ -59,11 +59,11 @@ Email is the channel with the most technical variation, because you do not contr
 
 ### How subject line emojis render
 
-Each mail client draws emojis with whatever font or image set it has. Apple Mail uses Apple's artwork, Gmail on the web uses Google's designs, and Outlook on Windows uses Microsoft's emoji font. The same [party popper](/emojis/party-popper/) therefore looks different to different subscribers, and older desktop software may show a flat monochrome symbol or an empty box. Differences between vendors are covered in [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+Each mail client draws emojis with whatever font or image set it has. Apple Mail uses Apple's artwork, Gmail on the web uses Google's designs, and Outlook on Windows uses Microsoft's emoji font. The same [party popper](/emojis/party-popper/) therefore looks different to different subscribers, and older desktop software may show a flat monochrome symbol or an empty box. Differences between vendors are covered in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 
 Practical consequences:
 
-- **Stick to established emojis.** Anything approved in the last couple of years will be missing on a share of devices. The symptoms and causes are explained in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/).
+- **Stick to established emojis.** Anything approved in the last couple of years will be missing on a share of devices. The symptoms and causes are explained in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/).
 - **Avoid emojis whose designs diverge.** Faces with subtle expressions vary most. Objects and symbols vary least.
 - **Send yourself tests** on at least an iPhone, an Android phone, Gmail on the web and desktop Outlook before a large send.
 
@@ -111,7 +111,7 @@ Social platforms are where emojis are most at home and where the conventions cha
 
 **Character budgets.** X counts every emoji as two characters toward its limit, regardless of how the emoji is built internally. Other platforms have their own counting rules, so check the counter, not your own estimate.
 
-**Comments and replies.** This is where brands most often try on platform slang, such as the [skull](/emojis/skull/) for "that's hilarious" or the [loudly crying face](/emojis/loudly-crying-face/) for laughter. It can work for brands whose community managers actually live in that culture. It fails when the usage is a year stale or when a serious customer complaint gets a jokey reply. The current conventions are in the guides to [Instagram emoji meanings](/guides/instagram-emoji-meanings/), [TikTok emoji meanings](/guides/tiktok-emoji-meanings/) and [Gen Z emoji slang](/guides/gen-z-emoji-slang/).
+**Comments and replies.** This is where brands most often try on platform slang, such as the [skull](/emojis/skull/) for "that's hilarious" or the [loudly crying face](/emojis/loudly-crying-face/) for laughter. It can work for brands whose community managers actually live in that culture. It fails when the usage is a year stale or when a serious customer complaint gets a jokey reply. The current conventions are in the guides to [Instagram emoji meanings](/blog/instagram-emoji-meanings/), [TikTok emoji meanings](/blog/tiktok-emoji-meanings/) and [Gen Z emoji slang](/blog/gen-z-emoji-slang/).
 
 **Campaign mechanics.** Emojis have occasionally been the campaign itself. Domino's let customers in the United States order by tweeting a pizza emoji in 2015, Chevrolet issued a press release written in emojis the same year, and WWF ran a fundraising campaign built around emojis of endangered animals. Oxford Dictionaries naming the [face with tears of joy](/emojis/face-with-tears-of-joy/) its Word of the Year for 2015 marked the peak of that novelty. A decade on, an emoji stunt is no longer news by itself; it needs a real idea behind it. World Emoji Day on July 17, the date shown on the calendar emoji on many platforms, remains a reliable hook for light content.
 
@@ -135,11 +135,11 @@ Vendors redraw emojis. The best-known case is the pistol, which Apple changed to
 
 ### Culture and region
 
-A gesture that is positive at home can be rude elsewhere. The [thumbs up](/emojis/thumbs-up/) and OK hand are the standard examples, and color symbolism differs too. If a campaign crosses borders, have someone local review it; the specifics are in [emojis across cultures](/guides/emojis-across-cultures/). For skin-toned gestures, the long-standing brand convention is the default yellow, as explained in [emoji skin tones](/guides/emoji-skin-tones-explained/).
+A gesture that is positive at home can be rude elsewhere. The [thumbs up](/emojis/thumbs-up/) and OK hand are the standard examples, and color symbolism differs too. If a campaign crosses borders, have someone local review it; the specifics are in [emojis across cultures](/blog/emojis-across-cultures/). For skin-toned gestures, the long-standing brand convention is the default yellow, as explained in [emoji skin tones](/blog/emoji-skin-tones-explained/).
 
 ### Accessibility
 
-Screen readers speak each emoji's name aloud. A subject line that begins with three emojis makes a blind subscriber listen to three descriptions before the first word of your offer. Keep emojis few, put them after the words, and never let one carry information, such as a discount or a date, that is not also written out. The full guidance is in [emoji accessibility and screen readers](/guides/emoji-accessibility-screen-readers/).
+Screen readers speak each emoji's name aloud. A subject line that begins with three emojis makes a blind subscriber listen to three descriptions before the first word of your offer. Keep emojis few, put them after the words, and never let one carry information, such as a discount or a date, that is not also written out. The full guidance is in [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/).
 
 ### Legal and policy points
 
@@ -158,9 +158,9 @@ Whether to use emojis at all is a brand decision before it is a tactical one.
 2. **Define a small house set.** Five to ten emojis that fit the brand, with a note on what each is for, keeps a team consistent and avoids the random-emoji look.
 3. **Set the no-go situations.** Outages, security incidents, recalls, bereavement, layoffs, legal notices, payment failures and anything involving health or money trouble get no emojis.
 4. **Decide who can improvise.** Reactive social replies need latitude; scheduled email does not.
-5. **Write it down.** Put the rules in the style guide beside capitalization and tone, the same way you would document internal norms for [emojis at work](/guides/emojis-at-work-etiquette/).
+5. **Write it down.** Put the rules in the style guide beside capitalization and tone, the same way you would document internal norms for [emojis at work](/blog/emojis-at-work-etiquette/).
 
-Seasonal sends are the easiest place to start, because the emoji vocabulary is obvious and expected. A [Christmas tree](/emojis/christmas-tree/) in December surprises nobody; see [Christmas emoji meanings](/guides/christmas-emojis-meanings/) for options beyond the obvious.
+Seasonal sends are the easiest place to start, because the emoji vocabulary is obvious and expected. A [Christmas tree](/emojis/christmas-tree/) in December surprises nobody; see [Christmas emoji meanings](/blog/christmas-emojis-meanings/) for options beyond the obvious.
 
 ## How to test emojis on your own audience
 

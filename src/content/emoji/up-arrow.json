@@ -1,0 +1,111 @@
+{
+  "slug": "up-arrow",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "title": "Up Arrow Emoji ⬆️ Meaning: “This,” Upvotes, and Going Up",
+  "description": "The ⬆️ up arrow emoji usually means \"see above\" or \"I agree with that,\" and also stands for upvotes, increases, and leveling up. Read each use in context.",
+  "summary": "The ⬆️ up arrow emoji points upward, and in chats it most often means \"see the message above\" or \"this, exactly.\" It also stands for an upvote, a rise in numbers or prices, moving up a level or rank, and literal directions like upstairs or north.",
+  "meaning": [
+    "In a busy thread, ⬆️ is a pointer back in time. Replying with the arrow alone says \"read what was just posted\" or, more often, \"what they said.\" It is the quickest way to agree with someone without repeating their point, and in work channels it doubles as a polite nudge when a question has gone unanswered: \"⬆️ any thoughts on this?\"",
+    "The upvote meaning comes from forums and voting systems where an upward arrow adds support. People use ⬆️ in comments and chats to endorse an idea, much like a thumbs up but with a hint of internet culture. Reddit users in particular recognize it, although the arrow on Reddit itself is the site's own icon rather than this emoji.",
+    "Numbers going up are the other big theme. Sales ⬆️, followers ⬆️, temperature ⬆️: the arrow compresses \"increased\" into one symbol, and it works for bad news too, as in rent ⬆️. Gamers and fitness posts use it for leveling up or setting a personal best, and in lists of pros and cons it can mark the positives.",
+    "There is also plain wayfinding. ⬆️ can mean upstairs, straight ahead, north on a map, or scroll up, and in directions sent by text it often marks the next floor or the way to an exit. The 2010 Unicode release brought it in as one of eight compass arrows. The tone of the emoji is neutral; whether it signals agreement, a gentle chase, or progress depends entirely on what it is attached to."
+  ],
+  "contexts": [
+    {
+      "label": "At work",
+      "body": "On Slack and Teams, a lone ⬆️ under a colleague's message means \"I agree\" or \"same question here.\" Posting ⬆️ under your own unanswered message is a soft bump that avoids repeating it. Reports and dashboards use the arrow for metrics that increased, usually alongside ⬇️ for drops."
+    },
+    {
+      "label": "Among friends",
+      "body": "Friends answer ⬆️ when someone has already said what they were going to say, especially for votes on plans: \"⬆️ what Sam said, tacos.\" It also points newcomers to an earlier message containing the address, time, or link, saving everyone from posting it again."
+    },
+    {
+      "label": "In gaming and fitness",
+      "body": "Players post ⬆️ with a rank or level to celebrate climbing, and streamers use it for upgrades and stat boosts. Gym and running updates use it for heavier lifts or faster times. The emoji reads as progress, a small win worth sharing."
+    }
+  ],
+  "examples": [
+    {
+      "text": "⬆️ this, couldn't have said it better",
+      "meaning": "Full agreement with the message posted just before."
+    },
+    {
+      "text": "⬆️ bumping this, still need a reviewer",
+      "meaning": "A polite reminder that an earlier request is still open."
+    },
+    {
+      "text": "Address is ⬆️ in the pinned message",
+      "meaning": "Directing someone to information already shared further up the chat."
+    },
+    {
+      "text": "Squat PR ⬆️ 5 kg this month",
+      "meaning": "Proud fitness update about an increase in weight lifted."
+    },
+    {
+      "text": "Electric bill ⬆️ again 😩",
+      "meaning": "Complaining that a cost has gone up."
+    },
+    {
+      "text": "Finally hit Diamond ⬆️⬆️",
+      "meaning": "Celebrating a promotion to a higher rank in a game."
+    }
+  ],
+  "combos": [
+    {
+      "combo": "⬆️⬇️",
+      "meaning": "Ups and downs, or a stat comparison showing one figure rising and another falling."
+    },
+    {
+      "combo": "⬆️💯",
+      "meaning": "Strong agreement with the previous message, as in \"this, completely.\""
+    },
+    {
+      "combo": "⬆️📈",
+      "meaning": "Growth and gains, common in business updates and investment chatter."
+    },
+    {
+      "combo": "⬆️⬆️⬇️⬇️",
+      "meaning": "The start of the famous Konami code, a nod to classic video games."
+    }
+  ],
+  "confusedWith": [
+    {
+      "slug": "upwards-button",
+      "difference": "🔼 is a small triangle on a button, borrowed from media and menu controls. It suggests increasing or moving up a list. ⬆️ is a full arrow and is the usual choice for \"see above\" and upvotes."
+    },
+    {
+      "slug": "right-arrow-curving-up",
+      "difference": "⤴️ starts horizontally and bends upward, so it implies a turn or a rise after a change. It is used for redirection and growth curves, not for pointing to the previous message."
+    },
+    {
+      "slug": "backhand-index-pointing-up",
+      "difference": "👆 is a hand pointing up and feels more personal, sometimes cheeky. It is often used for \"this\" in the same way, but the arrow is more neutral and better suited to work chat."
+    }
+  ],
+  "avoid": [
+    "Do not answer a detailed question with only ⬆️ if the earlier message is far up the thread; readers may not know which one you mean.",
+    "Avoid repeatedly bumping your own message with ⬆️ in a short time, which can come across as impatient.",
+    "In a formal report, write \"increased by 12 percent\" instead of relying on an arrow that screen readers announce without context."
+  ],
+  "design": "A thick arrow pointing straight up. On most platforms it shares the look of its directional siblings, typically white on a blue or gray square tile. The character itself is the text symbol upwards black arrow, which is shown as a plain black arrow unless the emoji variation selector is present, so some apps display it without the tile.",
+  "faqs": [
+    {
+      "q": "What does ⬆️ mean when someone replies with just the arrow?",
+      "a": "It almost always points to the message right above it. Depending on context it means \"I agree with that,\" \"see what was just said,\" or, under their own message, \"bumping this because nobody answered.\""
+    },
+    {
+      "q": "Why does ⬆️ sometimes appear as a plain black arrow?",
+      "a": "The up arrow began as a text character. It turns into the colorful emoji only when an invisible variation selector, U+FE0F, follows it. Some apps, fonts, and copy-paste routes drop that selector, leaving a monochrome arrow."
+    },
+    {
+      "q": "Is ⬆️ the Reddit upvote emoji?",
+      "a": "It is commonly used to mean upvote, and Reddit users read it that way. Reddit's real voting buttons are part of its interface, though, and posting ⬆️ in a comment does not register a vote."
+    },
+    {
+      "q": "Which shortcode inserts ⬆️?",
+      "a": "Slack, Discord, and GitHub all accept :arrow_up:. In Slack, adding it as a reaction to a message is a common way to show agreement or to vote for an option."
+    }
+  ],
+  "related": ["right-arrow", "backhand-index-pointing-up", "index-pointing-up", "chart-increasing", "up-button", "rocket"]
+}

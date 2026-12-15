@@ -120,7 +120,7 @@ Macs put many symbols on the keyboard behind the Option key. With the standard U
 - Option+semicolon gives …
 - Option+equals gives ≠
 
-For everything else, press Control+Command+Space to open the Character Viewer. Click the expand button in its corner to browse categories such as arrows, bullets and stars, currency symbols, and math symbols, or type a name like "arrow" into the search field. The Mac emoji guide, [how to get emojis on a Mac](/guides/how-to-get-emojis-on-mac/), walks through the same viewer in more detail.
+For everything else, press Control+Command+Space to open the Character Viewer. Click the expand button in its corner to browse categories such as arrows, bullets and stars, currency symbols, and math symbols, or type a name like "arrow" into the search field. The Mac emoji guide, [how to get emojis on a Mac](/blog/how-to-get-emojis-on-mac/), walks through the same viewer in more detail.
 
 ## How to type symbols on iPhone and Android
 
@@ -131,11 +131,11 @@ For symbols you use often, set up a shortcut so a short code expands into the sy
 - **iPhone:** Settings > General > Keyboard > Text Replacement. Paste the symbol as the phrase and choose a shortcut, such as "chk" for ✓.
 - **Android:** Gboard's personal dictionary lets you add a word with a shortcut that suggests it as you type.
 
-The guide to [typing emojis on any device](/guides/how-to-type-emojis-on-any-device/) covers the keyboard settings for each platform.
+The guide to [typing emojis on any device](/blog/how-to-type-emojis-on-any-device/) covers the keyboard settings for each platform.
 
 ## Why a symbol shows as a box
 
-If a symbol turns into an empty rectangle, a box with a question mark, or a box with a code inside it, the font on that device has no drawing for that character. The character arrived correctly; there is just nothing to show. Older phones and computers, minimal fonts in some apps, and games with their own fonts are the usual causes. Every symbol on this page was chosen because it displays on current iPhone, Android, Windows and Mac systems, but a reader on an old device may still see boxes. The full explanation and fixes are in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/).
+If a symbol turns into an empty rectangle, a box with a question mark, or a box with a code inside it, the font on that device has no drawing for that character. The character arrived correctly; there is just nothing to show. Older phones and computers, minimal fonts in some apps, and games with their own fonts are the usual causes. Every symbol on this page was chosen because it displays on current iPhone, Android, Windows and Mac systems, but a reader on an old device may still see boxes. The full explanation and fixes are in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/).
 
 ## Symbols and screen readers
 

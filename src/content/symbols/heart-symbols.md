@@ -78,7 +78,7 @@ Heart colors are conventions, not rules. The person reading your message brings 
 | 💔 | Heartbreak, disappointment, playful sadness |
 | ❤️‍🔥 | Passion, intense love, something exciting |
 
-Each heart has its own page with the name, keywords and how people use it: the [red heart](/emojis/red-heart/), [pink heart](/emojis/pink-heart/), [green heart](/emojis/green-heart/), [blue heart](/emojis/blue-heart/), [purple heart](/emojis/purple-heart/), [black heart](/emojis/black-heart/), [white heart](/emojis/white-heart/), [broken heart](/emojis/broken-heart/) and [heart on fire](/emojis/heart-on-fire/). For a full comparison of every color and variant, read the [heart emoji colors guide](/guides/heart-emoji-colors-meaning/). If someone sent you a heart and you are not sure what they meant, [what does this emoji mean](/what-does-this-emoji-mean/) lets you look up any emoji by pasting it.
+Each heart has its own page with the name, keywords and how people use it: the [red heart](/emojis/red-heart/), [pink heart](/emojis/pink-heart/), [green heart](/emojis/green-heart/), [blue heart](/emojis/blue-heart/), [purple heart](/emojis/purple-heart/), [black heart](/emojis/black-heart/), [white heart](/emojis/white-heart/), [broken heart](/emojis/broken-heart/) and [heart on fire](/emojis/heart-on-fire/). For a full comparison of every color and variant, read the [heart emoji colors guide](/blog/heart-emoji-colors-meaning/). If someone sent you a heart and you are not sure what they meant, [what does this emoji mean](/what-does-this-emoji-mean/) lets you look up any emoji by pasting it.
 
 Text hearts do not carry color meanings at all. ♡ and ♥ say "heart" and nothing more, which makes them a safe choice when you want a friendly sign-off without picking a color.
 

@@ -114,9 +114,9 @@ For more fruit, vegetables, and dishes, browse the [food and drink](/categories/
 
 Thanksgiving is the one holiday named after a feeling, and a few emojis carry that feeling better than any food.
 
-**🙏 [Folded hands](/emojis/folded-hands/).** In the US this reads as "thank you" or "grateful" first and prayer second, which makes it a good fit for both secular and religious greetings. "So thankful for you all 🙏" works in any family chat. (In parts of East and South Asia the same gesture is a greeting or apology; the [hand gesture guide](/guides/hand-gesture-emojis-meaning/) covers those differences.)
+**🙏 [Folded hands](/emojis/folded-hands/).** In the US this reads as "thank you" or "grateful" first and prayer second, which makes it a good fit for both secular and religious greetings. "So thankful for you all 🙏" works in any family chat. (In parts of East and South Asia the same gesture is a greeting or apology; the [hand gesture guide](/blog/hand-gesture-emojis-meaning/) covers those differences.)
 
-**Autumn-colored hearts.** The [orange heart](/emojis/orange-heart/) 🧡 and [brown heart](/emojis/brown-heart/) 🤎 match the season and are softer than a red heart, so they work for friends, in-laws, and coworkers you like. A [yellow heart](/emojis/yellow-heart/) 💛 is friendly and warm without any romantic undertone. The [heart colors guide](/guides/heart-emoji-colors-meaning/) explains what each shade tends to signal.
+**Autumn-colored hearts.** The [orange heart](/emojis/orange-heart/) 🧡 and [brown heart](/emojis/brown-heart/) 🤎 match the season and are softer than a red heart, so they work for friends, in-laws, and coworkers you like. A [yellow heart](/emojis/yellow-heart/) 💛 is friendly and warm without any romantic undertone. The [heart colors guide](/blog/heart-emoji-colors-meaning/) explains what each shade tends to signal.
 
 **🫶 [Heart hands](/emojis/heart-hands/)** and **🤗 hugging face** say "love you, see you soon." **🫂 [People hugging](/emojis/people-hugging/)** is the more literal hug, good for reunions and for anyone spending the day apart from family.
 
@@ -131,7 +131,7 @@ For many households Thanksgiving Day has a schedule: the parade in the morning, 
 - **📺 🛋️ 🍿** Watching from the couch.
 - **😴 [Sleeping face](/emojis/sleeping-face/)** and **🥱 yawning face.** The food coma. 🫃 pregnant man is also used jokingly for a very full stomach; keep that one for friends who share your sense of humor.
 
-Black Friday starts the next morning, and the emoji set shifts toward 🛍️ and 🏷️. That vocabulary has its own guide: [Black Friday emojis](/guides/black-friday-emojis/).
+Black Friday starts the next morning, and the emoji set shifts toward 🛍️ and 🏷️. That vocabulary has its own guide: [Black Friday emojis](/blog/black-friday-emojis/).
 
 ## Greetings and captions you can copy
 
@@ -165,7 +165,7 @@ Friendsgiving, a Thanksgiving-style dinner with friends rather than relatives, i
 - We're grateful for your partnership this year. Happy Thanksgiving 🍁
 - Our team is out November 26-27 and back Monday. Happy Thanksgiving 🦃
 
-For clients, one emoji at the end of the sentence is enough. The [workplace emoji etiquette guide](/guides/emojis-at-work-etiquette/) covers tone in Slack, Teams, and email more generally, and if you are writing a promotional email, [emojis in marketing](/guides/emojis-in-marketing/) explains how they behave in subject lines.
+For clients, one emoji at the end of the sentence is enough. The [workplace emoji etiquette guide](/blog/emojis-at-work-etiquette/) covers tone in Slack, Teams, and email more generally, and if you are writing a promotional email, [emojis in marketing](/blog/emojis-in-marketing/) explains how they behave in subject lines.
 
 ### Photo captions
 
@@ -191,7 +191,7 @@ Short sequences can stand in for a whole sentence. These are common and easy to 
 | 🍁🇨🇦🦃 | Happy Canadian Thanksgiving |
 | 🦃➡️🎄 | Thanksgiving is over, Christmas season begins |
 
-The last one is popular on the Friday after the holiday, when many households put up their Christmas trees. When December arrives, the [Christmas emoji guide](/guides/christmas-emojis-meanings/) picks up where this one leaves off. For the general method behind sequences like these, see [emoji combos and ideas](/guides/emoji-combos-ideas/).
+The last one is popular on the Friday after the holiday, when many households put up their Christmas trees. When December arrives, the [Christmas emoji guide](/blog/christmas-emojis-meanings/) picks up where this one leaves off. For the general method behind sequences like these, see [emoji combos and ideas](/blog/emoji-combos-ideas/).
 
 ## Canadian Thanksgiving and other harvest holidays
 
@@ -203,11 +203,11 @@ A note on history: the holiday's origin story centers on a 1621 harvest meal sha
 
 ## Making sure your emojis display and land well
 
-**Designs vary by platform.** The turkey, pie, and sweet potato look noticeably different on Apple, Google, Samsung, and Microsoft devices, down to the color of the pie crust and the pose of the bird. The meaning survives, but a color-coordinated caption may not match on the other person's phone. [iPhone vs. Android emojis](/guides/iphone-vs-android-emojis/) shows why.
+**Designs vary by platform.** The turkey, pie, and sweet potato look noticeably different on Apple, Google, Samsung, and Microsoft devices, down to the color of the pie crust and the pose of the bird. The meaning survives, but a color-coordinated caption may not match on the other person's phone. [iPhone vs. Android emojis](/blog/iphone-vs-android-emojis/) shows why.
 
-**Newer emojis can break.** 🫛 pea pod, 🫚 ginger root, and 🫃 pregnant man are newer additions. On an older phone they can appear as empty boxes; the [guide to emojis showing as boxes](/guides/why-emojis-show-as-boxes/) explains the fix. The family emoji 👨‍👩‍👧‍👦 is a joined sequence and can split into four separate people on outdated software.
+**Newer emojis can break.** 🫛 pea pod, 🫚 ginger root, and 🫃 pregnant man are newer additions. On an older phone they can appear as empty boxes; the [guide to emojis showing as boxes](/blog/why-emojis-show-as-boxes/) explains the fix. The family emoji 👨‍👩‍👧‍👦 is a joined sequence and can split into four separate people on outdated software.
 
-**Do not spell out the message in pictures.** Screen readers announce each emoji by name, so "🦃🦃🦃🦃" is heard as "turkey" four times. The [accessibility guide](/guides/emoji-accessibility-screen-readers/) has more on writing messages that work for everyone.
+**Do not spell out the message in pictures.** Screen readers announce each emoji by name, so "🦃🦃🦃🦃" is heard as "turkey" four times. The [accessibility guide](/blog/emoji-accessibility-screen-readers/) has more on writing messages that work for everyone.
 
 ## A rule of thumb before you hit send
 

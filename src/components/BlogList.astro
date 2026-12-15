@@ -1,0 +1,56 @@
+---
+// One page of the blog's article list (9 per page). /blog/ is page 1; /blog/page/<n>/ the rest.
+import Base from "@/layouts/Base.astro";
+import ArticleCard from "@/components/ArticleCard.astro";
+import { abs, SITE } from "@/lib/site";
+import { allArticles, blogPageUrl, PER_PAGE } from "@/lib/blog";
+interface Props { page: number }
+const { page } = Astro.props;
+const articles = await allArticles();
+const pages = Math.max(1, Math.ceil(articles.length / PER_PAGE));
+const items = articles.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+const first = (page - 1) * PER_PAGE + 1, last = first + items.length - 1;
+const path = blogPageUrl(page);
+const title = page === 1 ? "Emoji Blog: Meanings, Slang, How-Tos and Emoji News" : `Emoji Blog, Page ${page} of ${pages}: Meanings, How-Tos and News`;
+const description = page === 1
+  ? "The Allemojipedia emoji blog: articles on emoji meanings, Gen Z slang, heart colors and flags, how-tos for every device, and what each new Unicode release brings."
+  : `Page ${page} of the Allemojipedia emoji blog: articles ${first} to ${last} of ${articles.length} on emoji meanings, slang, flags, how-tos and new Unicode emojis.`;
+const keywords = page === 1 ? ["emoji blog", "emoji articles", "emoji meanings blog"] : [`emoji blog page ${page}`];
+const blogNode = { "@type": "Blog", "@id": abs("/blog/#blog"), name: `${SITE.name} Blog`, url: abs("/blog/"), inLanguage: "en", publisher: { "@id": abs("/#org") } };
+const schema = [
+  page === 1 ? { ...blogNode, description } : { "@type": "CollectionPage", name: title, description, url: abs(path), isPartOf: { "@id": abs("/blog/#blog") } },
+  { "@type": "ItemList", itemListOrder: "https://schema.org/ItemListOrderDescending", numberOfItems: items.length,
+    itemListElement: items.map((a, i) => ({ "@type": "ListItem", position: first + i, url: abs(a.url), name: a.title })) },
+];
+const crumbs = page === 1 ? [{ name: "Blog" }] : [{ name: "Blog", href: "/blog/" }, { name: `Page ${page}` }];
+// Page links shown: first, last, current and its neighbours, with gaps marked.
+const shown = [...new Set([1, page - 1, page, page + 1, pages])].filter((n) => n >= 1 && n <= pages).sort((a, b) => a - b);
+---
+<Base title={title} description={description} path={path} keywords={keywords} section="blog" schema={schema} crumbs={crumbs}
+  prev={page > 1 ? blogPageUrl(page - 1) : undefined} next={page < pages ? blogPageUrl(page + 1) : undefined}>
+  <div class="wrap">
+    <header class="article-hero prose">
+      <p class="eyebrow">Allemojipedia Blog</p>
+      <h1>{page === 1 ? "Emoji blog" : `Emoji blog: page ${page} of ${pages}`}</h1>
+      {page === 1
+        ? <p class="lead">Articles for when a single emoji page is not enough: what emojis mean in real conversations, how slang and tone change between apps and generations, practical how-tos, and what each new Unicode release brings to your phone.</p>
+        : <p class="lead">Articles {first} to {last} of {articles.length}, newest first.</p>}
+    </header>
+    <ul class="grid cols-3 article-grid">{items.map((a) => <li><ArticleCard article={a} headingLevel="h2" /></li>)}</ul>
+    {pages > 1 && (
+      <nav class="pager" aria-label="Blog pages">
+        {page > 1 ? <a class="pager-step" href={blogPageUrl(page - 1)} rel="prev">← Newer</a> : <span class="pager-step" aria-hidden="true">← Newer</span>}
+        <ol>
+          {shown.map((n, i) => (
+            <>
+              {i > 0 && n - shown[i - 1] > 1 && <li class="gap" aria-hidden="true">…</li>}
+              <li>{n === page ? <span aria-current="page">{n}</span> : <a href={blogPageUrl(n)} aria-label={`Page ${n}`}>{n}</a>}</li>
+            </>
+          ))}
+        </ol>
+        {page < pages ? <a class="pager-step" href={blogPageUrl(page + 1)} rel="next">Older →</a> : <span class="pager-step" aria-hidden="true">Older →</span>}
+      </nav>
+    )}
+    <p class="muted" style="margin-top:32px">Follow along with the <a href="/blog/rss.xml">blog RSS feed</a>.</p>
+  </div>
+</Base>

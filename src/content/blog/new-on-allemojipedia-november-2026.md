@@ -37,9 +37,9 @@ Every meaning page now also leads with a one-tap copy button, so the page you la
 
 ## Three new guides
 
-- [Is there a seahorse emoji?](/guides/is-there-a-seahorse-emoji/) No, not even in the latest release, and the guide explains why so many people remember one.
-- [How to get emojis on a Mac](/guides/how-to-get-emojis-on-mac/): the shortcut, the Globe key, the Character Viewer and fixes.
-- [How to do emojis on a Chromebook](/guides/how-to-do-emojis-on-chromebook/): the shortcut, the right-click menu, tablet mode and school devices.
+- [Is there a seahorse emoji?](/blog/is-there-a-seahorse-emoji/) No, not even in the latest release, and the guide explains why so many people remember one.
+- [How to get emojis on a Mac](/blog/how-to-get-emojis-on-mac/): the shortcut, the Globe key, the Character Viewer and fixes.
+- [How to do emojis on a Chromebook](/blog/how-to-do-emojis-on-chromebook/): the shortcut, the right-click menu, tablet mode and school devices.
 
 ## An emoji news blog
 

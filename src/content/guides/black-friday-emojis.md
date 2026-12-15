@@ -87,7 +87,7 @@ A few of these deserve a closer look.
 
 ## How stores use emojis in Black Friday campaigns
 
-The general rules for brand emojis are covered in depth in our guide to [emojis in marketing](/guides/emojis-in-marketing/). Black Friday adds its own pressure: every retailer is sending at the same time, inboxes and notification trays fill up, and the temptation is to out-shout everyone. Emojis can help a message stand out, but only when the words carry the offer.
+The general rules for brand emojis are covered in depth in our guide to [emojis in marketing](/blog/emojis-in-marketing/). Black Friday adds its own pressure: every retailer is sending at the same time, inboxes and notification trays fill up, and the temptation is to out-shout everyone. Emojis can help a message stand out, but only when the words carry the offer.
 
 ### Email subject lines
 
@@ -104,7 +104,7 @@ A subject line has a few dozen visible characters on a phone, so an emoji takes 
 
 - Stack three or more emojis, especially 🚨💸🔥, which looks like the junk you are trying not to resemble
 - Use an emoji in place of the discount ("🔥🔥🔥 inside") so readers have to open to learn anything
-- Rely on newer emojis that some older phones show as boxes; see [why emojis show as boxes](/guides/why-emojis-show-as-boxes/)
+- Rely on newer emojis that some older phones show as boxes; see [why emojis show as boxes](/blog/why-emojis-show-as-boxes/)
 - Repeat the same emoji in every send of the week, which trains people to skip it
 
 An emoji alone is not known to send email to spam. Filters weigh sender reputation, authentication and complaint rates. What emojis can do is make a message look like spam to a human, and human complaints are what hurt deliverability.
@@ -119,11 +119,11 @@ Any emoji in a text changes the encoding from GSM-7 to UCS-2, which drops the li
 
 ### Social posts and stories
 
-Social captions have more room, and audiences on Instagram and TikTok expect more emoji. Even so, a clean pattern works best: an emoji that sets the theme, the offer in words, the dates, then the call to action. Emoji bullet lists (check mark for each perk, a pointing hand toward the link) make long captions scannable. For platform habits, see [Instagram emoji meanings](/guides/instagram-emoji-meanings/) and TikTok emoji meanings.
+Social captions have more room, and audiences on Instagram and TikTok expect more emoji. Even so, a clean pattern works best: an emoji that sets the theme, the offer in words, the dates, then the call to action. Emoji bullet lists (check mark for each perk, a pointing hand toward the link) make long captions scannable. For platform habits, see [Instagram emoji meanings](/blog/instagram-emoji-meanings/) and TikTok emoji meanings.
 
 ## Accessibility and the spam look
 
-Screen readers announce each emoji by its name. A subject line that reads "🚨🚨🔥 BLACK FRIDAY 💸💸" is heard as "police car light, police car light, fire, Black Friday, money with wings, money with wings," which is slow and confusing before the reader learns the offer. Our [emoji accessibility guide](/guides/emoji-accessibility-screen-readers/) explains the details; the short version for sale copy:
+Screen readers announce each emoji by its name. A subject line that reads "🚨🚨🔥 BLACK FRIDAY 💸💸" is heard as "police car light, police car light, fire, Black Friday, money with wings, money with wings," which is slow and confusing before the reader learns the offer. Our [emoji accessibility guide](/blog/emoji-accessibility-screen-readers/) explains the details; the short version for sale copy:
 
 1. Put words first, emoji second, or keep the emoji at the very start as a single marker.
 2. Never let an emoji carry information that the text does not, such as using 🆓 instead of writing "free shipping."
@@ -169,7 +169,7 @@ Customers use Black Friday emojis very differently from stores. In group chats, 
 
 - [Eyes](/emojis/eyes/) 👀 under a link means "I'm looking at this" or "you need to see this."
 - [Loudly crying face](/emojis/loudly-crying-face/) 😭 means a deal is too good, or an item sold out before you got there. Context decides which.
-- [Skull](/emojis/skull/) 💀 is the Gen Z "I'm dead" reaction, used for a ridiculous price, a chaotic store line or a cart total. More in our [Gen Z emoji slang guide](/guides/gen-z-emoji-slang/).
+- [Skull](/emojis/skull/) 💀 is the Gen Z "I'm dead" reaction, used for a ridiculous price, a chaotic store line or a cart total. More in our [Gen Z emoji slang guide](/blog/gen-z-emoji-slang/).
 - 💸 or face with peeking eye 🫣 admit to overspending.
 - Fire 🔥 or 💯 approves a friend's find.
 - Money-mouth face 🤑 celebrates a steal.
@@ -181,7 +181,7 @@ Example group-chat exchanges:
 - "Cart total 💀" / "show us 🫣"
 - "Got the TV 🤑 line was out the door" / "🔥🔥"
 
-Family chats tend to be more practical: 🎁 for "this would be a good gift for Mom," 📦 for "mine shipped," and ✅ to mark a gift as bought so nobody duplicates it. If you are coordinating a gift list in WhatsApp, our guide to [WhatsApp emoji meanings](/guides/whatsapp-emoji-meanings/) covers how reactions work there.
+Family chats tend to be more practical: 🎁 for "this would be a good gift for Mom," 📦 for "mine shipped," and ✅ to mark a gift as bought so nobody duplicates it. If you are coordinating a gift list in WhatsApp, our guide to [WhatsApp emoji meanings](/blog/whatsapp-emoji-meanings/) covers how reactions work there.
 
 ## Cyber Monday and Small Business Saturday
 
@@ -213,7 +213,7 @@ The same deal can be written in very different registers. Choose emojis the way 
 
 Premium brands often use no emoji at all, and that is a valid choice. A single 🖤 in an otherwise plain subject line can look more deliberate than a row of icons.
 
-Thanksgiving is the day before, so many Black Friday posts mix in turkey and autumn emojis; see our [Thanksgiving emojis guide](/guides/thanksgiving-emojis/) for those sets. As the season moves on, our [Christmas emojis guide](/guides/christmas-emojis-meanings/) covers the December palette.
+Thanksgiving is the day before, so many Black Friday posts mix in turkey and autumn emojis; see our [Thanksgiving emojis guide](/blog/thanksgiving-emojis/) for those sets. As the season moves on, our [Christmas emojis guide](/blog/christmas-emojis-meanings/) covers the December palette.
 
 ## Black Friday emoji checklist
 
@@ -225,7 +225,7 @@ Before you send or post, run through this:
 - Is any urgency emoji backed by a real deadline?
 - Did you avoid alert-style emojis (⚠️, ❗, 🚨) that imitate system warnings?
 - For SMS, did you check the segment count after adding the emoji?
-- Did you preview on both iPhone and Android? Designs differ, as covered in [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+- Did you preview on both iPhone and Android? Designs differ, as covered in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 - Would a screen reader user hear the offer before the emoji names?
 
 A simple rule of thumb for the whole weekend: one emoji to say what kind of message it is, words to say what the deal is, and nothing that makes a customer wonder whether the text came from you or from a scammer.

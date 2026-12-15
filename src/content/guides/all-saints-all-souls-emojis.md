@@ -86,7 +86,7 @@ For the history, the Mass readings and the customs of both days in more depth, s
 
 **The [candle](/emojis/candle/).** Lighting candles at graves is one of the oldest and most widely shared customs of these days. In Poland, families travel to cemeteries on November 1 and leave thousands of lit lanterns; in the Philippines, families gather at graves for Undas; in many parishes, a candle is lit as each name of the year's dead is read. 🕯️ is also respectful for any audience, religious or not.
 
-**[Folded hands](/emojis/folded-hands/).** 🙏 is the standard sign for prayer in English-speaking contexts. It also means "please" or "thank you" in other settings, but next to 🕯️ or a name its meaning is clear. The many readings of this gesture are covered in [hand gesture emojis and their meanings](/guides/hand-gesture-emojis-meaning/).
+**[Folded hands](/emojis/folded-hands/).** 🙏 is the standard sign for prayer in English-speaking contexts. It also means "please" or "thank you" in other settings, but next to 🕯️ or a name its meaning is clear. The many readings of this gesture are covered in [hand gesture emojis and their meanings](/blog/hand-gesture-emojis-meaning/).
 
 **The [Latin cross](/emojis/latin-cross/) and [prayer beads](/emojis/prayer-beads/).** ✝️ and 📿 make a post explicitly Christian. 📿 was designed as a general prayer-bead symbol used by several religions, but Catholics commonly use it for the rosary. Both are right for a parish post and for a friend you know shares the faith.
 
@@ -96,7 +96,7 @@ For the history, the Mass readings and the customs of both days in more depth, s
 
 **The [headstone](/emojis/headstone/).** 🪦 was added in 2020 and shows a rounded gravestone. It fits "visiting Grandpa's grave today 🪦💐," but on its own it can look stark, and it is also used ironically ("my social life 🪦"). Pair it with flowers or a candle.
 
-**The [white heart](/emojis/white-heart/).** 🤍 matches the white of All Saints' Day and has become a common heart for remembrance and sympathy. The full range of heart colors and what they signal is in [heart emoji colors and their meanings](/guides/heart-emoji-colors-meaning/).
+**The [white heart](/emojis/white-heart/).** 🤍 matches the white of All Saints' Day and has become a common heart for remembrance and sympathy. The full range of heart colors and what they signal is in [heart emoji colors and their meanings](/blog/heart-emoji-colors-meaning/).
 
 ## Emojis for All Saints' Day
 
@@ -109,7 +109,7 @@ All Saints' Day is a feast, not a funeral. Its messages can be joyful and hopefu
 
 Many Catholic schools and parishes hold All Saints' parties where children dress as their favorite saints, a deliberate alternative or complement to Halloween costumes. A photo caption like "Our little Saint Francis and Saint Thérèse 😇🌹🐦" captures it well; Saint Thérèse of Lisieux is associated with roses, and Saint Francis with animals.
 
-For individual saints, borrow an emoji from the saint's story: 🔑 for Saint Peter, 🌹 for Thérèse, 🐦 or 🐺 for Francis, ☘️ for Patrick. A longer list of feast days and their symbols is in [Christian emojis and their meanings](/guides/christian-emojis-meanings/).
+For individual saints, borrow an emoji from the saint's story: 🔑 for Saint Peter, 🌹 for Thérèse, 🐦 or 🐺 for Francis, ☘️ for Patrick. A longer list of feast days and their symbols is in [Christian emojis and their meanings](/blog/christian-emojis-meanings/).
 
 ## Emojis for All Souls' Day and remembering the dead
 
@@ -165,7 +165,7 @@ Name the person when you can; hearing a loved one's name is often a comfort. One
 | 🥀 alone | Can read as moody heartbreak | 💐 🌹 |
 | 😇 in condolences | Can seem playful | 🕊️ 🤍 |
 
-The [skull](/emojis/skull/) deserves the most caution. For many people under 30 it has replaced 😂 as the reaction to something extremely funny, a shift covered in [Gen Z emoji slang](/guides/gen-z-emoji-slang/) and [laughing and crying emojis](/guides/laughing-and-crying-emojis/). Put next to a name in a remembrance post, it can be read as a joke or as disrespect. The [ghost](/emojis/ghost/) 👻 and [jack-o'-lantern](/emojis/jack-o-lantern/) 🎃 are harmless on October 31, but they belong to Halloween's playful side and clash with prayers for the dead the day after.
+The [skull](/emojis/skull/) deserves the most caution. For many people under 30 it has replaced 😂 as the reaction to something extremely funny, a shift covered in [Gen Z emoji slang](/blog/gen-z-emoji-slang/) and [laughing and crying emojis](/blog/laughing-and-crying-emojis/). Put next to a name in a remembrance post, it can be read as a joke or as disrespect. The [ghost](/emojis/ghost/) 👻 and [jack-o'-lantern](/emojis/jack-o-lantern/) 🎃 are harmless on October 31, but they belong to Halloween's playful side and clash with prayers for the dead the day after.
 
 ## How the days relate to Halloween and Día de los Muertos
 
@@ -173,7 +173,7 @@ The [skull](/emojis/skull/) deserves the most caution. For many people under 30 
 
 **Día de los Muertos (November 1-2).** The Day of the Dead is a Mexican tradition, also kept in other parts of Latin America and by many Mexican American families, that coincides with All Saints' and All Souls' Days. It blends Indigenous practices of honoring the dead with the Catholic feasts. Families build ofrendas, home altars with photographs of the dead, candles, marigolds (cempasúchil), pan de muerto, and the deceased's favorite foods, and visit and decorate graves. In many communities November 1 is dedicated to children who have died and November 2 to adults. UNESCO lists the Indigenous festivity dedicated to the dead in Mexico as Intangible Cultural Heritage.
 
-Its emojis are colorful: 🌼 or 🏵️ for marigolds, [orange heart](/emojis/orange-heart/) 🧡, 🕯️, 🍞, 💐, and the Mexican flag. Here, and only here among these three occasions, the 💀 skull is welcome, because decorated sugar skulls and the elegant skeleton figure La Catrina are joyful parts of the celebration rather than symbols of fear. Día de los Muertos is not "Mexican Halloween," and treating it as a costume party can offend; the [emojis across cultures](/guides/emojis-across-cultures/) guide covers other symbols whose meaning changes with the setting.
+Its emojis are colorful: 🌼 or 🏵️ for marigolds, [orange heart](/emojis/orange-heart/) 🧡, 🕯️, 🍞, 💐, and the Mexican flag. Here, and only here among these three occasions, the 💀 skull is welcome, because decorated sugar skulls and the elegant skeleton figure La Catrina are joyful parts of the celebration rather than symbols of fear. Día de los Muertos is not "Mexican Halloween," and treating it as a costume party can offend; the [emojis across cultures](/blog/emojis-across-cultures/) guide covers other symbols whose meaning changes with the setting.
 
 | Occasion | Date | Mood | Core emojis |
 |---|---|---|---|

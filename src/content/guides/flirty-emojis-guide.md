@@ -55,7 +55,7 @@ Level 1 is deniable in the good sense. These emojis are friendly enough to send 
 - **🙈 [See-no-evil monkey](/emojis/see-no-evil-monkey/).** Bashfulness. Good after you have said something a little bold: "I may have looked at your whole profile 🙈."
 - **☺️ Smiling face.** A quiet, pleased blush, for accepting a compliment.
 
-If you are unsure which smile sends which message, the comparison in [smiley face emojis explained](/guides/smiley-face-emojis-explained/) is useful. Avoid 🙂 here; many people read the flat [slightly smiling face](/emojis/slightly-smiling-face/) as cool or sarcastic.
+If you are unsure which smile sends which message, the comparison in [smiley face emojis explained](/blog/smiley-face-emojis-explained/) is useful. Avoid 🙂 here; many people read the flat [slightly smiling face](/emojis/slightly-smiling-face/) as cool or sarcastic.
 
 ## Level 2: emojis that say "I'm interested"
 
@@ -87,7 +87,7 @@ The [smirking face](/emojis/smirking-face/) adds innuendo. "I have a few ideas �
 
 ### Hearts
 
-A [red heart](/emojis/red-heart/) is a strong statement, so early on a lighter option such as a pink heart or [two hearts](/emojis/two-hearts/) is easier to receive. Colors carry different weights, explained in the guide to [heart emoji colors](/guides/heart-emoji-colors-meaning/).
+A [red heart](/emojis/red-heart/) is a strong statement, so early on a lighter option such as a pink heart or [two hearts](/emojis/two-hearts/) is easier to receive. Colors carry different weights, explained in the guide to [heart emoji colors](/blog/heart-emoji-colors-meaning/).
 
 ## Level 3: explicit emojis
 
@@ -117,7 +117,7 @@ Three message types reliably work.
 
 **The callback.** Refer to something from an earlier conversation. "Passed a taco truck and thought of your very strong opinions 🌮😄" shows attention, which is more attractive than any emoji.
 
-Placement matters too. Put the emoji at the end of the sentence it applies to. One is usually enough; two matching ones add emphasis; a row of five different faces dilutes the message. For reading tone in general, see [emoji meanings in texting](/guides/emoji-meanings-in-texting/).
+Placement matters too. Put the emoji at the end of the sentence it applies to. One is usually enough; two matching ones add emphasis; a row of five different faces dilutes the message. For reading tone in general, see [emoji meanings in texting](/blog/emoji-meanings-in-texting/).
 
 ## What to send at each stage
 
@@ -142,14 +142,14 @@ Flirting is a two-person exchange, so their response decides your next move.
 | Neutral and brief (👍, "haha"), topic change | Not flirting back | Drop to friendly; do not escalate |
 | No reply to the flirty part, or a direct "let's keep it friendly" | A clear no | Accept it and move on |
 
-Remember that some people are sparing with emojis by nature, and effort tells you more than symbols. Someone who sends plain text but asks questions and agrees to meet is interested. The guide to [emojis from a guy vs. a girl](/guides/emojis-from-a-guy-vs-a-girl/) explains how to judge a reply against a person's normal texting habits.
+Remember that some people are sparing with emojis by nature, and effort tells you more than symbols. Someone who sends plain text but asks questions and agrees to meet is interested. The guide to [emojis from a guy vs. a girl](/blog/emojis-from-a-guy-vs-a-girl/) explains how to judge a reply against a person's normal texting habits.
 
 ## How the app changes the message
 
 The same emoji carries different weight depending on where it is sent.
 
 - **Dating apps.** Both people are there to meet someone, so level 2 arrives sooner and is less likely to surprise. A specific opener still beats an emoji-only one, and explicit emojis in a first message remain the fastest route to being unmatched.
-- **Instagram.** Story replies are a common, low-pressure way to start. A typed reply with one emoji shows more intent than a quick reaction, and a 🔥 or 😍 left as a public comment is visible to everyone who follows that person. The [Instagram guide](/guides/instagram-emoji-meanings/) covers the differences.
+- **Instagram.** Story replies are a common, low-pressure way to start. A typed reply with one emoji shows more intent than a quick reaction, and a 🔥 or 😍 left as a public comment is visible to everyone who follows that person. The [Instagram guide](/blog/instagram-emoji-meanings/) covers the differences.
 - **Text and WhatsApp.** Private one-to-one messages are where flirting usually settles once it is mutual. Tone carries over from day to day, so a sudden change in your usual emojis will be noticed.
 - **Reactions.** A heart tapped onto a message is lighter than a heart you type. It is a good way to show warmth without raising the level.
 
@@ -162,14 +162,14 @@ The same emoji carries different weight depending on where it is sent.
 - **Hearts too soon.** A red heart in the first few messages can feel intense. Build up to it.
 - **A wink after an insult.** Adding 😉 to a put-down does not turn it into charm. If the sentence would sting without the emoji, rewrite the sentence.
 - **Ignoring a cooler reply.** Repeating a flirty emoji after it was not returned is pressure, not persistence.
-- **Mixed-up tone emojis.** 🙃 and 🙂 look cute but often read as sarcastic or annoyed; see [passive-aggressive emojis](/guides/passive-aggressive-emojis/).
+- **Mixed-up tone emojis.** 🙃 and 🙂 look cute but often read as sarcastic or annoyed; see [passive-aggressive emojis](/blog/passive-aggressive-emojis/).
 - **Assuming a default reaction is flirting.** A 🔥 tapped from Instagram's quick reactions on a story is a one-tap response. It is friendly, and it may or may not be more.
 
 ### Where not to flirt with emojis
 
 Context can make even a level 1 emoji inappropriate.
 
-- **Work channels and email.** Winks, kiss faces and hearts toward colleagues, clients or anyone you manage create discomfort and can become a formal problem. The guide to [emojis at work](/guides/emojis-at-work-etiquette/) lists safe options.
+- **Work channels and email.** Winks, kiss faces and hearts toward colleagues, clients or anyone you manage create discomfort and can become a formal problem. The guide to [emojis at work](/blog/emojis-at-work-etiquette/) lists safe options.
 - **Any relationship with a power imbalance.** Teacher and student, manager and report, service provider and customer. The other person may not feel free to object.
 - **Group chats.** Flirting in front of an audience puts the other person on the spot. Move it to a private message.
 - **Minors.** Adults do not send flirtatious or sexual emojis to anyone under 18.

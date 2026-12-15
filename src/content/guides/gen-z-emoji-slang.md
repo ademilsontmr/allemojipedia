@@ -41,7 +41,7 @@ Three habits explain almost all of it.
 
 **Irony is the default register.** Much Gen Z humor is deadpan, self-deprecating and exaggerated. A sincere yellow smiley fits that humor poorly. An emoji that overshoots (a skull for a mild joke) or undershoots (a stone face for chaos) fits it well.
 
-**Comment sections are the training ground.** Earlier emoji habits formed in one-to-one texting. Gen Z habits formed in public comments on TikTok, Instagram, YouTube and Discord, where short replies compete for likes and in-jokes spread to millions of people within days. The guide to [TikTok emoji meanings](/guides/tiktok-emoji-meanings/) covers that environment specifically.
+**Comment sections are the training ground.** Earlier emoji habits formed in one-to-one texting. Gen Z habits formed in public comments on TikTok, Instagram, YouTube and Discord, where short replies compete for likes and in-jokes spread to millions of people within days. The guide to [TikTok emoji meanings](/blog/tiktok-emoji-meanings/) covers that environment specifically.
 
 **Using the "wrong" emoji marks you as in on the joke.** When everyone's parents adopted 😂, moving to something else became a quiet signal of belonging. This is ordinary slang behavior. Every generation does it with words; this one also does it with pictographs.
 
@@ -58,7 +58,7 @@ The biggest shift is how laughter gets expressed.
 - **😹 Cat with tears of joy.** Laughing at someone in a mocking, taunting way.
 - **🫵😂 Pointing and laughing.** The index pointing at the viewer plus a laugh means "laughing at you specifically."
 
-A typical exchange: one person sends a video of a failed backflip, and the reply is "the way he just laid there 💀😭." Nobody is dead and nobody is sad. For a full comparison of the laugh emojis across generations, see [laughing and crying emojis](/guides/laughing-and-crying-emojis/).
+A typical exchange: one person sends a video of a failed backflip, and the reply is "the way he just laid there 💀😭." Nobody is dead and nobody is sad. For a full comparison of the laugh emojis across generations, see [laughing and crying emojis](/blog/laughing-and-crying-emojis/).
 
 ## Smileys used sarcastically
 
@@ -66,7 +66,7 @@ Several friendly faces have been repurposed to mean something close to the rever
 
 ### 🙂 and 😃
 
-The [slightly smiling face](/emojis/slightly-smiling-face/) is the face of someone holding it together. "My flight got canceled 🙂" is barely contained frustration. The wide-eyed grinning face with big eyes does similar work for stunned disbelief: "so the exam is today 😃." The guide to [passive-aggressive emojis](/guides/passive-aggressive-emojis/) explains why these read as cold.
+The [slightly smiling face](/emojis/slightly-smiling-face/) is the face of someone holding it together. "My flight got canceled 🙂" is barely contained frustration. The wide-eyed grinning face with big eyes does similar work for stunned disbelief: "so the exam is today 😃." The guide to [passive-aggressive emojis](/blog/passive-aggressive-emojis/) explains why these read as cold.
 
 ### 🤡 Clown face
 
@@ -125,7 +125,7 @@ Some emojis became slang overnight because of a single trend. These date quickly
 
 **😭🙏 Crying and folded hands.** "Please, I'm begging" or "I can't with this." It is one of the most common reaction pairs in comments, and it softens a blunt statement into a joke.
 
-Brand-new emojis get absorbed quickly too. The [melting face](/emojis/melting-face/) and saluting face, both from Emoji 14.0, became slang almost as soon as they reached phones, and the face with bags under eyes from Emoji 16.0 was adopted right away for exhaustion. More combinations are collected in the [emoji combos guide](/guides/emoji-combos-ideas/).
+Brand-new emojis get absorbed quickly too. The [melting face](/emojis/melting-face/) and saluting face, both from Emoji 14.0, became slang almost as soon as they reached phones, and the face with bags under eyes from Emoji 16.0 was adopted right away for exhaustion. More combinations are collected in the [emoji combos guide](/blog/emoji-combos-ideas/).
 
 ## Sincere emojis: affection, embarrassment and burnout
 
@@ -140,7 +140,7 @@ Not everything is ironic. A set of emojis handles real feelings, usually with a 
 - **😮‍💨 Face exhaling.** Relief, exhaustion, or a sigh.
 - **🫥 Dotted line face.** Feeling invisible or wanting to disappear.
 
-Hearts have their own conventions by color, covered in [heart emoji colors](/guides/heart-emoji-colors-meaning/).
+Hearts have their own conventions by color, covered in [heart emoji colors](/blog/heart-emoji-colors-meaning/).
 
 ## How to read a message full of slang emojis
 
@@ -161,7 +161,7 @@ If you are outside the age group, or new to a particular online community, a few
 - **Borrow the widespread ones only.** 💀, 😭, 🔥, 👀 and 🫶 have crossed into general use. Niche meme emojis have not.
 - **Use one, not six.** Slang stacked on slang reads as a costume.
 - **Skip trends you had to look up.** By the time a meme emoji has been explained in an article, including this one, its peak has usually passed.
-- **Keep work messages literal.** A skull in a client thread can be misread badly. See [emojis at work](/guides/emojis-at-work-etiquette/).
+- **Keep work messages literal.** A skull in a client thread can be misread badly. See [emojis at work](/blog/emojis-at-work-etiquette/).
 - **Respect the source.** Many of these terms come from specific communities. Using them is fine; using them to mock how people talk is not.
 - **Do not police other people.** Someone who sends 😂 sincerely is communicating clearly. Nobody needs correcting.
 
@@ -180,4 +180,4 @@ If you are outside the age group, or new to a particular online community, a few
 | 🫡 | On it, reluctantly | Military service |
 | 👀 | Interested, watching | Literally looking |
 
-The rule underneath all of it: for Gen Z, emojis are tone and comedy before they are pictures. Read the sentence for the content, read the emoji for the attitude, and if a symbol seems to make no sense, it is probably standing in for a slang word or a meme. For the general principles of reading tone in messages from any age group, see [what emojis mean in texting](/guides/emoji-meanings-in-texting/).
+The rule underneath all of it: for Gen Z, emojis are tone and comedy before they are pictures. Read the sentence for the content, read the emoji for the attitude, and if a symbol seems to make no sense, it is probably standing in for a slang word or a meme. For the general principles of reading tone in messages from any age group, see [what emojis mean in texting](/blog/emoji-meanings-in-texting/).

@@ -49,7 +49,7 @@ keywords:
 
 There is no single nativity emoji, so the manger scene is built from pieces: 👶 for the Christ Child, 🛖 for the stable, 🐂 and 🫏 for the ox and donkey, 🐑 for the shepherds' flock, 👼 for the angels, 👑 and 🐪 for the Magi, and 🌟 for the Star of Bethlehem, which also has no emoji of its own. A short line such as 🌟🛖👶🐂🫏🐑 is instantly readable as a crèche to anyone who has seen one.
 
-This guide goes figure by figure through the scene, explains which emoji works best for each and why, and ends with combinations and captions for parish pages, Advent posts, and family chats. The broader set of Christmas symbols, from trees to Santa, is covered in [Christmas emojis and their meanings](/guides/christmas-emojis-meanings/), and faith symbols across the whole church year are in [Christian emojis and their meanings](/guides/christian-emojis-meanings/).
+This guide goes figure by figure through the scene, explains which emoji works best for each and why, and ends with combinations and captions for parish pages, Advent posts, and family chats. The broader set of Christmas symbols, from trees to Santa, is covered in [Christmas emojis and their meanings](/blog/christmas-emojis-meanings/), and faith symbols across the whole church year are in [Christian emojis and their meanings](/blog/christian-emojis-meanings/).
 
 ## The nativity scene, figure by figure
 
@@ -77,7 +77,7 @@ A few of these deserve a closer look.
 
 **The stable.** The Gospel of Luke says Mary laid the newborn in a manger "because there was no room for them in the inn," and later tradition places the birth in a stable or, in the Eastern tradition, a cave. The [hut](/emojis/hut/) 🛖, added to Unicode in 2020, is drawn as a small round dwelling with a thatched or wooden roof and makes a convincing stable. There is no manger emoji; 🌾 (sheaf of rice) next to 👶 reads as straw.
 
-**The ox and donkey.** Neither animal is mentioned in the Gospel accounts of the birth. They come from tradition, which connected the scene with Isaiah 1:3, where the ox knows its owner and the donkey knows its master's manger. The [ox](/emojis/ox/) 🐂 has been in the emoji set for years; the [donkey](/emojis/donkey/) 🫏 only arrived in Emoji 15.0 (2022). On phones or apps that have not been updated since, it can appear as an empty box, which is explained in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/). If your audience includes grandparents with older phones, 🐴 is a safe fallback.
+**The ox and donkey.** Neither animal is mentioned in the Gospel accounts of the birth. They come from tradition, which connected the scene with Isaiah 1:3, where the ox knows its owner and the donkey knows its master's manger. The [ox](/emojis/ox/) 🐂 has been in the emoji set for years; the [donkey](/emojis/donkey/) 🫏 only arrived in Emoji 15.0 (2022). On phones or apps that have not been updated since, it can appear as an empty box, which is explained in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/). If your audience includes grandparents with older phones, 🐴 is a safe fallback.
 
 **The sheep.** Unicode has two: the [ewe](/emojis/ewe/) 🐑, officially just "ewe" and drawn as a fluffy white sheep, and the [ram](/emojis/ram/) 🐏, with curled horns. 🐑 is the standard flock emoji. It also carries the image of Jesus as the Lamb of God, which is why it appears in Easter posts as well.
 
@@ -85,7 +85,7 @@ All of these animals live in the [animals and nature](/categories/animals-and-na
 
 ## The Holy Family in people emojis
 
-There are no emojis named for Mary, Joseph, or Jesus, so the Holy Family is drawn from the general people set. That turns out to be a strength: every people emoji below supports the five skin tone modifiers, so you can make the figures look like the ones in your church or like the many cultural traditions of nativity art, from Filipino belén sets to Ethiopian icons. If you have never changed a tone, [emoji skin tones explained](/guides/emoji-skin-tones-explained/) shows where the setting is on each keyboard.
+There are no emojis named for Mary, Joseph, or Jesus, so the Holy Family is drawn from the general people set. That turns out to be a strength: every people emoji below supports the five skin tone modifiers, so you can make the figures look like the ones in your church or like the many cultural traditions of nativity art, from Filipino belén sets to Ethiopian icons. If you have never changed a tone, [emoji skin tones explained](/blog/emoji-skin-tones-explained/) shows where the setting is on each keyboard.
 
 Common ways to write the family:
 
@@ -120,7 +120,7 @@ Luke's Gospel gives the scene most people picture: shepherds "keeping watch over
 - **The angel's announcement.** The [baby angel](/emojis/baby-angel/) 👼 is the standard angel symbol, despite being drawn as a cherub. A trumpet 🎺 or musical notes 🎶 suggest the heavenly song, often summed up in the Latin "Gloria in excelsis Deo."
 - **😇 Smiling face with halo.** In everyday chat the [smiling face with halo](/emojis/smiling-face-with-halo/) usually means "who, me? I'm innocent," often jokingly. Next to 👼 and 🌟 it reads as angelic, but on its own it can look playful rather than devout.
 
-A shepherds' line might read: 🌃🐑🐑🔥 ➡️ 👼✨🎶 ➡️ 🛖👶🌟. Arrows make the story order clear, a technique described in more detail in [emoji combos and ideas](/guides/emoji-combos-ideas/).
+A shepherds' line might read: 🌃🐑🐑🔥 ➡️ 👼✨🎶 ➡️ 🛖👶🌟. Arrows make the story order clear, a technique described in more detail in [emoji combos and ideas](/blog/emoji-combos-ideas/).
 
 ## The Magi and Epiphany (January 6)
 
@@ -190,7 +190,7 @@ The [candle](/emojis/candle/) counts the weeks, the [purple heart](/emojis/purpl
 
 **Be careful with joke emojis.** 😇 can read as playful, and 🧙 (mage) is drawn as a fantasy wizard, not a Magus. Santa 🎅 in the middle of a nativity line mixes two very different images of Christmas; many Christians prefer to keep them apart.
 
-**Do not overload the line.** Five to eight symbols tell the story. A screen reader announces each emoji by name, so a thirty-emoji crèche becomes a long list of "ewe, ewe, ewe." The guide to [emoji accessibility and screen readers](/guides/emoji-accessibility-screen-readers/) explains what listeners hear, and is worth a look for parish accounts that serve older or visually impaired members.
+**Do not overload the line.** Five to eight symbols tell the story. A screen reader announces each emoji by name, so a thirty-emoji crèche becomes a long list of "ewe, ewe, ewe." The guide to [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/) explains what listeners hear, and is worth a look for parish accounts that serve older or visually impaired members.
 
 **Put words first.** "Christ is born! 🌟" carries the meaning even if an emoji fails to display. A message made only of pictures can turn into boxes on an old phone.
 
@@ -208,4 +208,4 @@ When you just need the right symbol fast, this rule of thumb covers almost every
 6. **Angels and shepherds:** 👼 🐑 🧑‍🌾
 7. **Magi:** 👑 🐪 🎁, arriving at Epiphany
 
-Put together, it reads 🌟🛖👩👶🧔🐂🫏🐑👼, followed in January by 👑👑👑🐪. For the rest of the season, from tree-trimming to the countdown at midnight, see the guides to [Christmas emojis](/guides/christmas-emojis-meanings/) and [New Year's emojis](/guides/new-years-emojis/), or browse places and buildings, including the [church](/emojis/church/), under [travel and places](/categories/travel-and-places/).
+Put together, it reads 🌟🛖👩👶🧔🐂🫏🐑👼, followed in January by 👑👑👑🐪. For the rest of the season, from tree-trimming to the countdown at midnight, see the guides to [Christmas emojis](/blog/christmas-emojis-meanings/) and [New Year's emojis](/blog/new-years-emojis/), or browse places and buildings, including the [church](/emojis/church/), under [travel and places](/categories/travel-and-places/).

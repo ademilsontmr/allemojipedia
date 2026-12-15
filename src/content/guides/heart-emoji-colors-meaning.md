@@ -62,7 +62,7 @@ It means love without qualification. Between partners it is "I love you." Betwee
 
 That last point matters because the red heart is the default "like" in many apps. Double-tapping a direct message on Instagram adds a red heart, and the heart is one of the Tapback reactions in Apple's Messages. A heart reaction is acknowledgment, closer to "nice" than to "I love you." A typed red heart in a message is a deliberate choice and carries more weight.
 
-On WhatsApp, a red heart sent as a message by itself appears large and animated, pulsing like a heartbeat, which makes it feel more emphatic there than in other apps. The [WhatsApp guide](/guides/whatsapp-emoji-meanings/) has more on how single emojis behave.
+On WhatsApp, a red heart sent as a message by itself appears large and animated, pulsing like a heartbeat, which makes it feel more emphatic there than in other apps. The [WhatsApp guide](/blog/whatsapp-emoji-meanings/) has more on how single emojis behave.
 
 ## Pink hearts: plain pink and the decorated family
 
@@ -87,7 +87,7 @@ The [yellow heart](/emojis/yellow-heart/) is the friendship heart. It is sunny a
 
 The [orange heart](/emojis/orange-heart/) sits between yellow and red. It shows care and encouragement, and because it is a step short of red, it has picked up a joking reputation online as the heart you send when you like someone as a friend. Most people who use it mean nothing so pointed. They like the color, or they are matching an autumn photo or a team.
 
-One app-specific meaning is worth knowing. On Snapchat, a yellow heart next to a friend's name is not something anyone typed. It is a friend emoji the app assigns when you are each other's number one best friend. It turns into a red heart after two weeks and into two pink hearts after two months. The full system is explained in [Snapchat friend emojis](/guides/snapchat-friend-emojis-explained/).
+One app-specific meaning is worth knowing. On Snapchat, a yellow heart next to a friend's name is not something anyone typed. It is a friend emoji the app assigns when you are each other's number one best friend. It turns into a red heart after two weeks and into two pink hearts after two months. The full system is explained in [Snapchat friend emojis](/blog/snapchat-friend-emojis-explained/).
 
 ## Green, blue, light blue and purple
 
@@ -130,10 +130,10 @@ Heart on fire and mending heart were both introduced in Emoji 13.1. Technically 
 The same heart lands differently depending on the relationship. These are the conventions most people follow.
 
 1. **A partner.** Red is the baseline. Heart on fire adds desire, and the pink family adds playfulness. Switching from red to a cooler color after a disagreement will be noticed.
-2. **A crush or new match.** Start below red. A pink heart, a [smiling face with hearts](/emojis/smiling-face-with-hearts/), or a heart reaction on a message shows interest without declaring love. The guide to [flirty emojis](/guides/flirty-emojis-guide/) covers pacing.
+2. **A crush or new match.** Start below red. A pink heart, a [smiling face with hearts](/emojis/smiling-face-with-hearts/), or a heart reaction on a message shows interest without declaring love. The guide to [flirty emojis](/blog/flirty-emojis-guide/) covers pacing.
 3. **Close friends.** Anything goes, including red. Friends commonly send 💕, 🫶, yellow and each other's favorite colors.
 4. **Family.** Red, yellow and white are all standard. Parents tend to send red hearts to everyone they love, with no hidden meaning.
-5. **Coworkers and clients.** Prefer a heart reaction over a typed heart, and blue, yellow or green over red. In formal workplaces, skip hearts and use a thank-you or 🙏. See [emojis at work](/guides/emojis-at-work-etiquette/).
+5. **Coworkers and clients.** Prefer a heart reaction over a typed heart, and blue, yellow or green over red. In formal workplaces, skip hearts and use a thank-you or 🙏. See [emojis at work](/blog/emojis-at-work-etiquette/).
 6. **Someone grieving.** White, black or a mending heart. Keep it to one, alongside real words.
 
 ## When a group gives a color its own meaning
@@ -146,7 +146,7 @@ General meanings give way whenever a community has claimed a color.
 - **Causes.** Awareness campaigns adopt colors, so a single heart in a bio or caption may point to a cause, such as green for environmental action.
 - **Aesthetics.** Many people choose a heart to match the photo they are posting or the color scheme of their profile. A brown heart under a latte picture is about the latte.
 
-If a heart color seems odd for the conversation, check for one of these before reading emotion into it. The broader guide to [emoji meanings in texting](/guides/emoji-meanings-in-texting/) explains how to weigh context against the emoji itself.
+If a heart color seems odd for the conversation, check for one of these before reading emotion into it. The broader guide to [emoji meanings in texting](/blog/emoji-meanings-in-texting/) explains how to weigh context against the emoji itself.
 
 ## Choosing the right heart: a short checklist
 

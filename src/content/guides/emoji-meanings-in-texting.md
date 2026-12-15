@@ -71,11 +71,11 @@ The emojis that cause trouble are not the dramatic ones. Nobody misunderstands �
 
 ### 🙂 Slightly smiling face
 
-Many older texters use the [slightly smiling face](/emojis/slightly-smiling-face/) as a plain, friendly smile. Many younger texters read the flat eyes and small mouth as forced: a smile through gritted teeth. "Sounds good 🙂" from your aunt is sincere. The same text from a 22-year-old roommate after an argument may not be. If you want unambiguous warmth, 😊 with its closed eyes and blush is safer. The guide to [smiley face emojis](/guides/smiley-face-emojis-explained/) compares the whole family.
+Many older texters use the [slightly smiling face](/emojis/slightly-smiling-face/) as a plain, friendly smile. Many younger texters read the flat eyes and small mouth as forced: a smile through gritted teeth. "Sounds good 🙂" from your aunt is sincere. The same text from a 22-year-old roommate after an argument may not be. If you want unambiguous warmth, 😊 with its closed eyes and blush is safer. The guide to [smiley face emojis](/blog/smiley-face-emojis-explained/) compares the whole family.
 
 ### 👍 Thumbs up
 
-For most people a [thumbs up](/emojis/thumbs-up/) is efficient agreement: got it, yes, done. Some younger users find it curt when it is the entire reply to a longer message, in the same way that "k" feels curt. It is also read differently across cultures, which the [hand gesture guide](/guides/hand-gesture-emojis-meaning/) covers. As a quick reaction to logistics ("Meet at 6?") it is fine almost everywhere.
+For most people a [thumbs up](/emojis/thumbs-up/) is efficient agreement: got it, yes, done. Some younger users find it curt when it is the entire reply to a longer message, in the same way that "k" feels curt. It is also read differently across cultures, which the [hand gesture guide](/blog/hand-gesture-emojis-meaning/) covers. As a quick reaction to logistics ("Meet at 6?") it is fine almost everywhere.
 
 ### 😅 Grinning face with sweat
 
@@ -95,7 +95,7 @@ A [smirk](/emojis/smirking-face/) adds innuendo or smugness. Among friends it me
 
 ### 💀 and 😭
 
-Among younger texters, the [skull](/emojis/skull/) means "I'm dead," as in dying of laughter, and the [loudly crying face](/emojis/loudly-crying-face/) is used for laughing, being touched, or mock despair far more often than for real sadness. A parent who receives "💀💀💀" in reply to a joke has succeeded, not offended anyone. The [laughing and crying guide](/guides/laughing-and-crying-emojis/) and the [Gen Z slang guide](/guides/gen-z-emoji-slang/) go deeper on this shift.
+Among younger texters, the [skull](/emojis/skull/) means "I'm dead," as in dying of laughter, and the [loudly crying face](/emojis/loudly-crying-face/) is used for laughing, being touched, or mock despair far more often than for real sadness. A parent who receives "💀💀💀" in reply to a joke has succeeded, not offended anyone. The [laughing and crying guide](/blog/laughing-and-crying-emojis/) and the [Gen Z slang guide](/blog/gen-z-emoji-slang/) go deeper on this shift.
 
 ## Position, repetition and punctuation
 
@@ -105,10 +105,10 @@ The same emoji changes meaning depending on where and how often it appears.
 2. **Replacing the period.** "Fine 🙂" is softer than "Fine." Many people read a period at the end of a one-word text as cold, and an emoji is the standard fix.
 3. **Alone as a reply.** An emoji by itself acknowledges without continuing. After "I got the job!" a lone 👍 underdelivers; after "running 5 min late" it is perfect.
 4. **Repeated.** Repetition is volume. 😂 is a chuckle, 😂😂😂 is real laughter. One ❤️ is warm; five is gushing.
-5. **Stacked in a sequence.** Two or three different emojis in a row usually tell a tiny story or pile on emphasis: 😭🙏 for "please, I'm begging," 👀🍿 for "watching the drama." The guide to [emoji combos](/guides/emoji-combos-ideas/) lists common ones.
+5. **Stacked in a sequence.** Two or three different emojis in a row usually tell a tiny story or pile on emphasis: 😭🙏 for "please, I'm begging," 👀🍿 for "watching the drama." The guide to [emoji combos](/blog/emoji-combos-ideas/) lists common ones.
 6. **Between the words.** Clapping 👏 between 👏 every 👏 word is emphasis with an edge. It reads as lecturing.
 
-Punctuation interacts with all of this. "Ok!" plus a smile is cheerful. "Ok." with nothing is terse. "Ok 🙂." with both a flat smile and a period is about as chilly as a polite text can get, and it is the pattern covered in the guide to [passive-aggressive emojis](/guides/passive-aggressive-emojis/).
+Punctuation interacts with all of this. "Ok!" plus a smile is cheerful. "Ok." with nothing is terse. "Ok 🙂." with both a flat smile and a period is about as chilly as a polite text can get, and it is the pattern covered in the guide to [passive-aggressive emojis](/blog/passive-aggressive-emojis/).
 
 ## The same emoji can look different on another phone
 
@@ -118,7 +118,7 @@ A 2016 study by the GroupLens research lab at the University of Minnesota found 
 
 Vendors have since moved their designs closer together. The best-known change is the [water pistol](/emojis/water-pistol/): Apple redrew its realistic handgun as a green toy in 2016, and the other major vendors followed in 2018, so the emoji no longer shows a weapon on one phone and a toy on another.
 
-Two practical points remain. First, if you send a recently released emoji to someone whose phone has not been updated, they see an empty box instead; the fix is explained in [why emojis show as boxes](/guides/why-emojis-show-as-boxes/). Second, when a face seems oddly intense or oddly flat, check how it renders elsewhere before reacting. The comparison guide on [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/) shows where the designs still differ.
+Two practical points remain. First, if you send a recently released emoji to someone whose phone has not been updated, they see an empty box instead; the fix is explained in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/). Second, when a face seems oddly intense or oddly flat, check how it renders elsewhere before reacting. The comparison guide on [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/) shows where the designs still differ.
 
 ## Emojis with a second, non-literal meaning
 
@@ -138,11 +138,11 @@ No emoji has a meaning that holds for every sender. Three things shift the readi
 
 **Age and texting generation.** People who started texting in the 2000s tend to use emojis literally and sincerely. People who grew up with group chats and comment sections often use them ironically. Neither is wrong, and plenty of individuals cross the line, but it explains most family group chat confusion.
 
-**The relationship.** A [face blowing a kiss](/emojis/face-blowing-a-kiss/) from your mother is affection. From a friend it is playful thanks. From someone you matched with last week it is flirting. The guide to [flirty emojis](/guides/flirty-emojis-guide/) covers that last case.
+**The relationship.** A [face blowing a kiss](/emojis/face-blowing-a-kiss/) from your mother is affection. From a friend it is playful thanks. From someone you matched with last week it is flirting. The guide to [flirty emojis](/blog/flirty-emojis-guide/) covers that last case.
 
 **The person's baseline.** This is the strongest clue. Some people end every message with ❤️; from them it means nothing in particular. Some people never use emojis; from them a single 🙂 is a deliberate choice. A change from someone's normal pattern carries more information than any single emoji.
 
-The setting matters too. An emoji that is fine in a private chat can be wrong for a client email, which is the subject of the guide to [emojis at work](/guides/emojis-at-work-etiquette/).
+The setting matters too. An emoji that is fine in a private chat can be wrong for a client email, which is the subject of the guide to [emojis at work](/blog/emojis-at-work-etiquette/).
 
 ## How to decode one specific message
 

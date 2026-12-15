@@ -33,7 +33,7 @@ keywords:
 
 Emoji started as a competitive feature on Japanese mobile phones in the late 1990s, spent a decade as an incompatible mess of carrier-specific symbols, and became a worldwide writing tool after the Unicode Consortium standardized them in October 2010. The familiar origin story credits Shigetaka Kurita and NTT DoCoMo in 1999, but the first phone emoji set shipped two years earlier, and the idea of adding pictures to text is older still.
 
-This guide follows the timeline in order: what came before emoji, the Japanese carrier era, how Unicode got involved, and how the set has changed since. If you want the mechanics of how a new emoji is chosen today, that has its own guide: [how new emojis get approved](/guides/how-new-emojis-get-approved/).
+This guide follows the timeline in order: what came before emoji, the Japanese carrier era, how Unicode got involved, and how the set has changed since. If you want the mechanics of how a new emoji is chosen today, that has its own guide: [how new emojis get approved](/blog/how-new-emojis-get-approved/).
 
 ## Before emoji: emoticons, kaomoji and dingbats
 
@@ -78,7 +78,7 @@ DoCoMo's rivals responded with their own emoji. By the early 2000s Japan had thr
 
 The result was that an emoji sent from one carrier to another often arrived as a blank, a different picture or a placeholder symbol. Carriers eventually built conversion tables to translate between sets at the network level, but the mappings were imperfect because the sets did not contain the same pictures.
 
-Several quirks of today's emoji keyboard are leftovers of this period. The large number of Japanese-specific symbols, such as the squared kanji buttons, the [moai](/emojis/moai/) statue and specific foods and festival objects, come straight from the carrier sets. So do near-duplicates: when two carriers had slightly different hearts or moons, Unicode later had to keep both so that existing Japanese text could be converted without loss. And the carriers included just ten national flags, which influenced [how flag emojis were eventually encoded](/guides/flag-emojis-explained/).
+Several quirks of today's emoji keyboard are leftovers of this period. The large number of Japanese-specific symbols, such as the squared kanji buttons, the [moai](/emojis/moai/) statue and specific foods and festival objects, come straight from the carrier sets. So do near-duplicates: when two carriers had slightly different hearts or moons, Unicode later had to keep both so that existing Japanese text could be converted without loss. And the carriers included just ten national flags, which influenced [how flag emojis were eventually encoded](/blog/flag-emojis-explained/).
 
 ## How emoji got into Unicode
 
@@ -90,7 +90,7 @@ The proposal was debated for several years. One recurring question was whether p
 
 Meanwhile, Apple shipped an emoji keyboard in iPhone OS 2.2 in November 2008, officially for Japan only. Users in other countries discovered they could enable it with third-party apps, which gave many people outside Japan their first taste of emoji.
 
-**Unicode 6.0**, released in October 2010, is the turning point. It added more than 700 emoji characters drawn from the Japanese carrier sets, plus the 26 regional indicator symbols used to build flags. From then on, a [face with tears of joy](/emojis/face-with-tears-of-joy/) was the same character everywhere, even though each company still drew it differently. Why those drawings differ, and what that does to meaning, is covered in [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+**Unicode 6.0**, released in October 2010, is the turning point. It added more than 700 emoji characters drawn from the Japanese carrier sets, plus the 26 regional indicator symbols used to build flags. From then on, a [face with tears of joy](/emojis/face-with-tears-of-joy/) was the same character everywhere, even though each company still drew it differently. Why those drawings differ, and what that does to meaning, is covered in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 
 ## 2011 to 2015: emoji go global
 
@@ -102,7 +102,7 @@ With a standard in place, the platforms moved quickly.
 - **2014**: Unicode 7.0 added roughly 250 emoji, many of them converted from Wingdings and Webdings, including the [middle finger](/emojis/middle-finger/). The first World Emoji Day was held on July 17, the date shown on Apple's calendar emoji.
 - **2015**: Unicode 8.0 introduced five skin tone modifiers based on the Fitzpatrick scale, along with long-requested additions such as the taco and the [unicorn](/emojis/unicorn/). Oxford Dictionaries named the face with tears of joy emoji its Word of the Year.
 
-The skin tone change mattered beyond its immediate purpose. It was the first time an emoji's appearance was controlled by a second character following the first, and it set the pattern for nearly everything that came later. The details are in [emoji skin tones explained](/guides/emoji-skin-tones-explained/).
+The skin tone change mattered beyond its immediate purpose. It was the first time an emoji's appearance was controlled by a second character following the first, and it set the pattern for nearly everything that came later. The details are in [emoji skin tones explained](/blog/emoji-skin-tones-explained/).
 
 ## 2016 onward: representation, sequences and redesigns
 
@@ -122,15 +122,15 @@ Because each company draws its own images, a vendor can change what an emoji say
 
 ### Smaller, slower releases
 
-The early 2020s releases added emotionally specific faces that quickly became popular, including [melting face](/emojis/melting-face/), [face holding back tears](/emojis/face-holding-back-tears/) and [shaking face](/emojis/shaking-face/), plus the long-requested plain [pink heart](/emojis/pink-heart/). At the same time, the number of brand-new characters per year fell sharply. The 2024 release contained only a handful of new concepts, among them the [face with bags under eyes](/emojis/face-with-bags-under-eyes/). The 2025 release is covered in [new emojis in 2026](/guides/new-emojis-2026/).
+The early 2020s releases added emotionally specific faces that quickly became popular, including [melting face](/emojis/melting-face/), [face holding back tears](/emojis/face-holding-back-tears/) and [shaking face](/emojis/shaking-face/), plus the long-requested plain [pink heart](/emojis/pink-heart/). At the same time, the number of brand-new characters per year fell sharply. The 2024 release contained only a handful of new concepts, among them the [face with bags under eyes](/emojis/face-with-bags-under-eyes/). The 2025 release is covered in [new emojis in 2026](/blog/new-emojis-2026/).
 
-Part of the reason is that the people who maintain the standard now prefer emoji that can carry several meanings over narrowly literal objects. Another is that platforms have built alternatives that do not need standardization, such as stickers, Google's [Emoji Kitchen](/guides/emoji-kitchen-guide/) mashups and AI-generated custom emoji on recent iPhones. Those are images, not text characters, so they do not travel between apps the way real emoji do.
+Part of the reason is that the people who maintain the standard now prefer emoji that can carry several meanings over narrowly literal objects. Another is that platforms have built alternatives that do not need standardization, such as stickers, Google's [Emoji Kitchen](/blog/emoji-kitchen-guide/) mashups and AI-generated custom emoji on recent iPhones. Those are images, not text characters, so they do not travel between apps the way real emoji do.
 
 ## How the meaning of emoji drifted from the originals
 
-Kurita's set was mostly signage. What people actually did with emoji over the next 25 years was closer to tone of voice. The hearts multiplied into a color-coded vocabulary, described in the [heart emoji colors guide](/guides/heart-emoji-colors-meaning/). The [skull](/emojis/skull/) came to mean laughter for younger users, as explained in [Gen Z emoji slang](/guides/gen-z-emoji-slang/). The [folded hands](/emojis/folded-hands/), a Japanese gesture for please and thank you, became a prayer in much of the West.
+Kurita's set was mostly signage. What people actually did with emoji over the next 25 years was closer to tone of voice. The hearts multiplied into a color-coded vocabulary, described in the [heart emoji colors guide](/blog/heart-emoji-colors-meaning/). The [skull](/emojis/skull/) came to mean laughter for younger users, as explained in [Gen Z emoji slang](/blog/gen-z-emoji-slang/). The [folded hands](/emojis/folded-hands/), a Japanese gesture for please and thank you, became a prayer in much of the West.
 
-None of that was designed. The Japanese origins explain why certain emoji exist; usage explains what they mean now. For current meanings, start with [emoji meanings in texting](/guides/emoji-meanings-in-texting/), and for regional differences see [emojis across cultures](/guides/emojis-across-cultures/).
+None of that was designed. The Japanese origins explain why certain emoji exist; usage explains what they mean now. For current meanings, start with [emoji meanings in texting](/blog/emoji-meanings-in-texting/), and for regional differences see [emojis across cultures](/blog/emojis-across-cultures/).
 
 ## Emoji timeline at a glance
 

@@ -47,7 +47,7 @@ The Fitzpatrick scale has six types, but Unicode has five modifiers because the 
 | Medium-dark skin tone | Type 5 | U+1F3FE | 👋🏾 | `:skin-tone-5:` |
 | Dark skin tone | Type 6 | U+1F3FF | 👋🏿 | `:skin-tone-6:` |
 
-The names in the first column are the official short names from CLDR, the Unicode project that supplies emoji names to operating systems. They are also what a screen reader announces, as covered in the guide to [emoji accessibility and screen readers](/guides/emoji-accessibility-screen-readers/).
+The names in the first column are the official short names from CLDR, the Unicode project that supplies emoji names to operating systems. They are also what a screen reader announces, as covered in the guide to [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/).
 
 ### Why the default is yellow
 
@@ -64,7 +64,7 @@ A toned emoji is not a single character. It is the base emoji followed immediate
 
 This design has three practical consequences.
 
-1. **Old software degrades visibly.** A device that knows the base emoji but not the pairing shows the yellow emoji followed by a colored square or an empty box. Nothing is lost in the message itself; the recipient's software just cannot merge the two. The guide on [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) covers the fixes.
+1. **Old software degrades visibly.** A device that knows the base emoji but not the pairing shows the yellow emoji followed by a colored square or an empty box. Nothing is lost in the message itself; the recipient's software just cannot merge the two. The guide on [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) covers the fixes.
 2. **Toned emojis are longer.** Two code points take more room than one. In an SMS, any emoji already forces the message into a mode that fits far fewer characters per segment, and modifiers eat into that further. Strict character counters in forms and databases may count a toned emoji as two or even four units.
 3. **Search and matching can miss them.** A search for 👍 in some apps will not find 👍🏾, because the underlying text differs. Emoji-aware apps such as Slack group all tones of a reaction's base emoji separately, which is why a message can end up with three slightly different [thumbs up](/emojis/thumbs-up/) reactions side by side.
 
@@ -132,7 +132,7 @@ A few details save time:
 - **Shortcodes work in chat apps.** In Slack you can type `:wave::skin-tone-4:`. In Discord the pattern is `:wave_tone3:`, with numbers running from 1 (light) to 5 (dark). Note the mismatch: Slack numbers the tones 2 through 6 to mirror the Fitzpatrick types, while Discord counts 1 through 5.
 - **Reactions follow your default.** In Slack, Teams and Discord, clicking a reaction someone else added copies their exact emoji, including their tone. If you want your own tone, add the reaction from the picker instead of clicking theirs.
 
-For the general keyboard shortcuts that open each picker, see [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/).
+For the general keyboard shortcuts that open each picker, see [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).
 
 ## Etiquette: yellow, your own tone, or someone else's
 
@@ -150,9 +150,9 @@ There is no official rule, and the Unicode Consortium does not issue etiquette g
 
 ### At work and for brands
 
-In workplace chat, almost any consistent choice is fine. What reads strangely is switching tones from message to message, because colleagues notice and wonder what changed. Pick your tone or yellow once in Slack or Teams and leave it. The broader norms are in the guide to [emojis at work](/guides/emojis-at-work-etiquette/).
+In workplace chat, almost any consistent choice is fine. What reads strangely is switching tones from message to message, because colleagues notice and wonder what changed. Pick your tone or yellow once in Slack or Teams and leave it. The broader norms are in the guide to [emojis at work](/blog/emojis-at-work-etiquette/).
 
-Company accounts are different. A brand is not a person and has no skin, so the long-standing convention is for brand posts, newsletters and push notifications to use the yellow default. When a campaign does depict people, a mix of tones in the artwork or a rotation across posts is more defensible than choosing one tone to stand for all customers. More on that in [emojis in marketing](/guides/emojis-in-marketing/).
+Company accounts are different. A brand is not a person and has no skin, so the long-standing convention is for brand posts, newsletters and push notifications to use the yellow default. When a campaign does depict people, a mix of tones in the artwork or a rotation across posts is more defensible than choosing one tone to stand for all customers. More on that in [emojis in marketing](/blog/emojis-in-marketing/).
 
 ## Common problems and how to fix them
 
@@ -162,7 +162,7 @@ Company accounts are different. A brand is not a person and has no skin, so the 
 
 **My chosen tone keeps resetting.** On phones the choice is stored by the keyboard app. Switching keyboards, clearing the keyboard's data, or resetting the keyboard dictionary wipes it. In Slack and Discord the default is stored per account and occasionally per device.
 
-**A tone looks different on my friend's phone.** Each vendor paints the five tones with its own palette, so Apple's medium is not identical to Google's or Samsung's medium. The modifier is the same; the artwork differs. The guide to [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/) shows how far designs can drift.
+**A tone looks different on my friend's phone.** Each vendor paints the five tones with its own palette, so Apple's medium is not identical to Google's or Samsung's medium. The modifier is the same; the artwork differs. The guide to [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/) shows how far designs can drift.
 
 **The same reaction appears several times on one message.** Different tones are different emojis as far as the app is concerned. Teams that find this cluttered sometimes agree to react with yellow.
 
@@ -176,4 +176,4 @@ Company accounts are different. A brand is not a person and has no skin, so the 
 - Use another tone only to depict a specific other person, never to imitate or tease.
 - For brand and company accounts, default to yellow unless artwork deliberately shows a range of people.
 - When sending to people on older phones, avoid mixed-tone pair emojis, which are the first to break.
-- If the meaning of the gesture itself is what you are unsure about, the tone will not rescue it; check [hand gesture meanings](/guides/hand-gesture-emojis-meaning/) first.
+- If the meaning of the gesture itself is what you are unsure about, the tone will not rescue it; check [hand gesture meanings](/blog/hand-gesture-emojis-meaning/) first.

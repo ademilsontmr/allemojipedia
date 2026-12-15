@@ -1,7 +1,7 @@
 ---
 title: "Kaomoji: Japanese Text Faces to Copy and Paste by Emotion"
 description: "Kaomoji to copy and paste, sorted by emotion: happy, love, sad, angry, shy, shrug, table flip, cats, bears and waves. Tap any Japanese text face to copy it."
-h1: "Kaomoji"
+h1: "Kaomoji: Japanese text faces to copy and paste"
 lead: "Kaomoji are Japanese-style text faces like (^_^) and (╥﹏╥), built from ordinary characters and read upright rather than sideways. Tap any face below to copy it, then paste it into a text, comment, bio or chat. The most used faces in each mood come first."
 hero: "(^_^)"
 keywords: ["kaomoji", "kaomoji copy and paste", "japanese emoticons", "text faces"]
@@ -73,7 +73,7 @@ Kaomoji are not the same thing as emoji. An emoji such as 😊 is a single chara
 
 Kaomoji grew out of Japanese online culture, in text chat, bulletin boards and early mobile messaging, before picture emoji were common. Japanese keyboards and fonts gave people easy access to a much larger set of characters than a basic English keyboard: full-width letters, katakana such as ツ and ノ, box-drawing lines and many shapes. Writers combined them into faces, and a few, like the shrug ¯\\\_(ツ)\_/¯ and the table flip (╯°□°)╯︵ ┻━┻, spread into English-speaking forums, gaming chat and social media, where they are now used by people who have never typed Japanese.
 
-The style kept evolving after emoji arrived. Kaomoji are still popular because they can show things a single emoji cannot: a whole body flipping a table, a bear giving a hug, a tiny person running away. For the longer story of how text faces led to picture emoji, see [the history of emoji](/guides/history-of-emoji/).
+The style kept evolving after emoji arrived. Kaomoji are still popular because they can show things a single emoji cannot: a whole body flipping a table, a bear giving a hug, a tiny person running away. For the longer story of how text faces led to picture emoji, see [the history of emoji](/blog/history-of-emoji/).
 
 ## How to read a kaomoji
 
@@ -92,7 +92,7 @@ Most kaomoji follow the same building blocks. Once you know them, you can read f
 | Arms | ノ, ﾉ, ╯ ╯, ＼ ／ | Waving, cheering, throwing | ＼(^o^)／ |
 | Extras | ♡, ☆, zzZ, ε=ε= | Love, a wink of sparkle, sleep, running | (－_－) zzZ |
 
-A few faces have meanings that are worth knowing before you send them. The look of disapproval ಠ_ಠ is a flat stare, not a happy face. The lenny face ( ͡° ͜ʖ ͡°) is sly and mischievous and is often read as suggestive, so it fits joking among friends better than a work chat. A table flip says "I give up" or "this is ridiculous" in a mostly playful way, and ┬─┬ノ( º _ ºノ), putting the table back, is the calm reply. For how picture emoji pick up similar second meanings, see [emoji meanings in texting](/guides/emoji-meanings-in-texting/).
+A few faces have meanings that are worth knowing before you send them. The look of disapproval ಠ_ಠ is a flat stare, not a happy face. The lenny face ( ͡° ͜ʖ ͡°) is sly and mischievous and is often read as suggestive, so it fits joking among friends better than a work chat. A table flip says "I give up" or "this is ridiculous" in a mostly playful way, and ┬─┬ノ( º _ ºノ), putting the table back, is the calm reply. For how picture emoji pick up similar second meanings, see [emoji meanings in texting](/blog/emoji-meanings-in-texting/).
 
 ## Kaomoji and their closest emoji
 
@@ -107,24 +107,24 @@ If you are choosing between a text face and a picture, these pairs say roughly t
 | (〃▽〃) | [😳 flushed face](/emojis/flushed-face/) | Embarrassment or being flattered |
 | (=^･ω･^=) | [🐱 cat face](/emojis/cat-face/) | Anything about cats, or a playful tone |
 
-Online slang shifts the meaning of crying faces in particular: younger users often send 😭 for laughing, and the same can happen with (╥﹏╥). The [Gen Z emoji slang guide](/guides/gen-z-emoji-slang/) covers those shifts.
+Online slang shifts the meaning of crying faces in particular: younger users often send 😭 for laughing, and the same can happen with (╥﹏╥). The [Gen Z emoji slang guide](/blog/gen-z-emoji-slang/) covers those shifts.
 
 ## How to type kaomoji without copy and paste
 
 Copying from this page is the fastest route, but several devices have kaomoji built in.
 
 - **Windows 10 and 11:** press the Windows key and the period key together to open the emoji panel. One of its tabs holds kaomoji, grouped by mood. Click a face to insert it.
-- **Chromebook:** the emoji picker includes an emoticons section next to emoji and symbols. The [Chromebook emoji guide](/guides/how-to-do-emojis-on-chromebook/) shows how to open it.
+- **Chromebook:** the emoji picker includes an emoticons section next to emoji and symbols. The [Chromebook emoji guide](/blog/how-to-do-emojis-on-chromebook/) shows how to open it.
 - **iPhone and Android:** add the Japanese keyboard in your keyboard settings. It includes a list of ready-made faces, so you can switch to it, pick a face and switch back.
 - **Text replacement:** on iPhone, go to Settings, General, Keyboard, Text Replacement and save a face with a short shortcut such as *shrug*. On a Mac, the same feature is under Keyboard settings as Text Replacements. Many Android keyboards offer something similar; Gboard calls it the personal dictionary.
 
-The [guide to typing emojis on any device](/guides/how-to-type-emojis-on-any-device/) covers the emoji side of each of these keyboards, and the [Mac emoji guide](/guides/how-to-get-emojis-on-mac/) explains the Mac character viewer, which is useful for finding single symbols such as ♡ or ☆ to add to your own faces.
+The [guide to typing emojis on any device](/blog/how-to-type-emojis-on-any-device/) covers the emoji side of each of these keyboards, and the [Mac emoji guide](/blog/how-to-get-emojis-on-mac/) explains the Mac character viewer, which is useful for finding single symbols such as ♡ or ☆ to add to your own faces.
 
 ## Where kaomoji work and where they break
 
 Kaomoji work almost anywhere you can type text: messages, comments, captions, bios, usernames that allow symbols, and chat in many games. They are plain text, so they copy cleanly and do not depend on an app's emoji set. A few things can still go wrong.
 
-**Missing characters.** If a device's fonts lack one of the characters, it shows a box or a question mark instead. The faces on this page use characters that current iPhone, Android, Windows and Mac fonts display, but very old phones, smart TVs, game consoles and some embedded screens have smaller fonts. Faces with stacked accent marks, like some crying faces, are the most fragile. [Why emojis show as boxes](/guides/why-emojis-show-as-boxes/) explains the cause in detail.
+**Missing characters.** If a device's fonts lack one of the characters, it shows a box or a question mark instead. The faces on this page use characters that current iPhone, Android, Windows and Mac fonts display, but very old phones, smart TVs, game consoles and some embedded screens have smaller fonts. Faces with stacked accent marks, like some crying faces, are the most fragile. [Why emojis show as boxes](/blog/why-emojis-show-as-boxes/) explains the cause in detail.
 
 **Fonts change the shape.** Because kaomoji are text, they look slightly different in every font. A face that lines up neatly in one app can look lopsided in another, especially faces that mix full-width and narrow characters.
 
@@ -132,6 +132,6 @@ Kaomoji work almost anywhere you can type text: messages, comments, captions, bi
 
 **Length limits and filters.** A kaomoji uses several characters, sometimes more than ten, which counts against short limits on usernames and display names. Some games and sites only allow basic letters and numbers in names and strip everything else.
 
-**Screen readers.** Screen readers handle kaomoji poorly. Depending on settings, they may read each character by name, which turns a cute face into a long string of words like "left parenthesis, circumflex, low line", or skip the symbols entirely so the meaning disappears. If a message matters, say the important part in words and use the kaomoji as decoration. The [screen reader guide](/guides/emoji-accessibility-screen-readers/) has more on writing posts that read well aloud.
+**Screen readers.** Screen readers handle kaomoji poorly. Depending on settings, they may read each character by name, which turns a cute face into a long string of words like "left parenthesis, circumflex, low line", or skip the symbols entirely so the meaning disappears. If a message matters, say the important part in words and use the kaomoji as decoration. The [screen reader guide](/blog/emoji-accessibility-screen-readers/) has more on writing posts that read well aloud.
 
 For single symbols to pair with your faces, such as hearts, stars and sparkles, see the [text symbols](/text-symbols/) page and the [cute symbols](/cute-symbols/) page.

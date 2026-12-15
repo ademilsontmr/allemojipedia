@@ -41,9 +41,9 @@ A real flag is a meter wide. A flag emoji is drawn in a space about the height o
 - **Shades disappear.** The difference between Chad's darker blue and Romania's medium blue, or between the Netherlands' blue and Luxembourg's lighter blue, is subtle in cloth and nearly invisible in a tiny icon. Each platform also picks its own shades.
 - **Proportions are flattened.** Monaco's flag is officially closer to square than Indonesia's, and Switzerland's is a true square. Most emoji sets draw every flag at the same width, with Switzerland as an occasional exception.
 - **Emblems shrink to smudges.** A coat of arms becomes a few colored pixels.
-- **Styles differ by platform.** Some vendors draw flags as waving cloth, which bends stripes and hides corners; others draw flat rectangles. The same flag can be easier to identify on one phone than another, as described in [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+- **Styles differ by platform.** Some vendors draw flags as waving cloth, which bends stripes and hides corners; others draw flat rectangles. The same flag can be easier to identify on one phone than another, as described in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 
-Underneath the picture, each flag is a pair of letters that spell a region code. That is useful here, and the last section explains how. The mechanics are covered in [flag emojis explained](/guides/flag-emojis-explained/).
+Underneath the picture, each flag is a pair of letters that spell a region code. That is useful here, and the last section explains how. The mechanics are covered in [flag emojis explained](/blog/flag-emojis-explained/).
 
 ## The near-identical pairs
 
@@ -186,12 +186,12 @@ This matters in two situations. If you pick a flag by eye from the full grid, yo
 
 The picture is the least reliable way to identify a flag emoji. These methods are better.
 
-1. **Search by name.** On iPhone, Android and most desktop pickers, type the country name in the emoji search field. You get the right flag without comparing stripes. Steps for each system are in [how to type emojis on any device](/guides/how-to-type-emojis-on-any-device/).
+1. **Search by name.** On iPhone, Android and most desktop pickers, type the country name in the emoji search field. You get the right flag without comparing stripes. Steps for each system are in [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).
 2. **Read the label.** Hovering over an emoji in desktop pickers, or pressing and holding in some mobile apps, shows its name. Every flag is named "flag:" followed by the region.
 3. **Use the letters.** On Windows, country flags are displayed as their two-letter codes in most programs. This is normally a nuisance, but for look-alikes it is a precise answer: `RO` is Romania and `TD` is Chad; `ID` is Indonesia, `MC` is Monaco and `PL` is Poland; `IE` is Ireland and `CI` is Ivory Coast.
 4. **Add the country name** in text when the flag matters, such as in an event announcement or a product listing. It also helps anyone whose device shows the flag differently and anyone using a screen reader.
 
-Mistakes with flags tend to be noticed, because people care about their own. Sending the wrong tricolor to a colleague or customer is a small error, but it is an easy one to avoid. For other symbols whose meaning shifts between countries, see [emojis across cultures](/guides/emojis-across-cultures/).
+Mistakes with flags tend to be noticed, because people care about their own. Sending the wrong tricolor to a colleague or customer is a small error, but it is an easy one to avoid. For other symbols whose meaning shifts between countries, see [emojis across cultures](/blog/emojis-across-cultures/).
 
 ## Quick reference: the one detail to check
 

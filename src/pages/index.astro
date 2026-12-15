@@ -1,9 +1,8 @@
 ---
 import Base from "@/layouts/Base.astro";
 import EmojiTile from "@/components/EmojiTile.astro";
-import GuideCard from "@/components/GuideCard.astro";
-import PostCard from "@/components/PostCard.astro";
-import { allPosts } from "@/lib/blog";
+import ArticleCard from "@/components/ArticleCard.astro";
+import { allArticles } from "@/lib/blog";
 import { getCollection } from "astro:content";
 import { SITE } from "@/lib/site";
 import { emojiPages, emojis, categories, categoryUrl, getEmoji } from "@/lib/emoji";
@@ -13,11 +12,9 @@ const popular = POPULAR.map((s) => getEmoji(s)).filter((e): e is NonNullable<typ
 const HEARTS = ["red-heart", "pink-heart", "orange-heart", "yellow-heart", "green-heart", "blue-heart", "light-blue-heart", "purple-heart", "black-heart", "white-heart", "brown-heart", "grey-heart", "broken-heart", "heart-on-fire", "mending-heart", "two-hearts", "sparkling-heart", "growing-heart"];
 const hearts = HEARTS.map((s) => getEmoji(s)).filter((e): e is NonNullable<typeof e> => !!e && pages.has(e.slug));
 const guides = (await getCollection("guides")).sort((a, b) => a.id.localeCompare(b.id));
-const latestPosts = (await allPosts()).slice(0, 3);
+const latestArticles = (await allArticles()).slice(0, 6);
 const SYMBOL_ORDER = ["text-symbols", "kaomoji", "heart-symbols", "cute-symbols", "star-symbols"];
 const symbolSets = (await getCollection("symbols")).sort((a, b) => SYMBOL_ORDER.indexOf(a.id) - SYMBOL_ORDER.indexOf(b.id));
-const FEATURED = ["emoji-meanings-in-texting", "heart-emoji-colors-meaning", "gen-z-emoji-slang", "passive-aggressive-emojis", "emojis-at-work-etiquette", "how-to-type-emojis-on-any-device"];
-const featured = [...FEATURED.map((s) => guides.find((g) => g.id === s)).filter((g): g is NonNullable<typeof g> => !!g), ...guides.filter((g) => !FEATURED.includes(g.id))].slice(0, 6);
 // Seasonal guides, listed in calendar order from today; only the ones that exist are shown.
 const SEASONAL = [["thanksgiving-emojis", "11-26"], ["black-friday-emojis", "11-27"], ["advent-emojis", "11-29"], ["christmas-emojis-meanings", "12-25"], ["new-years-emojis", "12-31"]];
 const today = new Date().toISOString().slice(5, 10);
@@ -48,9 +45,9 @@ const title = `${SITE.name}: Emoji Meanings, Explained Properly`;
 
     {seasonal.length > 0 && (
       <section aria-labelledby="season">
-        <div class="section-head"><h2 id="season">Holiday emojis to copy</h2><a href="/guides/#g-Holidays">All holiday guides →</a></div>
+        <div class="section-head"><h2 id="season">Holiday emojis to copy</h2><a href="/blog/">All articles →</a></div>
         <ul class="grid cols-cards">{seasonal.map((g) => (
-          <li><a class="linkcard" href={`/guides/${g.id}/`}><span class="em" aria-hidden="true">{g.data.heroEmoji}</span> <strong>{g.data.title.split(":")[0]}</strong><span class="meta">Copy &amp; paste lists, meanings, messages</span></a></li>
+          <li><a class="linkcard" href={`/blog/${g.id}/`}><span class="em" aria-hidden="true">{g.data.heroEmoji}</span> <strong>{g.data.title.split(":")[0]}</strong><span class="meta">Copy &amp; paste lists, meanings, messages</span></a></li>
         ))}</ul>
       </section>
     )}
@@ -72,7 +69,7 @@ const title = `${SITE.name}: Emoji Meanings, Explained Properly`;
 
     {hearts.length > 0 && (
       <section aria-labelledby="hearts">
-        <div class="section-head"><h2 id="hearts">Heart emojis by color</h2>{guides.some((g) => g.id === "heart-emoji-colors-meaning") && <a href="/guides/heart-emoji-colors-meaning/">Heart color guide →</a>}</div>
+        <div class="section-head"><h2 id="hearts">Heart emojis by color</h2>{guides.some((g) => g.id === "heart-emoji-colors-meaning") && <a href="/blog/heart-emoji-colors-meaning/">Heart color guide →</a>}</div>
         <p class="prose muted">The color of a heart changes the message. Red is romantic, yellow is friendly, black is dry humor or grief. Open any heart for the details.</p>
         <ul class="grid cols-tiles">{hearts.map((e) => <li><EmojiTile emoji={e} hasPage={true} /></li>)}</ul>
       </section>
@@ -96,17 +93,10 @@ const title = `${SITE.name}: Emoji Meanings, Explained Properly`;
       </div>
     </section>
 
-    {latestPosts.length > 0 && (
-      <section aria-labelledby="news">
-        <div class="section-head"><h2 id="news">Latest emoji news</h2><a href="/blog/">All news →</a></div>
-        <ul class="post-grid">{latestPosts.map((p) => <li><PostCard post={p} headingLevel="h3" /></li>)}</ul>
-      </section>
-    )}
-
-    {featured.length > 0 && (
-      <section aria-labelledby="guides">
-        <div class="section-head"><h2 id="guides">Guides</h2><a href="/guides/">All guides →</a></div>
-        <ul class="grid cols-wide">{featured.map((g) => <li><GuideCard guide={g} /></li>)}</ul>
+    {latestArticles.length > 0 && (
+      <section aria-labelledby="blog">
+        <div class="section-head"><h2 id="blog">Latest from the emoji blog</h2><a href="/blog/">All articles →</a></div>
+        <ul class="grid cols-3">{latestArticles.map((a) => <li><ArticleCard article={a} /></li>)}</ul>
       </section>
     )}
 

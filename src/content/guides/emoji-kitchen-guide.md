@@ -122,16 +122,16 @@ Smileys, animals, foods, weather and common objects are well covered. Country fl
 - You cannot use a Kitchen sticker in a username, display name, bio, hashtag, email subject line or any text-only form field.
 - In most apps the sticker is sent as its own message or attachment rather than sitting inline with your words.
 - Over SMS, an image turns the message into MMS, which may be compressed, delayed or charged differently depending on the carrier. Over RCS and in chat apps this is not an issue.
-- The recipient sees exactly the picture you sent. That is an advantage over normal emojis, which are redrawn in each platform's own style, as explained in [iPhone vs Android emojis](/guides/iphone-vs-android-emojis/).
+- The recipient sees exactly the picture you sent. That is an advantage over normal emojis, which are redrawn in each platform's own style, as explained in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 - The recipient cannot copy it as text, and searching the conversation for an emoji name will not find it.
 
 ### Accessibility
 
-A standard emoji has a name that screen readers announce. A sticker is an image, and whether it gets a useful description depends on the app. If you are writing to someone who uses a screen reader, or posting publicly, do not let a Kitchen sticker carry information that is not also in the words. Our guide to [emoji accessibility](/guides/emoji-accessibility-screen-readers/) covers the principles.
+A standard emoji has a name that screen readers announce. A sticker is an image, and whether it gets a useful description depends on the app. If you are writing to someone who uses a screen reader, or posting publicly, do not let a Kitchen sticker carry information that is not also in the words. Our guide to [emoji accessibility](/blog/emoji-accessibility-screen-readers/) covers the principles.
 
 ### Work and formal settings
 
-A blended sticker reads as playful, more so than a single emoji. It suits group chats with friends and is a gamble in a message to a client. The same judgment that applies to reaction GIFs applies here; see [emojis at work](/guides/emojis-at-work-etiquette/).
+A blended sticker reads as playful, more so than a single emoji. It suits group chats with friends and is a gamble in a message to a client. The same judgment that applies to reaction GIFs applies here; see [emojis at work](/blog/emojis-at-work-etiquette/).
 
 ## Emoji Kitchen, Genmoji and custom emoji compared
 
@@ -140,7 +140,7 @@ Several features now let you send "an emoji that does not exist". They work diff
 - **Emoji Kitchen (Google).** A fixed, designer-drawn catalog of two-emoji blends. Free, in Gboard and Search. Output is a sticker image.
 - **Genmoji (Apple).** On iPhones that support Apple Intelligence, you type a description and the phone generates a new emoji-style image. Inside Apple's Messages it can sit inline with text; elsewhere it generally arrives as an image.
 - **Custom emoji in Slack, Discord and similar apps.** Images uploaded by a workspace or server and typed with a shortcode. They exist only inside that workspace.
-- **New Unicode emojis.** The only route to a real, universal emoji is a proposal to the Unicode Consortium, described in [how new emojis get approved](/guides/how-new-emojis-get-approved/).
+- **New Unicode emojis.** The only route to a real, universal emoji is a proposal to the Unicode Consortium, described in [how new emojis get approved](/blog/how-new-emojis-get-approved/).
 
 The first three are all pictures dressed as emojis. They are fine for expression and unreliable for anything that has to survive being copied, searched or read aloud.
 
@@ -151,7 +151,7 @@ The first three are all pictures dressed as emojis. They are fine for expression
 - **Seasonal greetings.** Combine a [Christmas tree](/emojis/christmas-tree/), [jack-o'-lantern](/emojis/jack-o-lantern/) or birthday cake with a favorite smiley for a quick custom greeting.
 - **Slides and documents.** Save a blend from Google Search as an image when you want a small illustration that no one else has.
 
-If what you want is a sequence of ordinary emojis that tells a story or sets a mood in plain text, where it will work in bios and captions too, that is a different technique, covered in our guide to [emoji combos](/guides/emoji-combos-ideas/).
+If what you want is a sequence of ordinary emojis that tells a story or sets a mood in plain text, where it will work in bios and captions too, that is a different technique, covered in our guide to [emoji combos](/blog/emoji-combos-ideas/).
 
 ## Quick checklist before you send
 

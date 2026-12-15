@@ -33,7 +33,7 @@ keywords:
 
 Snapchat friend emojis are small symbols the app places next to a friend's name to describe how the two of you use Snapchat together. Hearts and smiley faces rank best friends, the fire emoji tracks a Snapstreak, and the hourglass warns that a streak is about to die. Snapchat assigns them automatically from your Snap and Chat activity, they update on their own, and only you can see the ones on your list.
 
-That last point matters more than any single definition. These emojis are not messages from your friend. Nobody chose to put a [yellow heart](/emojis/yellow-heart/) next to your name; an algorithm did, based on counts. Reading them the way you would read an emoji someone typed, as covered in our guide to [emoji meanings in texting](/guides/emoji-meanings-in-texting/), leads to the wrong conclusions.
+That last point matters more than any single definition. These emojis are not messages from your friend. Nobody chose to put a [yellow heart](/emojis/yellow-heart/) next to your name; an algorithm did, based on counts. Reading them the way you would read an emoji someone typed, as covered in our guide to [emoji meanings in texting](/blog/emoji-meanings-in-texting/), leads to the wrong conclusions.
 
 ## Where friend emojis appear and who sees them
 
@@ -79,7 +79,7 @@ The three hearts are one relationship at three ages. They all mean the same thin
 
 The ladder has no memory. If either of you starts Snapping someone else more, even for a few days, the heart can vanish, and when you regain the top spot you start again at yellow. This is why a red heart sometimes drops back to yellow after a vacation with other friends: nothing went wrong between the two of you, the counts simply moved.
 
-Outside Snapchat, heart colors carry social meanings people argue about, such as yellow for friendship and red for romance. Snapchat's ladder ignores all of that. A red heart next to a coworker means only that you two Snap each other a lot. For what the colors signal when a person actually sends them, see our guide to [heart emoji colors](/guides/heart-emoji-colors-meaning/).
+Outside Snapchat, heart colors carry social meanings people argue about, such as yellow for friendship and red for romance. Snapchat's ladder ignores all of that. A red heart next to a coworker means only that you two Snap each other a lot. For what the colors signal when a person actually sends them, see our guide to [heart emoji colors](/blog/heart-emoji-colors-meaning/).
 
 ## The smiley faces: best friends who are not number one
 
@@ -176,7 +176,7 @@ Because the emojis look emotional, people use them to answer emotional questions
 - **No emoji shows blocking or removal.** If a friend's emojis and Snap score vanish and your Snaps stay gray and pending, they may have removed you, but the emojis themselves are silent on it.
 - **Emojis lag.** They update periodically rather than the instant a Snap is sent, so a change you expect may take a while to show.
 
-If you want to know how someone feels, the emojis they type are better evidence than the ones Snapchat assigns. Our guides to [flirty emojis](/guides/flirty-emojis-guide/) and [Gen Z emoji slang](/guides/gen-z-emoji-slang/) cover that side, and other apps have their own conventions too, as in [TikTok](/guides/tiktok-emoji-meanings/) and [Instagram](/guides/instagram-emoji-meanings/).
+If you want to know how someone feels, the emojis they type are better evidence than the ones Snapchat assigns. Our guides to [flirty emojis](/blog/flirty-emojis-guide/) and [Gen Z emoji slang](/blog/gen-z-emoji-slang/) cover that side, and other apps have their own conventions too, as in [TikTok](/blog/tiktok-emoji-meanings/) and [Instagram](/blog/instagram-emoji-meanings/).
 
 ## A 30-second decoder
 

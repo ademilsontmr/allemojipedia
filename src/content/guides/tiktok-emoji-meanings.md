@@ -45,7 +45,7 @@ Three habits follow from that:
 - **In-group codes.** Meanings are assigned by trends and spread through repetition. If you were not on the app that month, the emoji makes no sense, which is part of the appeal.
 - **Avoiding certain words.** Many users believe that some words reduce a video's reach or attract moderation, so they substitute emojis and misspellings. This is known as algospeak.
 
-The vocabulary overlaps heavily with what is covered in [Gen Z emoji slang](/guides/gen-z-emoji-slang/), since TikTok is where much of that slang took hold. The focus here is on what you will see in comments on the app itself.
+The vocabulary overlaps heavily with what is covered in [Gen Z emoji slang](/blog/gen-z-emoji-slang/), since TikTok is where much of that slang took hold. The focus here is on what you will see in comments on the app itself.
 
 ## The core comment emojis
 
@@ -55,7 +55,7 @@ These are the ones you will meet on almost any popular video.
 
 **😭 [Loudly crying face](/emojis/loudly-crying-face/).** Laughing so hard you are crying, or being overwhelmed by something cute, relatable, or absurd. Actual sadness is the least common meaning. The combination 😭🙏 is an exaggerated "please," as in begging someone to stop because it is too funny.
 
-**😂 [Face with tears of joy](/emojis/face-with-tears-of-joy/).** Still laughter, but many younger users see it as dated. Its presence often says more about the commenter's age than about the video. [Laughing and crying emojis](/guides/laughing-and-crying-emojis/) traces that shift.
+**😂 [Face with tears of joy](/emojis/face-with-tears-of-joy/).** Still laughter, but many younger users see it as dated. Its presence often says more about the commenter's age than about the video. [Laughing and crying emojis](/blog/laughing-and-crying-emojis/) traces that shift.
 
 **🗿 [Moai](/emojis/moai/).** A blank, stony reaction. Used when something is awkward, unfunny, or when the commenter is performing stoic indifference.
 
@@ -151,7 +151,7 @@ The following codes are the widely documented set. The first group is drawn as f
 
 In practice a handful get most of the use. `[wronged]` (a pouting, hard-done-by face) fills the same role as 🥺. `[proud]` and `[complacent]` are smug. `[slap]` and `[speechless]` suit exasperated replies. `[cry]` and `[weep]` follow the same rule as 😭 and usually mean laughter or being overwhelmed.
 
-They carry a slightly different tone from standard emojis. Using one shows familiarity with the app, and their cartoon style makes them read as playful and ironic. They are a poor choice for anything you want understood off TikTok, and because screen readers have no standard name to announce for them, they are less accessible than Unicode emojis. See the [emoji accessibility guide](/guides/emoji-accessibility-screen-readers/) for why that matters.
+They carry a slightly different tone from standard emojis. Using one shows familiarity with the app, and their cartoon style makes them read as playful and ironic. They are a poor choice for anything you want understood off TikTok, and because screen readers have no standard name to announce for them, they are less accessible than Unicode emojis. See the [emoji accessibility guide](/blog/emoji-accessibility-screen-readers/) for why that matters.
 
 ## How to read an emoji you do not recognize
 
@@ -164,7 +164,7 @@ New meanings appear constantly, and no list stays complete. A method works bette
 5. **Search the emoji in TikTok.** If it belongs to a trend, the top results will show the videos that started it.
 6. **Do not assume permanence.** A meaning from two years ago may be dead or reversed.
 
-It also helps to know that emoji designs differ between phones, so a face that looks one way on an iPhone may look slightly different on a Samsung; [iPhone vs. Android emojis](/guides/iphone-vs-android-emojis/) shows the variation. And TikTok slang spreads outward. Many of these uses now appear on Instagram, where the context is more compliment-driven, as the [Instagram emoji meanings guide](/guides/instagram-emoji-meanings/) explains, and in group chats, where older relatives may take them literally.
+It also helps to know that emoji designs differ between phones, so a face that looks one way on an iPhone may look slightly different on a Samsung; [iPhone vs. Android emojis](/blog/iphone-vs-android-emojis/) shows the variation. And TikTok slang spreads outward. Many of these uses now appear on Instagram, where the context is more compliment-driven, as the [Instagram emoji meanings guide](/blog/instagram-emoji-meanings/) explains, and in group chats, where older relatives may take them literally.
 
 ## Using TikTok emojis without embarrassing yourself
 

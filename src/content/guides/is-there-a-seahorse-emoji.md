@@ -42,7 +42,7 @@ You do not have to take anyone's word for it. There are three quick ways to conf
 
 1. **Search your emoji picker.** Type "seahorse" or "sea horse" in the search field of the iPhone, Android (Gboard or Samsung Keyboard), Mac or Windows emoji picker. You will get fish, horses or nothing, never a seahorse.
 2. **Check the official list.** The Unicode Consortium publishes every emoji in its [full emoji list](https://unicode.org/emoji/charts/full-emoji-list.html). Search the page for "seahorse" and nothing comes up.
-3. **Browse the animal category.** Our [animals and nature](/categories/animals-and-nature/) category includes every marine animal currently in the standard, from the 2010-era fish to the [orca added in Emoji 17.0](/guides/new-emojis-2026/). Our full emoji list, which includes Emoji 18.0, has no seahorse entry.
+3. **Browse the animal category.** Our [animals and nature](/categories/animals-and-nature/) category includes every marine animal currently in the standard, from the 2010-era fish to the [orca added in Emoji 17.0](/blog/new-emojis-2026/). Our full emoji list, which includes Emoji 18.0, has no seahorse entry.
 
 The Emoji 18.0 additions are a cracking face, leftward and rightward thumb signs, a monarch butterfly, a pickle, a lighthouse, a meteor, an eraser and a net with a handle. The net is the only one with a nautical feel, and it is not a seahorse.
 
@@ -70,7 +70,7 @@ Several real emojis share one or two features with a seahorse, and at a glance, 
 
 Phones are full of seahorse images that are not emojis. Keyboard apps offer GIF and sticker search alongside the emoji tab, and typing "seahorse" there returns plenty of results. Messaging apps sell or bundle sticker packs with ocean themes. Word processors, presentation software and children's websites have used cartoon seahorse clip art for decades. Each of these sits inches away from real emojis on the screen, so it is easy to file a seahorse sticker under "emoji" in memory.
 
-Google's [Emoji Kitchen](/guides/emoji-kitchen-guide/) adds another source of confusion. It blends two existing emojis into a new sticker image, so mashups involving fish, horses or dragons can produce creatures that look sea-horse-like. Those mashups are images sent as stickers. They are not characters in the Unicode standard and cannot be typed into a text field.
+Google's [Emoji Kitchen](/blog/emoji-kitchen-guide/) adds another source of confusion. It blends two existing emojis into a new sticker image, so mashups involving fish, horses or dragons can produce creatures that look sea-horse-like. Those mashups are images sent as stickers. They are not characters in the Unicode standard and cannot be typed into a text field.
 
 ### Other people are just as sure
 
@@ -86,7 +86,7 @@ The practical lesson is simple. For questions about whether a specific emoji exi
 
 ## Sea creature emojis that do exist
 
-These are the real emojis closest to a seahorse, with their official names and the year they entered the standard. Years refer to when Unicode first included the character as an emoji; the 2010 entries are the original Japanese carrier set that Unicode adopted, covered in our [history of emoji](/guides/history-of-emoji/).
+These are the real emojis closest to a seahorse, with their official names and the year they entered the standard. Years refer to when Unicode first included the character as an emoji; the 2010 entries are the original Japanese carrier set that Unicode adopted, covered in our [history of emoji](/blog/history-of-emoji/).
 
 | Emoji | Official name | Year | Why it gets mistaken for a seahorse |
 |---|---|---|---|
@@ -117,7 +117,7 @@ Since you cannot type a seahorse, the goal is to get the idea across. Pick a sub
 
 ### Copy-ready combos
 
-Combining two emojis is often clearer than any single one, because the reader assembles the meaning. For more ideas on building combos that read well, see our guide to [emoji combinations](/guides/emoji-combos-ideas/).
+Combining two emojis is often clearer than any single one, because the reader assembles the meaning. For more ideas on building combos that read well, see our guide to [emoji combinations](/blog/emoji-combos-ideas/).
 
 | Combo | What it says | When to use it |
 |---|---|---|
@@ -137,11 +137,11 @@ If you need an actual picture of a seahorse, use the GIF or sticker tab in your 
 
 ### Seahorse in a username or bio
 
-Text-only fields cannot hold a sticker. In a profile name or bio, 🐴🌊 or 🐠 is the practical option. Avoid pasting a seahorse picture from a "fancy text" website: those sites sometimes offer symbols that are not emojis at all, and they may display as an empty box on other people's phones. Our guide to [why emojis show as boxes](/guides/why-emojis-show-as-boxes/) explains what happens when a device meets a character it cannot draw.
+Text-only fields cannot hold a sticker. In a profile name or bio, 🐴🌊 or 🐠 is the practical option. Avoid pasting a seahorse picture from a "fancy text" website: those sites sometimes offer symbols that are not emojis at all, and they may display as an empty box on other people's phones. Our guide to [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) explains what happens when a device meets a character it cannot draw.
 
 ## How a seahorse emoji could be added
 
-No seahorse has been approved by Unicode as of Emoji 18.0. The only way one would ever appear on phones is through Unicode's proposal process, which is open to anyone and is described in detail in our guide to [how new emojis get approved](/guides/how-new-emojis-get-approved/). In short:
+No seahorse has been approved by Unicode as of Emoji 18.0. The only way one would ever appear on phones is through Unicode's proposal process, which is open to anyone and is described in detail in our guide to [how new emojis get approved](/blog/how-new-emojis-get-approved/). In short:
 
 1. **Submit a proposal** during Unicode's annual submission window, using the required format, with a sample image you have the rights to.
 2. **Show evidence of use.** Unicode wants data that people search for and write about the concept often, compared with emojis that already exist. Search interest in "seahorse emoji" itself would be an interesting data point, though much of it comes from the false-memory question rather than from people who want to send one.
