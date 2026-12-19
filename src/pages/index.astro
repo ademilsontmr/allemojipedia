@@ -6,9 +6,26 @@ import AdUnit from "@/components/AdUnit.astro";
 import { allArticles } from "@/lib/blog";
 import { getCollection } from "astro:content";
 import { SITE } from "@/lib/site";
-import { emojiPages, emojis, categories, categoryUrl, getEmoji } from "@/lib/emoji";
+import { emojiPages, emojis, categories, categoryUrl, getEmoji, emojiUrl } from "@/lib/emoji";
 const pages = await emojiPages();
-const POPULAR = ["face-with-tears-of-joy", "red-heart", "skull", "loudly-crying-face", "fire", "pleading-face", "sparkles", "folded-hands", "thumbs-up", "smiling-face-with-heart-eyes", "melting-face", "saluting-face", "heart-hands", "eyes", "moai", "clown-face", "upside-down-face", "slightly-smiling-face", "smirking-face", "face-holding-back-tears", "hundred-points", "nail-polish", "goat", "peach"];
+const POPULAR = ["face-holding-back-tears", "face-with-tears-of-joy", "red-heart", "skull", "loudly-crying-face", "fire", "pleading-face", "sparkles", "folded-hands", "thumbs-up", "smiling-face-with-heart-eyes", "melting-face", "saluting-face", "heart-hands", "eyes", "moai", "clown-face", "upside-down-face", "slightly-smiling-face", "smirking-face", "hundred-points", "nail-polish", "goat", "peach"];
+// Text links with a one-line answer for the emojis people search most (Bing and Search Console queries).
+// The home is the only page search engines already trust, so these pass it on to the meaning pages.
+const QUICK: [slug: string, answer: string][] = [
+  ["face-holding-back-tears", "Touched, proud or grateful: happy tears you are trying to hold in."],
+  ["skull", "“I'm dead” from laughing, cringing or shock. It rarely means death."],
+  ["loudly-crying-face", "Mostly “I can't”: laughing too hard or something too cute, not only sobbing."],
+  ["face-with-tears-of-joy", "Crying with laughter, the classic reaction to something funny."],
+  ["pleading-face", "Puppy-dog eyes: begging, melting at something cute or playing shy."],
+  ["smiling-face-with-tear", "Bittersweet pride, a brave face, or an “I'm fine” nobody believes."],
+  ["melting-face", "Embarrassment, burnout or quiet dread, and sometimes just the heat."],
+  ["moai", "A deadpan, stone-faced reaction straight out of meme culture."],
+  ["red-heart", "Love in its plainest form, for a partner, family or close friends."],
+  ["eggplant", "Almost always sexual slang for a penis, not the vegetable."],
+  ["peach", "Overwhelmingly a butt, because of the fruit's shape."],
+  ["sweat-droplets", "Sweat, water or hard effort, and widely used as sexual slang."],
+];
+const quick = QUICK.map(([s, answer]) => ({ e: getEmoji(s), answer })).filter((x) => x.e && pages.has(x.e.slug));
 const popular = POPULAR.map((s) => getEmoji(s)).filter((e): e is NonNullable<typeof e> => !!e && pages.has(e.slug));
 const HEARTS = ["red-heart", "pink-heart", "orange-heart", "yellow-heart", "green-heart", "blue-heart", "light-blue-heart", "purple-heart", "black-heart", "white-heart", "brown-heart", "grey-heart", "broken-heart", "heart-on-fire", "mending-heart", "two-hearts", "sparkling-heart", "growing-heart"];
 const hearts = HEARTS.map((s) => getEmoji(s)).filter((e): e is NonNullable<typeof e> => !!e && pages.has(e.slug));
@@ -42,6 +59,20 @@ const title = `${SITE.name}: Emoji Meanings, Explained Properly`;
       <section aria-labelledby="popular">
         <div class="section-head"><h2 id="popular">Most looked-up emojis</h2><a href="/emojis/">All {pages.size} emoji meanings →</a></div>
         <ul class="grid cols-tiles">{popular.map((e) => <li><EmojiTile emoji={e} hasPage={true} /></li>)}</ul>
+      </section>
+    )}
+
+    {quick.length > 0 && (
+      <section aria-labelledby="quick">
+        <div class="section-head"><h2 id="quick">Quick answers: what these emojis mean</h2><a href="/what-does-this-emoji-mean/">Look up any emoji →</a></div>
+        <ul class="grid cols-cards">
+          {quick.map(({ e, answer }) => (
+            <li><a class="linkcard" href={emojiUrl(e!.slug)}><span class="em" aria-hidden="true">{e!.emoji}</span> <strong>What does {e!.emoji} mean?</strong><span class="desc">{answer}</span><span class="meta">{e!.name} emoji meaning →</span></a></li>
+          ))}
+          {guides.some((g) => g.id === "emoji-combos-ideas") && (
+            <li><a class="linkcard" href="/blog/emoji-combos-ideas/"><span class="em" aria-hidden="true">🍑🍆💦</span> <strong>What does 🍑🍆💦 mean?</strong><span class="desc">An explicit combo about sex, plus its variants and the rare innocent readings.</span><span class="meta">Emoji combos guide →</span></a></li>
+          )}
+        </ul>
       </section>
     )}
 
