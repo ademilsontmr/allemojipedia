@@ -1,13 +1,13 @@
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { SITE, abs, reviewDate } from "@/lib/site";
-import { emojiPages, categories, emojiUrl, categoryUrl, getEmoji, getEmojiByChar } from "@/lib/emoji";
+import { emojiPages, isIndexedEmoji, categories, emojiUrl, categoryUrl, getEmoji, getEmojiByChar } from "@/lib/emoji";
 import { hasTwemoji, emojiImagePath, ogPath } from "@/lib/twemoji.mjs";
 import { allPosts, postUrl, allArticles, blogPageUrl, PER_PAGE } from "@/lib/blog";
 
 // One flat sitemap. lastmod is the real content date of each page, never the build date.
 export const GET: APIRoute = async () => {
-  const pages = await emojiPages();
+  const pages = new Map([...(await emojiPages())].filter(([slug]) => isIndexedEmoji(slug))); // noindex emoji pages stay out
   const guides = await getCollection("guides");
   const symbolSets = await getCollection("symbols");
   const posts = await allPosts();

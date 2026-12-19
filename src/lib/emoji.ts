@@ -1,6 +1,7 @@
 import all from "@/data/emojis.json";
 import curatedSlugs from "@/data/curated.json";
 import categoriesData from "@/data/categories.json";
+import indexedEmojis from "@/data/indexed-emojis.json";
 import { getCollection, type CollectionEntry } from "astro:content";
 
 export type Emoji = (typeof all)[number];
@@ -25,6 +26,16 @@ export async function emojiPages(): Promise<Map<string, EmojiEntry>> {
   }
   return pageCache;
 }
+
+/**
+ * Emoji pages open to search engines, set 2026-12-19. Google crawled the relaunched site and indexed only the
+ * home, so indexing is narrowed to the pages with the most demand and links: the ones the home links to, the
+ * ones guides link to three or more times, the ones partner sites link to, and other high-search emojis. Every
+ * other emoji page stays published and linked but is "noindex, follow" and left out of the sitemap. Once these
+ * are indexed, open the rest in batches by adding slugs to src/data/indexed-emojis.json.
+ */
+const indexedSlugs = new Set<string>(indexedEmojis);
+export const isIndexedEmoji = (slug: string) => indexedSlugs.has(slug);
 
 export const emojiUrl = (slug: string) => `/emojis/${slug}/`;
 export const categoryUrl = (slug: string) => `/categories/${slug}/`;

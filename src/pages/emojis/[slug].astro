@@ -9,7 +9,7 @@ import { guideArticle } from "@/lib/blog";
 import { getCollection } from "astro:content";
 import { SITE, abs, fmtDate, reviewDate } from "@/lib/site";
 import { hasTwemoji, emojiImagePath, ogPath, TWEMOJI_LICENSE } from "@/lib/twemoji.mjs";
-import { emojiPages, emojis, getEmoji, getCategory, categoryUrl, emojiUrl, subgroupLabel, codepoints, htmlEntity, cssEscape, jsEscape, emojiVersion, addedLabel, SKIN_TONES } from "@/lib/emoji";
+import { emojiPages, emojis, getEmoji, isIndexedEmoji, getCategory, categoryUrl, emojiUrl, subgroupLabel, codepoints, htmlEntity, cssEscape, jsEscape, emojiVersion, addedLabel, SKIN_TONES } from "@/lib/emoji";
 
 export async function getStaticPaths() {
   const pages = await emojiPages();
@@ -86,7 +86,7 @@ const schema = [
   { "@type": "FAQPage", mainEntity: d.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
 ];
 ---
-<Base topAd={false} title={heading} exactTitle articleSection={cat.name} description={d.description} path={path} ogType="article" published={published} modified={updated} ogImage={og} ogImageAlt={imgAlt} keywords={keywords} section="emojis" schema={schema}
+<Base topAd={false} noindex={!isIndexedEmoji(e.slug)} title={heading} exactTitle articleSection={cat.name} description={d.description} path={path} ogType="article" published={published} modified={updated} ogImage={og} ogImageAlt={imgAlt} keywords={keywords} section="emojis" schema={schema}
   crumbs={[{ name: "Emojis", href: "/emojis/" }, { name: cat.name, href: categoryUrl(cat.slug) }, { name: shortName }]}>
   <article class="wrap">
     <!-- The sidebar starts beside the title, so its 300x600 ad is fully visible on load. -->
