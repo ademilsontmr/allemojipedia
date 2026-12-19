@@ -19,8 +19,8 @@
       "body": "A fixture of self-deprecating humor. It labels videos and posts about being broke, single, overworked, or forgotten, always with a note of “it's fine, I'm fine.” It also appears sincerely under nostalgic content and emotional milestones such as graduations and farewell tours."
     },
     {
-      "label": "From a crush",
-      "body": "Usually about circumstances, not about you. They might be joking about a rough day or sad that plans fell through. If it follows “wish you were here” or a canceled date, it shows disappointment at missing you, which is a good sign. It is not flirtatious in itself."
+      "label": "In money and adulting jokes",
+      "body": "🥲 is the face of adult life going slightly wrong. “Paid rent, now I have $12 🥲,” “landlord raised the rent again 🥲” and “car needs new tires 🥲” are textbook uses. The tear admits the pain while the smile insists on coping, which makes it a natural fit for jokes about bills, budgets, taxes and the other small defeats of being a grown-up."
     },
     {
       "label": "At work",
@@ -28,36 +28,98 @@
     }
   ],
   "examples": [
-    { "text": "Dropped her off at the dorm today 🥲", "meaning": "Proud and sad together as a child leaves home." },
-    { "text": "Studied all week and still got a C 🥲", "meaning": "Disappointed but taking it on the chin." },
-    { "text": "You wrote me a card?? 🥲", "meaning": "Touched to the point of tears." },
-    { "text": "It's okay, I didn't want to go anyway 🥲", "meaning": "Pretending not to mind being left out." },
-    { "text": "Last day with this team 🥲", "meaning": "A bittersweet goodbye." },
-    { "text": "Watching my ex's wedding photos like 🥲", "meaning": "Joking about smiling through heartache." }
+    {
+      "text": "Dropped her off at the dorm today 🥲",
+      "meaning": "Proud and sad together as a child leaves home."
+    },
+    {
+      "text": "Studied all week and still got a C 🥲",
+      "meaning": "Disappointed but taking it on the chin."
+    },
+    {
+      "text": "You wrote me a card?? 🥲",
+      "meaning": "Touched to the point of tears."
+    },
+    {
+      "text": "It's okay, I didn't want to go anyway 🥲",
+      "meaning": "Pretending not to mind being left out."
+    },
+    {
+      "text": "Last day with this team 🥲",
+      "meaning": "A bittersweet goodbye."
+    },
+    {
+      "text": "Watching my ex's wedding photos like 🥲",
+      "meaning": "Joking about smiling through heartache."
+    }
   ],
   "combos": [
-    { "combo": "🥲👍", "meaning": "“All good,” said through obvious pain." },
-    { "combo": "🥲❤️", "meaning": "Moved and grateful; happy tears." },
-    { "combo": "🥲🥲🥲", "meaning": "Things keep going wrong and the sender keeps smiling." },
-    { "combo": "🥲💔", "meaning": "Heartbroken but trying to be gracious about it." }
+    {
+      "combo": "🥲👍",
+      "meaning": "“All good,” said through obvious pain."
+    },
+    {
+      "combo": "🥲❤️",
+      "meaning": "Moved and grateful; happy tears."
+    },
+    {
+      "combo": "🥲🥲🥲",
+      "meaning": "Things keep going wrong and the sender keeps smiling."
+    },
+    {
+      "combo": "🥲💔",
+      "meaning": "Heartbroken but trying to be gracious about it."
+    }
   ],
   "confusedWith": [
-    { "slug": "face-holding-back-tears", "difference": "🥹 has big watery eyes with tears that have not fallen. It expresses being overwhelmed by cuteness, gratitude, or pride. 🥲 has let one tear go and carries more sadness and resignation. 🥹 is touched; 🥲 is bittersweet." },
-    { "slug": "face-with-tears-of-joy", "difference": "😂 is laughing so hard it cries, with an open grin and two tears. 🥲 has a small closed smile and one tear, and is not about humor. Mixing them up can make a sad message look like laughter." },
-    { "slug": "sad-but-relieved-face", "difference": "😥 frowns with a drop on its brow and shows worry or disappointment with some relief. It does not smile. 🥲 keeps a smile on, which is what gives it the brave-face, mixed-emotion meaning." }
+    {
+      "slug": "face-holding-back-tears",
+      "difference": "🥹 has big watery eyes with tears that have not fallen. It expresses being overwhelmed by cuteness, gratitude, or pride. 🥲 has let one tear go and carries more sadness and resignation. 🥹 is touched; 🥲 is bittersweet."
+    },
+    {
+      "slug": "face-with-tears-of-joy",
+      "difference": "😂 is laughing so hard it cries, with an open grin and two tears. 🥲 has a small closed smile and one tear, and is not about humor. Mixing them up can make a sad message look like laughter."
+    },
+    {
+      "slug": "sad-but-relieved-face",
+      "difference": "😥 frowns with a drop on its brow and shows worry or disappointment with some relief. It does not smile. 🥲 keeps a smile on, which is what gives it the brave-face, mixed-emotion meaning."
+    }
   ],
   "avoid": [
     "Don't use it to respond to someone else's serious loss, where a smile of any kind is out of place.",
     "Avoid it as your only way of signaling real distress, because readers often take it as a joke.",
-    "Skip it in formal messages; the irony does not translate well."
+    "Skip it when congratulating someone if you also feel envious, since the tear can tip the message toward bitterness."
   ],
-  "design": "A yellow face with a soft closed smile, open eyes, and a single tear on one cheek. Eyebrows, where shown, are slightly raised. The tear sits below the eye on the right side of the image on most platforms. Apple, Google, Samsung, and Microsoft are closely aligned; the main variation is the size of the tear and how wide the smile is.",
+  "design": "A yellow face with a soft closed smile, open eyes, and a single tear on one cheek. Eyebrows, where shown, are slightly raised. Designs are closely aligned across platforms; the main variation is the size of the tear and how wide the smile is.",
   "faqs": [
-    { "q": "Is 🥲 happy or sad?", "a": "Both, by design. It can mean happy tears, as when you are touched or proud, or sadness behind a smile, as when you are disappointed and coping. The message around it shows which side is stronger." },
-    { "q": "How is 🥲 different from 🥹?", "a": "🥹 is about to cry from emotion, usually positive: something is adorable or moving. 🥲 has already shed a tear and often implies loss or resignation. Use 🥹 for “that's so sweet” and 🥲 for “that's bittersweet.”" },
-    { "q": "What does 🥲 mean from a guy or a girl?", "a": "They are feeling something mixed or putting a brave face on a letdown. It is frequently self-deprecating humor. If it is about not seeing you, they are a little sad about it. It does not have a gender-specific meaning." },
-    { "q": "Is 🥲 sarcastic?", "a": "Often it is wry more than sarcastic. People use it to joke about their own misfortune, with a smile that fools no one. It is seldom aimed at another person, so it rarely comes across as hostile." },
-    { "q": "When did 🥲 come out?", "a": "It was approved in 2020 as part of Emoji 13.0. It spread quickly because it captured the mix of coping and sadness that many people wanted to express." }
+    {
+      "q": "Is 🥲 happy or sad?",
+      "a": "Both, by design. It can mean happy tears, as when you are touched or proud, or sadness behind a smile, as when you are disappointed and coping. The message around it shows which side is stronger."
+    },
+    {
+      "q": "How is 🥲 different from 🥹?",
+      "a": "🥹 is about to cry from emotion, usually positive: something is adorable or moving. 🥲 has already shed a tear and often implies loss or resignation. Use 🥹 for “that's so sweet” and 🥲 for “that's bittersweet.”"
+    },
+    {
+      "q": "What does 🥲 mean in reply to good news?",
+      "a": "It usually means happy tears: they are touched or proud, as when a friend gets engaged or a sibling graduates. Some people mix in a little nostalgia or envy, as in “you got the job 🥲 so proud,” but in reply to good news it is almost always warm."
+    },
+    {
+      "q": "Is 🥲 sarcastic?",
+      "a": "Often it is wry more than sarcastic. People use it to joke about their own misfortune, with a smile that fools no one. It is seldom aimed at another person, so it rarely comes across as hostile."
+    },
+    {
+      "q": "When did 🥲 come out?",
+      "a": "It was approved in 2020 as part of Emoji 13.0. It spread quickly because it captured the mix of coping and sadness that many people wanted to express."
+    }
   ],
-  "related": ["face-holding-back-tears", "crying-face", "melting-face", "pleading-face", "upside-down-face", "sad-but-relieved-face"]
+  "related": [
+    "face-holding-back-tears",
+    "crying-face",
+    "melting-face",
+    "pleading-face",
+    "upside-down-face",
+    "sad-but-relieved-face"
+  ],
+  "updated": "2026-12-19"
 }

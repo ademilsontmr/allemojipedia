@@ -3,6 +3,7 @@ title: "Advent Emojis: Wreath, Candles, and Captions for Each Sunday"
 description: "Advent emojis for 2026: how to build an Advent wreath from candle and heart emojis, the liturgical colors, Gaudete Sunday, the O Antiphons, and weekly captions."
 excerpt: "Build the Advent wreath in emoji, match the season's violet and rose, and post the right caption for each Sunday from November 29 to Christmas Eve."
 pubDate: 2026-11-19
+updatedDate: 2026-12-19
 category: "Holidays"
 heroEmoji: "🕯️"
 copyList:
@@ -28,7 +29,7 @@ keyTakeaways:
   - "Advent is a season of waiting, so many Christians keep 🎄 and 🎁 for Christmas itself and use quieter emojis until December 24."
 faqs:
   - q: "Is there an Advent wreath emoji?"
-    a: "No. As of Emoji 17.0, Unicode has no wreath, Advent wreath, or Advent candle emoji. People assemble one from pieces: the candle 🕯️ repeated for each week, a green element such as 🌲 evergreen tree or 🌿 herb for the branches, and purple 💜 and pink 🩷 hearts for the candle colors. A line like 🌿🕯️🕯️🕯️🕯️🌿 is widely understood."
+    a: "No. In the emoji set on phones today (Emoji 17.0), Unicode has no wreath, Advent wreath, or Advent candle emoji. People assemble one from pieces: the candle 🕯️ repeated for each week, a green element such as 🌲 evergreen tree or 🌿 herb for the branches, and purple 💜 and pink 🩷 hearts for the candle colors. A line like 🌿🕯️🕯️🕯️🕯️🌿 is widely understood."
   - q: "What emoji is the pink Advent candle?"
     a: "The pink heart 🩷 is the usual stand-in for the rose candle lit on Gaudete Sunday, the third Sunday of Advent. It was added in Emoji 15.0 in 2022, so very old phones may show a box. Fallbacks are the sparkling heart 💖, the cherry blossom 🌸, or simply writing the word rose next to the candle."
   - q: "When is the first Sunday of Advent in 2026?"
@@ -49,8 +50,6 @@ keywords:
 
 There is no Advent wreath emoji or Advent candle emoji, so people build the wreath themselves: one 🕯️ for each Sunday, a bit of green such as 🌲 or 🌿, and colored hearts for the candles, 💜 for violet and 🩷 for the rose candle of the third Sunday. In 2026, Advent begins on Sunday, November 29, so the first line to post is something like 🌿🕯️💜 "First Sunday of Advent."
 
-This guide covers what Advent is, how to build the wreath in emoji, what the four candles are commonly said to mean, the O Antiphons of the last week, and ready-to-post captions for each Sunday. The broader set of faith symbols is in [Christian emojis and their meanings](/blog/christian-emojis-meanings/), and the manger scene is in [nativity emojis](/blog/nativity-emojis/).
-
 ## What Advent is, and the 2026 dates
 
 Advent is the season of preparation before Christmas in Western Christianity, observed by Catholics, Anglicans, Lutherans, Methodists, and many other churches. The name comes from the Latin *adventus*, "coming." The season looks two ways at once: back to the birth of Jesus at Bethlehem and forward to his return at the end of time. For Catholics and several other churches, the first Sunday of Advent also begins a new liturgical year.
@@ -67,7 +66,7 @@ Advent starts on the fourth Sunday before Christmas, so its length changes each 
 
 Because Christmas falls on a Friday this year, the fourth week of Advent is unusually short: Sunday, December 20, through Thursday, December 24. Christmas Eve Masses and services begin on the evening of the 24th, which is when the season turns.
 
-Eastern Orthodox and Eastern Catholic churches keep a longer pre-Christmas period called the Nativity Fast, which starts on November 15 for churches on the Gregorian calendar. Its customs differ from the Western wreath, so this guide focuses on the Western season.
+Eastern Orthodox and Eastern Catholic churches keep a longer pre-Christmas period called the Nativity Fast, which starts on November 15 for churches on the Gregorian calendar. Its customs differ from the Western wreath, so everything below follows the Western season. For faith symbols beyond Advent, see [Christian emojis and their meanings](/blog/christian-emojis-meanings/); the manger scene has its own guide, [nativity emojis](/blog/nativity-emojis/).
 
 ## The Advent wreath in emoji
 
@@ -212,7 +211,7 @@ Advent is a short season with a distinct mood, and the commonest mistake is trea
 - Put the rose 🩷 on the third Sunday, not the fourth.
 - Write the words. "First Sunday of Advent 🕯️" is clear; 🕯️💜 alone could mean a cozy evening or a remembrance.
 - Match your church's colors. If your congregation uses blue, use 💙.
-- Keep lines short. A screen reader announces each emoji by name, so four candles become "candle, candle, candle, candle." That is acceptable; twenty symbols are not.
+- Keep lines short. Four candles are fine; twenty symbols are tiring to read and, for [screen reader](/blog/emoji-accessibility-screen-readers/) users, to listen to.
 
 **Don't:**
 
@@ -234,5 +233,3 @@ Advent is a short season with a distinct mood, and the commonest mistake is trea
 | O Antiphons begin | Thu, Dec 17 | 📖🕯️ | O Wisdom, come |
 | Fourth Sunday | Sun, Dec 20 | 🕯️🕯️🕯️🕯️🔑 | Week four: love. O Key of David |
 | Christmas Eve | Thu, Dec 24 | 🕯️🤍🌟 | The waiting is over |
-
-Rule of thumb: candles count the weeks, hearts show the color, and words say which day it is. With those three, any Advent post reads correctly.

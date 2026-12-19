@@ -1,8 +1,9 @@
 {
   "slug": "octopus",
+  "updated": "2026-12-19",
   "title": "Octopus Emoji 🐙 Meaning: Hugs, Multitasking, Sea Life",
   "description": "What the 🐙 octopus emoji means: sea life and seafood, juggling eight things at once, clingy hugs and a famous hockey tradition. Examples, combos and FAQs.",
-  "summary": "The 🐙 octopus emoji shows a red or orange octopus and is used for marine life, seafood, and anyone doing many things at once, as if with eight arms. It can also suggest a clingy hug or wandering hands. It has little fixed slang, so context does most of the work.",
+  "summary": "The 🐙 octopus emoji shows a cartoon octopus, drawn anywhere from red to pink-purple, and is used for marine life, seafood, and anyone doing many things at once, as if with eight arms. It can also suggest a clingy hug or wandering hands. It has little fixed slang, so context does most of the work.",
   "meaning": [
     "Eight arms make the octopus the natural mascot of multitasking. Parents managing dinner, homework and a phone call, or employees covering three roles, use 🐙 to say “I need more hands” or “look at everything I’m handling.” It reads as comic exasperation. The same arms explain the cuddle meaning: an octopus hug wraps around you completely, and some people send it as an affectionate squeeze for a partner or child.",
     "There is a less friendly version of that idea. A person described as “all hands” or “an octopus” on a date is someone who would not stop touching, and the emoji can make that complaint with a little dark humor. It is also used for anything with long reach, such as a company with tentacles in many industries, an image with a long history in political cartoons.",
@@ -11,7 +12,7 @@
   "contexts": [
     {
       "label": "In texting",
-      "body": "It usually arrives when someone is overloaded: “cooking, on hold with the bank and helping with fractions 🐙.” It can also be a warm, slightly silly hug, the kind where you do not let go. Among close friends, it may describe a handsy date from the night before."
+      "body": "It usually arrives when someone is overloaded: “cooking, on hold with the bank and helping with fractions 🐙.” It can also be a warm, slightly silly hug, the kind where you do not let go. Parents of toddlers use it for the child who clings to every limb at once."
     },
     {
       "label": "In captions",
@@ -36,8 +37,8 @@
       "meaning": "A food post about fried octopus balls."
     },
     {
-      "text": "Never going out with him again, total 🐙",
-      "meaning": "The date kept touching her and it was unwelcome."
+      "text": "The baby grabs my hair, my glasses and my phone at the same time 🐙",
+      "meaning": "Joking that a small child seems to have far more than two hands."
     },
     {
       "text": "Playoffs start tonight, let’s go Wings 🐙",
@@ -72,8 +73,8 @@
       "difference": "🪼 is a translucent bell with trailing tentacles, used for beach warnings, stings and drifting, dreamy moods. It has no arms to hug or work with, so it does not share the octopus’s figurative meanings."
     },
     {
-      "slug": "alien-monster",
-      "difference": "👾 is a pixelated purple creature from arcade games that can resemble a small tentacled animal. It means video games and retro tech, not sea life."
+      "slug": "spiral-shell",
+      "difference": "🐚 is an empty spiral seashell used for beach days, mermaid aesthetics and the sound of the sea. Both turn up in ocean posts, but 🐚 shows no animal at all, while 🐙 is a living, expressive creature with arms."
     }
   ],
   "avoid": [
@@ -81,11 +82,11 @@
     "Do not use it to describe a group of people as having “tentacles” everywhere; that image has a history in conspiracy propaganda.",
     "Skip it next to seafood for friends who keep octopuses as pets or object to eating them."
   ],
-  "design": "Most vendors draw a cheerful cartoon octopus facing forward with a bulbous head, large eyes and curling arms showing suction cups. Apple’s is orange, Google’s is a purplish pink, and Samsung and Microsoft use reds and corals. The number of visible arms varies and is often fewer than eight. Colors differ more than on most animal emojis, but the shape is always recognizable.",
+  "design": "Most designs show a cheerful cartoon octopus facing forward, with a bulbous head, large eyes and curling arms dotted with suction cups. Colors range from red and orange to pink-purple depending on the platform. The number of visible arms varies and is often fewer than eight, but the round head and curled tentacles keep it recognizable everywhere.",
   "faqs": [
     {
-      "q": "What does 🐙 mean from a guy or girl?",
-      "a": "Usually a hug with extra arms, a joke about being busy, or a mention of seafood. It has no standard flirtatious or sexual code. If the conversation is suggestive, it could hint at being very hands-on, but that is not a common use."
+      "q": "Why does the 🐙 emoji have fewer than eight arms?",
+      "a": "Space. At emoji size, eight curling arms plus suction cups would become a tangle, so designers often show five or six and let the rest hide behind the body. The simplification is purely visual. Nobody uses the emoji to mean a particular number of arms, and the multitasking joke still assumes all eight."
     },
     {
       "q": "Does the octopus emoji mean hug?",
@@ -100,5 +101,12 @@
       "a": "In 1952 two brothers threw an octopus onto the ice at a Red Wings playoff game, its eight arms standing for the eight wins then needed to win the Stanley Cup. The team won, and the ritual became a lasting tradition."
     }
   ],
-  "related": ["squid", "jellyfish", "crab", "water-wave", "people-hugging", "tropical-fish"]
+  "related": [
+    "squid",
+    "jellyfish",
+    "crab",
+    "water-wave",
+    "people-hugging",
+    "tropical-fish"
+  ]
 }

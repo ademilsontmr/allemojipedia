@@ -27,23 +27,62 @@
     }
   ],
   "examples": [
-    { "text": "⏰ set for 4:45, airport by 6", "meaning": "Confirming an early wake-up for a flight." },
-    { "text": "Slept through three ⏰⏰⏰ I'm so sorry", "meaning": "Apologizing for oversleeping despite multiple alarms." },
-    { "text": "⏰ Reminder: forms due Friday at noon", "meaning": "Flagging an upcoming deadline." },
-    { "text": "Last chance ⏰ 30% off ends at midnight", "meaning": "A promotion pushing shoppers to buy before an offer expires." },
-    { "text": "He's still texting his ex. Wake up ⏰", "meaning": "Urging a friend to recognize an obvious problem." },
-    { "text": "Two hours until doors ⏰🎤", "meaning": "Counting down to a concert or event." }
+    {
+      "text": "⏰ set for 4:45, airport by 6",
+      "meaning": "Confirming an early wake-up for a flight."
+    },
+    {
+      "text": "Slept through three ⏰⏰⏰ I'm so sorry",
+      "meaning": "Apologizing for oversleeping despite multiple alarms."
+    },
+    {
+      "text": "⏰ Reminder: forms due Friday at noon",
+      "meaning": "Flagging an upcoming deadline."
+    },
+    {
+      "text": "Last chance ⏰ 30% off ends at midnight",
+      "meaning": "A promotion pushing shoppers to buy before an offer expires."
+    },
+    {
+      "text": "He's still texting his ex. Wake up ⏰",
+      "meaning": "Urging a friend to recognize an obvious problem."
+    },
+    {
+      "text": "Two hours until doors ⏰🎤",
+      "meaning": "Counting down to a concert or event."
+    }
   ],
   "combos": [
-    { "combo": "⏰☕", "meaning": "An early morning made possible by coffee." },
-    { "combo": "⏰😴", "meaning": "Struggling to wake up, or hitting snooze." },
-    { "combo": "⏰🏃", "meaning": "Running late or rushing against a deadline." },
-    { "combo": "⏰‼️", "meaning": "Urgent: time is nearly up." }
+    {
+      "combo": "⏰☕",
+      "meaning": "An early morning made possible by coffee."
+    },
+    {
+      "combo": "⏰😴",
+      "meaning": "Struggling to wake up, or hitting snooze."
+    },
+    {
+      "combo": "⏰🏃",
+      "meaning": "Running late or rushing against a deadline."
+    },
+    {
+      "combo": "⏰‼️",
+      "meaning": "Urgent: time is nearly up."
+    }
   ],
   "confusedWith": [
-    { "slug": "hourglass-not-done", "difference": "⏳ shows sand still falling and means waiting or time running down gradually. ⏰ is about a set moment: the alarm goes off, the deadline hits, wake up now." },
-    { "slug": "stopwatch", "difference": "⏱️ measures elapsed time and suits races, speed and timed tasks. It answers “how long,” where ⏰ answers “when” and adds a sense of alert." },
-    { "slug": "watch", "difference": "⌚ is a wristwatch, used for telling time, punctuality or the accessory itself. It has no ringing or urgency, so it is neutral where ⏰ is insistent." }
+    {
+      "slug": "hourglass-not-done",
+      "difference": "⏳ shows sand still falling and means waiting or time running down gradually. ⏰ is about a set moment: the alarm goes off, the deadline hits, wake up now."
+    },
+    {
+      "slug": "stopwatch",
+      "difference": "⏱️ measures elapsed time and suits races, speed and timed tasks. It answers “how long,” where ⏰ answers “when” and adds a sense of alert."
+    },
+    {
+      "slug": "watch",
+      "difference": "⌚ is a wristwatch, used for telling time, punctuality or the accessory itself. It has no ringing or urgency, so it is neutral where ⏰ is insistent."
+    }
   ],
   "avoid": [
     "Do not stack several in a message to colleagues about a deadline; it reads as pressure or panic.",
@@ -51,10 +90,30 @@
   ],
   "design": "A round analog clock with two bells and a hammer on top and short feet below, the classic wind-up bedside alarm. The casing is red on most platforms, with others using blue, yellow or metallic tones, and the hands point to various times depending on the design. No major version shows a digital clock.",
   "faqs": [
-    { "q": "What does ⏰ mean from a guy or a girl?", "a": "Almost always something about time: waking up, a reminder, or running late. Occasionally it is a pointed “wake up” about a situation. It has no romantic or hidden slang meaning." },
-    { "q": "What does ⏰ mean on TikTok or Instagram?", "a": "In captions it often signals “it's time” for an announcement or drop, or a countdown. Sellers use it for limited offers. In comments, “wake up ⏰” tells others to notice what the commenter thinks is obvious." },
-    { "q": "⏰ vs ⏳: what is the difference?", "a": "⏰ points to a specific time or sudden alert. ⏳ shows time passing and patience wearing thin. A deadline tomorrow at nine gets the alarm clock; a long wait for results gets the hourglass." },
-    { "q": "Why do marketing emails use the alarm clock emoji?", "a": "It communicates urgency at a glance, encouraging people to open and act before an offer ends. It is a deliberate pressure cue, so treat the deadline, not the emoji, as the information." }
+    {
+      "q": "What does ⏰ mean next to a date or time?",
+      "a": "It flags a reminder or a deadline. “Rent due Friday ⏰” or “Doors open at 7 ⏰” asks the reader to note the time and not miss it. Event pages and group chats use it this way constantly, sometimes with 📅 for the date and ‼️ when the deadline is close."
+    },
+    {
+      "q": "What does ⏰ mean on TikTok or Instagram?",
+      "a": "In captions it often signals “it's time” for an announcement or drop, or a countdown. Sellers use it for limited offers. In comments, “wake up ⏰” tells others to notice what the commenter thinks is obvious."
+    },
+    {
+      "q": "⏰ vs ⏳: what is the difference?",
+      "a": "⏰ points to a specific time or sudden alert. ⏳ shows time passing and patience wearing thin. A deadline tomorrow at nine gets the alarm clock; a long wait for results gets the hourglass."
+    },
+    {
+      "q": "Why do marketing emails use the alarm clock emoji?",
+      "a": "It communicates urgency at a glance, encouraging people to open and act before an offer ends. It is a deliberate pressure cue, so treat the deadline, not the emoji, as the information."
+    }
   ],
-  "related": ["hourglass-not-done", "stopwatch", "timer-clock", "watch", "zzz", "bell"]
+  "related": [
+    "hourglass-not-done",
+    "stopwatch",
+    "timer-clock",
+    "watch",
+    "zzz",
+    "bell"
+  ],
+  "updated": "2026-12-19"
 }

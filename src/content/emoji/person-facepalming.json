@@ -1,11 +1,12 @@
 {
   "slug": "person-facepalming",
+  "updated": "2026-12-19",
   "title": "Facepalm Emoji 🤦 Meaning: SMH, Disbelief and Cringe",
   "description": "🤦 is a hand over the face: “I can’t believe this,” whether aimed at someone else’s blunder or your own. Learn how the facepalm emoji is used and misused.",
   "summary": "🤦 shows a person pressing a hand to their face. It expresses exasperation, disbelief or embarrassment at something foolish, the emoji form of “SMH” or “seriously?” People use it about their own mistakes as often as other people’s, so it can be self-deprecating or critical depending on the target.",
   "meaning": [
     "A facepalm is what happens when words fail in the face of stupidity. The emoji captures that moment: a head dropped into a hand because something is too dumb, too obvious or too awkward to address directly. It reacts to bad jokes, avoidable errors, tone-deaf comments and news headlines that make you despair a little. Sometimes the only honest response is to cover your eyes.",
-    "The gesture was internet shorthand long before it was an emoji. People typed *facepalm* in forums and chats, and reaction images of the pose, including a famous still of a starship captain from television, circulated for years. Unicode added 🤦 in 2016, in the same release as the shrug, and it quickly replaced the typed-out word. The emoji made a well-worn joke available in a single tap.",
+    "The gesture was internet shorthand long before it was an emoji. People typed *facepalm* in forums and chats, and reaction images of the pose, most famously Captain Picard from Star Trek: The Next Generation with his head in his hand, circulated for years. Unicode added 🤦 in 2016, in the same release as the shrug, and it quickly replaced the typed-out word. The emoji made a well-worn joke available in a single tap.",
     "Direction matters. Aimed at yourself, it is endearing: “sent the email without the attachment again 🤦.” It admits a mistake with humor and invites sympathy. Aimed at another person, it is a judgment, and its harshness depends on the relationship. Friends can facepalm at each other all day. From a parent, boss or stranger, it can feel condescending. The same symbol can comfort or sting depending on who is on the receiving end.",
     "It differs from anger. 🤦 is weary rather than furious, more “why am I like this” or “why are they like this” than “how dare you.” That makes it a common reaction to secondhand embarrassment, when you cringe on someone else’s behalf, and to puns so bad they deserve a groan. In each case the feeling is closer to a sigh than to a shout."
   ],
@@ -23,8 +24,8 @@
       "body": "It is common and accepted for owning up to small slips, such as “wrong link, sorry 🤦.” That use can actually build goodwill because it shows humility. Reacting with 🤦 to a colleague’s question or mistake in a public channel is another matter; it broadcasts that you think they were foolish."
     },
     {
-      "label": "From a crush",
-      "body": "A facepalm from someone you like usually means you made them groan, which in flirting is often a good thing. If they send it after your cheesy joke with a laughing emoji, they are enjoying the banter. If it follows something you were serious about, they may be gently telling you it missed the mark."
+      "label": "In gaming and fandoms",
+      "body": "Gamers send 🤦 when a teammate walks off a ledge or forgets the objective, and just as often when they do it themselves. Fandoms use it for plot holes, baffling casting news and characters making obviously doomed choices. The tone is collective groaning: everyone saw the mistake coming, and the facepalm says so without a paragraph of complaint."
     }
   ],
   "examples": [
@@ -90,15 +91,15 @@
     "Avoid directing it at a colleague’s error in a group channel.",
     "Leave it out of responses to serious bad news, where exasperation can look like blame."
   ],
-  "design": "A person is drawn from the chest up with eyes closed or downcast and one hand flat against the forehead or covering part of the face. Platforms vary in which hand is used and how much of the face it hides. A gender-neutral base exists alongside woman 🤦‍♀️ and man 🤦‍♂️ versions, each available in five skin tones.",
+  "design": "A person is drawn from the chest up with eyes closed or downcast and one hand flat against the forehead or covering part of the face. Platforms vary in which hand is used and how much of the face it hides. The pose is unmistakable even at small sizes, which is part of why it displaced the typed word so quickly.",
   "faqs": [
     {
-      "q": "What does 🤦‍♀️ mean from a girl?",
-      "a": "She is exasperated or embarrassed, either with herself or with something you said. After a joke it is a playful groan. After you admit a mistake it means “oh no.” Check whether a laughing emoji comes with it; that tells you she is amused rather than annoyed."
+      "q": "Why are there 🤦‍♀️ and 🤦‍♂️ versions?",
+      "a": "The base 🤦 is gender-neutral, and Unicode also offers woman and man versions built by joining the person with a gender sign. Many people simply pick the one that matches themselves when facepalming at their own mistakes. The meaning is identical across all three, and each comes in five skin tones."
     },
     {
-      "q": "What does 🤦‍♂️ mean from a guy?",
-      "a": "The same thing: disbelief, cringe or “I messed up.” Guys often use it to laugh at their own blunders. If he sends it about something you did, he is teasing unless the conversation is tense, in which case he may be frustrated."
+      "q": "Who is in the famous facepalm meme?",
+      "a": "The best-known facepalm image shows Captain Jean-Luc Picard, played by Patrick Stewart, in Star Trek: The Next Generation, head buried in his hand. It circulated for years as a reaction image before the emoji existed. Typing 🤦 now does the same job in a single character."
     },
     {
       "q": "Does 🤦 mean SMH?",

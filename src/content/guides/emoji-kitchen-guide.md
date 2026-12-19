@@ -3,6 +3,7 @@ title: "Emoji Kitchen Guide: How to Mix Emojis in Gboard and Search"
 description: "What Google's Emoji Kitchen is, how to combine two emojis in Gboard on Android or in Google Search on any device, and the limits you should know about."
 excerpt: "Emoji Kitchen blends two emojis into one sticker. Here is how to use it in Gboard and Google Search, what it can and cannot do, and why it sends images."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "How-to"
 heroEmoji: "🧑‍🍳"
 keyTakeaways:
@@ -107,7 +108,7 @@ The catalog has recognizable patterns. Knowing them helps you guess what a pair 
 - **Accessory emojis.** The [cowboy hat face](/emojis/cowboy-hat-face/) lends its hat, the [smiling face with halo](/emojis/smiling-face-with-halo/) lends its halo, and the [partying face](/emojis/partying-face/) lends its hat and confetti to almost anything they are paired with.
 - **Texture and material emojis.** Pairing with fire, [ice](/emojis/ice/), a [rainbow](/emojis/rainbow/) or the [ghost](/emojis/ghost/) often remakes the other emoji in that material: on fire, frozen, rainbow-colored or ghostly.
 - **Hearts.** Adding a [red heart](/emojis/red-heart/) or sparkling heart usually produces a love-struck version, with the object holding or surrounded by hearts.
-- **Animals.** Animal pairs give hybrids, and animal plus food gives the animal eating, wearing or made of the food. The [turtle](/emojis/turtle/), octopus and monkey face have some of the largest sets.
+- **Animals.** Animal pairs give hybrids, and animal plus food gives the animal eating, wearing or made of the food. Pair the [turtle](/emojis/turtle/) with a food and you will usually get a turtle snacking on it.
 
 Because artists made each one, there are jokes hidden in the catalog: visual puns, references to idioms, and pairings that produce something unexpected instead of a literal blend. Part of the appeal is trying a pair to see what the designers decided it should be. The specific artwork for a given pair can also be revised between Gboard versions, so a blend you saw in a screenshot may look a little different on your phone.
 
@@ -127,7 +128,7 @@ Smileys, animals, foods, weather and common objects are well covered. Country fl
 
 ### Accessibility
 
-A standard emoji has a name that screen readers announce. A sticker is an image, and whether it gets a useful description depends on the app. If you are writing to someone who uses a screen reader, or posting publicly, do not let a Kitchen sticker carry information that is not also in the words. Our guide to [emoji accessibility](/blog/emoji-accessibility-screen-readers/) covers the principles.
+A sticker is an image, so whether it gets any description at all depends on the app; unlike a standard emoji, it has no built-in name (see [emoji accessibility](/blog/emoji-accessibility-screen-readers/)). If the sticker carries information, put that information in the words as well.
 
 ### Work and formal settings
 
@@ -153,10 +154,12 @@ The first three are all pictures dressed as emojis. They are fine for expression
 
 If what you want is a sequence of ordinary emojis that tells a story or sets a mood in plain text, where it will work in bios and captions too, that is a different technique, covered in our guide to [emoji combos](/blog/emoji-combos-ideas/).
 
-## Quick checklist before you send
+## A worked example: one message, three routes
 
-1. Is the field a chat that accepts images? If not, use regular emojis.
-2. Does the pair exist? Try both orders, then swap one emoji for a more common one.
-3. Will the meaning survive if the image fails to load or is not described? Add a few words.
-4. Is the audience right for a playful sticker?
-5. On iPhone or desktop, use Google Search's version and paste the result.
+Say a friend texts that their cat knocked a birthday cake off the counter, and you want to react with a laughing cat.
+
+- **On an Android phone with Gboard,** open the chat, tap the smiley key, tap the [cat face](/emojis/cat-face/) and then the face with tears of joy. The strip shows a laughing cat first; tap it and it goes into the chat as a sticker. If the friend is on iPhone and you are both in WhatsApp or Google Messages over RCS, they see the same picture you picked.
+- **On an iPhone,** search Google for emoji kitchen, tap Get cooking, pick the same two emojis, copy the result and paste it into the chat. In iMessage it arrives as an image; in an app that refuses pasted images, nothing happens, and you fall back to typing the two emojis side by side.
+- **In a group SMS thread,** the sticker would turn the message into MMS. Plain emojis are the safer choice there, and a short line such as "RIP cake" keeps the joke clear even if the picture never loads.
+
+The same pair behaves three different ways because the result is an image. Once that is clear, the rest of Emoji Kitchen is just trying pairs until one makes you laugh.

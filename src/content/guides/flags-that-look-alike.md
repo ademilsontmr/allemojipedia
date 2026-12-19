@@ -3,6 +3,7 @@ title: "Flags That Look Alike: How to Tell Similar Flag Emojis Apart"
 description: "Chad or Romania? Indonesia, Monaco or Poland? Ireland or Ivory Coast? A practical guide to look-alike flag emojis and the one detail that separates each."
 excerpt: "Chad and Romania, Indonesia and Monaco, Ireland and Ivory Coast: the flag emojis people mix up most, with the one detail to check for each."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Flags"
 heroEmoji: "🇹🇩"
 keyTakeaways:
@@ -32,8 +33,6 @@ keywords:
 
 Most look-alike flags can be separated by checking one detail: the order of the stripes, the color nearest the pole, or a small emblem in the center. A few pairs, including Chad and Romania and Indonesia and Monaco, are close to identical at emoji size, and for those the only reliable method is to check the emoji's name before you send it.
 
-This guide groups the commonly confused flag emojis by pattern and gives the single fastest tell for each. Flags are described as they appear on screen, with the pole (the hoist) on the left.
-
 ## Why flags are harder to tell apart as emojis
 
 A real flag is a meter wide. A flag emoji is drawn in a space about the height of a line of text, which removes exactly the details that distinguish similar flags.
@@ -46,6 +45,8 @@ A real flag is a meter wide. A flag emoji is drawn in a space about the height o
 Underneath the picture, each flag is a pair of letters that spell a region code. That is useful here, and the last section explains how. The mechanics are covered in [flag emojis explained](/blog/flag-emojis-explained/).
 
 ## The near-identical pairs
+
+Throughout the sections below, flags are described as they appear on screen, with the pole (the hoist) on the left, and each pair ends with the fastest tell.
 
 ### Chad 🇹🇩 and Romania 🇷🇴
 
@@ -180,7 +181,7 @@ A few flag emojis are different characters with the same picture. Some territori
 - Heard and McDonald Islands appear as the Australia flag.
 - Clipperton Island and Saint Martin usually appear as the France flag.
 
-This matters in two situations. If you pick a flag by eye from the full grid, you may choose the territory version, which screen readers announce by its real name and which may not match in search. And if you are building anything that filters by country, the two are not interchangeable.
+This matters in two situations. If you pick a flag by eye from the full grid, you may choose the territory version, which carries the territory's name rather than the country's and may not match in search. And if you are building anything that filters by country, the two are not interchangeable.
 
 ## How to check a flag before you send it
 

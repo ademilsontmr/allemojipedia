@@ -3,6 +3,7 @@ title: "Laughing and Crying Emojis: 😂 vs 🤣 vs 😭 vs 💀 vs 🥲"
 description: "What each laughing and crying emoji signals, why 😭 and 💀 now mean laughter, how to tell real tears from jokes, and which laugh fits which audience."
 excerpt: "What 😂, 🤣, 😭, 💀, and 🥲 each signal, why crying and skull emojis now mean laughter, and how to tell a joke from real sadness."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Meanings"
 heroEmoji: "😂"
 keyTakeaways:
@@ -87,6 +88,8 @@ Its main modern uses:
 4. **Real sorrow.** "We had to put Max down today 😭" is exactly what it looks like.
 
 The logic is exaggeration. Saying "I'm crying" about a joke is the same figure of speech as "I'm dying"; the emoji just illustrates it. Since the picture is so over the top, it works for any feeling that is too big to contain, whether happy or sad.
+
+Paired with the [folded hands](/emojis/folded-hands/), 😭🙏 is an exaggerated "please" or "thank you": begging someone to stop because the joke is too funny, pleading for a favor, or thanks so heartfelt it hurts. The words around it decide which.
 
 That flexibility is also the risk. A reader who does not know the convention may think you are upset, and using 😭 about a small inconvenience in the same chat where someone has shared real bad news can look thoughtless. For serious sadness, plain words are clearer than any face.
 
@@ -191,9 +194,9 @@ The plainer smiling and grinning faces sit below this ladder, and [smiley face e
 
 **Someone who might be struggling.** Skip the dramatic faces and write a sentence.
 
-## A rule of thumb before you send
+## One question before you send
 
-Ask one question: **could the person on the other end take this literally?**
+Ask yourself: **could the person on the other end take this literally?**
 
 - If you are laughing and they will know it, send whichever laugh is natural to you.
 - If a crying or skull emoji might be taken as real distress or bad taste, switch to 😂 or add words: "😭 I'm laughing so hard."

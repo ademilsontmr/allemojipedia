@@ -1,5 +1,6 @@
 {
   "slug": "crying-face",
+  "updated": "2026-12-19",
   "title": "Crying Face Emoji 😢 Meaning: One Tear, Real Sadness",
   "description": "The 😢 crying face emoji means sincere, quiet sadness: missing someone, bad news, sympathy. Find out why it reads so differently from 😭 and when to use it.",
   "summary": "The 😢 crying face shows a frowning face with one tear rolling down its cheek. It means the sender is sad, hurt or sympathetic in a quiet, sincere way. Unlike the loudly crying face, which is now mostly used for jokes and exaggeration, 😢 has kept its literal meaning.",
@@ -14,8 +15,8 @@
       "body": "It commonly ends messages about missing people and letdowns: “wish you were here 😢,” “they gave the job to someone else 😢.” As a reply it offers sympathy. It is gentle enough for small things and sincere enough for moderately serious ones, though for a major loss it should come with actual words of support."
     },
     {
-      "label": "From a crush or partner",
-      "body": "When someone you are dating adds 😢 to “I have to work late” or “you're leaving already?”, it signals they are disappointed about losing time with you. It is affectionate in an indirect way. If it follows something you said, it may mean you hurt their feelings and should ask."
+      "label": "In sympathy messages",
+      "body": "😢 is a gentle way to show you feel for someone: “so sorry about your grandma 😢” or “your poor cat 😢.” It works best for small and medium sorrows and as an addition to real words. It is quieter than 😭, so it suits moments where loud sobbing would feel theatrical or out of proportion."
     },
     {
       "label": "On social media",
@@ -27,62 +28,23 @@
     }
   ],
   "examples": [
-    {
-      "text": "I miss you already 😢",
-      "meaning": "Honest sadness at being apart from someone."
-    },
-    {
-      "text": "They're closing the bookstore on Main Street 😢",
-      "meaning": "Sorrow over losing a place that mattered to the sender."
-    },
-    {
-      "text": "I'm so sorry about your grandpa 😢",
-      "meaning": "Offering sympathy for a loss."
-    },
-    {
-      "text": "No more tickets left 😢",
-      "meaning": "Disappointed about a missed chance, in a mild and slightly pouty way."
-    },
-    {
-      "text": "That ending 😢 I was not ready",
-      "meaning": "Moved to tears by a film, book or series finale."
-    },
-    {
-      "text": "You forgot? 😢",
-      "meaning": "Hurt, and letting the other person know it."
-    }
+    { "text": "I miss you already 😢", "meaning": "Honest sadness at being apart from someone." },
+    { "text": "They're closing the bookstore on Main Street 😢", "meaning": "Sorrow over losing a place that mattered to the sender." },
+    { "text": "I'm so sorry about your grandpa 😢", "meaning": "Offering sympathy for a loss." },
+    { "text": "No more tickets left 😢", "meaning": "Disappointed about a missed chance, in a mild and slightly pouty way." },
+    { "text": "That ending 😢 I was not ready", "meaning": "Moved to tears by a film, book or series finale." },
+    { "text": "You forgot? 😢", "meaning": "Hurt, and letting the other person know it." }
   ],
   "combos": [
-    {
-      "combo": "😢💔",
-      "meaning": "Heartbroken; sadness connected to love, loss or betrayal."
-    },
-    {
-      "combo": "😢🙏",
-      "meaning": "Sympathy and prayers or good wishes for someone in a hard time."
-    },
-    {
-      "combo": "😢👋",
-      "meaning": "A sad goodbye."
-    },
-    {
-      "combo": "😢❤️",
-      "meaning": "Sad but sending love, common in condolence comments."
-    }
+    { "combo": "😢💔", "meaning": "Heartbroken; sadness connected to love, loss or betrayal." },
+    { "combo": "😢🙏", "meaning": "Sympathy and prayers or good wishes for someone in a hard time." },
+    { "combo": "😢👋", "meaning": "A sad goodbye." },
+    { "combo": "😢❤️", "meaning": "Sad but sending love, common in condolence comments." }
   ],
   "confusedWith": [
-    {
-      "slug": "loudly-crying-face",
-      "difference": "😭 pours two streams of tears and is used for overwhelming feeling of any kind, very often laughter or affection. 😢 has one tear and is almost always taken as sincere sadness."
-    },
-    {
-      "slug": "sad-but-relieved-face",
-      "difference": "The drop on 😥 is sweat on the forehead and shows stress mixed with relief. On 😢 the drop falls from the eye, making it unambiguous crying."
-    },
-    {
-      "slug": "pleading-face",
-      "difference": "🥺 has watery eyes but no tear and is used to beg or to react to something cute. 😢 expresses being sad, with no request attached."
-    }
+    { "slug": "loudly-crying-face", "difference": "😭 pours two streams of tears and is used for overwhelming feeling of any kind, very often laughter or affection. 😢 has one tear and is almost always taken as sincere sadness." },
+    { "slug": "sad-but-relieved-face", "difference": "The drop on 😥 is sweat on the forehead and shows stress mixed with relief. On 😢 the drop falls from the eye, making it unambiguous crying." },
+    { "slug": "pleading-face", "difference": "🥺 has watery eyes but no tear and is used to beg or to react to something cute. 😢 expresses being sad, with no request attached." }
   ],
   "avoid": [
     "Do not send it as your only response to a death or other major loss; pair it with real words.",
@@ -91,29 +53,10 @@
   ],
   "design": "A yellow face with raised inner eyebrows, a small frown and a single blue tear on one cheek. All major platforms follow this design closely. The tear appears on the left or right depending on the vendor, and some draw the eyes open and round while others give them a slightly downcast look. It has been in the Unicode standard since 2010.",
   "faqs": [
-    {
-      "q": "How can I tell 😢 and 😭 apart?",
-      "a": "Intensity and sincerity. 😢 is quiet, literal sadness. 😭 is a dramatic flood that people use for everything from grief to hysterical laughter. If you want to be sure someone knows you are sad, 😢 is the safer pick."
-    },
-    {
-      "q": "What does 😢 mean from a girl?",
-      "a": "She is sad, disappointed or sympathetic. If it follows something about you, such as canceled plans, she probably wishes things were different. If it follows something you said, consider whether it hurt her feelings."
-    },
-    {
-      "q": "What does 😢 mean from a guy?",
-      "a": "The same thing: real, mild sadness or sympathy. Because the emoji is not usually ironic, a guy who sends it is generally being open about feeling down or about missing you."
-    },
-    {
-      "q": "Is 😢 used sarcastically?",
-      "a": "Sometimes, as mock sympathy for a trivial complaint, but much less often than 😭 or 🥺. Most people still take it at face value, which is why it works for condolences."
-    }
+    { "q": "How can I tell 😢 and 😭 apart?", "a": "Intensity and sincerity. 😢 is quiet, literal sadness. 😭 is a dramatic flood that people use for everything from grief to hysterical laughter. If you want to be sure someone knows you are sad, 😢 is the safer pick." },
+    { "q": "😢 or 🥲: what is the difference?", "a": "😢 is plain sadness: a frown and a tear. 🥲, the smiling face with tear, mixes a smile with the tear, so it means bittersweet, touched, or smiling through something painful, as in “my code finally works 🥲.” Use 😢 when nothing about the moment is funny or sweet." },
+    { "q": "Is 😢 the same as Facebook’s Sad reaction?", "a": "They are close cousins. Facebook’s Sad reaction is a separate animated icon, not the emoji, but it shows a similar teary face and carries the same meaning: sympathy or sadness about a post rather than amusement. Choosing between them is a matter of whether you are reacting or writing a reply." },
+    { "q": "Is 😢 used sarcastically?", "a": "Sometimes, as mock sympathy for a trivial complaint, but much less often than 😭 or 🥺. Most people still take it at face value, which is why it works for condolences." }
   ],
-  "related": [
-    "loudly-crying-face",
-    "disappointed-face",
-    "pensive-face",
-    "broken-heart",
-    "sad-but-relieved-face",
-    "crying-cat"
-  ]
+  "related": ["loudly-crying-face", "disappointed-face", "pensive-face", "broken-heart", "sad-but-relieved-face", "crying-cat"]
 }

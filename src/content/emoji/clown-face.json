@@ -1,5 +1,6 @@
 {
   "slug": "clown-face",
+  "updated": "2026-12-19",
   "title": "Clown Face Emoji 🤡 Meaning: Calling Out Foolishness",
   "description": "The 🤡 clown face emoji is mostly an insult: it calls someone a fool, or admits you were one. See how it is used in texts, comments and online arguments.",
   "summary": "The 🤡 clown face shows a circus clown with white makeup, a red nose and colorful hair. Online it rarely refers to the circus. It means someone is being foolish, ridiculous or not worth taking seriously, and people frequently aim it at themselves to admit they were naive.",
@@ -15,48 +16,109 @@
     },
     {
       "label": "On X, TikTok and Instagram",
-      "body": "It is a standard put-down in replies and quote posts. A row of 🤡 under a statement labels it absurd. “Clown behavior” and “the circus is in town” are common companions. Fans direct it at referees, executives, critics and rival fan bases, so comment sections fill with it during controversies."
+      "body": "It is a standard put-down in replies and quote posts. A row of 🤡 under a statement labels it absurd. “Clown behavior” and “the circus is in town” are common companions. Commenters direct it at executives, critics, politicians and public figures, so comment sections fill with it during controversies and product launches that go badly."
     },
     {
       "label": "From a crush or an ex",
       "body": "If someone you are seeing sends 🤡 about themselves, they feel foolish, possibly for caring more than you seemed to. If they send it about you, they are mocking something you did or said. Either way it points to hurt pride and is worth a direct conversation."
     },
     {
-      "label": "At work",
-      "body": "Do not use it about colleagues, leadership or customers; it is an insult and screenshots travel. The only safe uses are literal ones, such as a company family day with entertainers, or a gentle joke about your own mistake among friends on the team."
+      "label": "In sports and gaming",
+      "body": "Fans post rows of 🤡 at a referee after a contested call, at a club's board after a baffling signing, or at rival supporters who talked big before a loss. Gamers use it for a teammate who throws a match or an opponent who trash-talked and then got beaten. It is mocking, but within the normal rhythm of rivalry, and it gets thrown straight back after the next result."
     }
   ],
   "examples": [
-    { "text": "I really believed “five minutes away” 🤡", "meaning": "Admitting they were naive to trust an obvious excuse." },
-    { "text": "He said the earth is flat and blocked me 🤡", "meaning": "Calling someone ridiculous." },
-    { "text": "Studied all night for the wrong test 🤡", "meaning": "Self-mockery over a foolish mistake." },
-    { "text": "🤡🤡🤡", "meaning": "Dismissing a statement as too absurd to answer." },
-    { "text": "Front office traded our best player for nothing 🤡", "meaning": "A fan deriding a decision as incompetent." },
-    { "text": "Hired a clown for Mia's 5th birthday 🤡🎈", "meaning": "Literal use for a children's party." }
+    {
+      "text": "I really believed “five minutes away” 🤡",
+      "meaning": "Admitting they were naive to trust an obvious excuse."
+    },
+    {
+      "text": "He said the earth is flat and blocked me 🤡",
+      "meaning": "Calling someone ridiculous."
+    },
+    {
+      "text": "Studied all night for the wrong test 🤡",
+      "meaning": "Self-mockery over a foolish mistake."
+    },
+    {
+      "text": "🤡🤡🤡",
+      "meaning": "Dismissing a statement as too absurd to answer."
+    },
+    {
+      "text": "Front office traded our best player for nothing 🤡",
+      "meaning": "A fan deriding a decision as incompetent."
+    },
+    {
+      "text": "Hired a clown for Mia's 5th birthday 🤡🎈",
+      "meaning": "Literal use for a children's party."
+    }
   ],
   "combos": [
-    { "combo": "🤡🎪", "meaning": "The whole situation is a circus; chaos run by fools." },
-    { "combo": "🤡💄", "meaning": "Putting on clown makeup: knowingly setting oneself up for disappointment." },
-    { "combo": "🤡🤝🤡", "meaning": "Two people being equally foolish, or agreeing on a bad take." },
-    { "combo": "🤡👞", "meaning": "Clown shoes: something laughably incompetent." }
+    {
+      "combo": "🤡🎪",
+      "meaning": "The whole situation is a circus; chaos run by fools."
+    },
+    {
+      "combo": "🤡💄",
+      "meaning": "Putting on clown makeup: knowingly setting oneself up for disappointment."
+    },
+    {
+      "combo": "🤡🤝🤡",
+      "meaning": "Two people being equally foolish, or agreeing on a bad take."
+    },
+    {
+      "combo": "🤡👞",
+      "meaning": "Clown shoes: something laughably incompetent."
+    }
   ],
   "confusedWith": [
-    { "slug": "joker", "difference": "🃏 is the joker playing card, used for card games, wild cards and trickster themes. 🤡 is a clown's face and is the one used to call a person foolish." },
-    { "slug": "zany-face", "difference": "🤪 is goofy and wild in a fun, self-aware way. 🤡 is derisive. Calling yourself 🤪 means you are being silly; calling yourself 🤡 means you made a fool of yourself." },
-    { "slug": "performing-arts", "difference": "🎭 shows comedy and tragedy masks and stands for theater and drama. 🤡 refers to a clown specifically and, in slang, to foolishness." }
+    {
+      "slug": "joker",
+      "difference": "🃏 is the joker playing card, used for card games, wild cards and trickster themes. 🤡 is a clown's face and is the one used to call a person foolish."
+    },
+    {
+      "slug": "zany-face",
+      "difference": "🤪 is goofy and wild in a fun, self-aware way. 🤡 is derisive. Calling yourself 🤪 means you are being silly; calling yourself 🤡 means you made a fool of yourself."
+    },
+    {
+      "slug": "performing-arts",
+      "difference": "🎭 shows comedy and tragedy masks and stands for theater and drama. 🤡 refers to a clown specifically and, in slang, to foolishness."
+    }
   ],
   "avoid": [
-    "Do not send it to someone as a joke unless you are sure they will not feel insulted.",
-    "Avoid it in professional settings and in any message that might be forwarded.",
+    "As a joke it only works with people who already roast each other; anyone else hears a plain insult.",
+    "Never aim it at colleagues, leadership or customers in work chat, since it is an insult and screenshots travel.",
     "Some people have a real fear of clowns, so think twice before using it to tease them."
   ],
   "design": "A clown's face in white makeup with a round red nose, a wide painted red smile, and tufts of bright hair on each side, usually red or blue depending on the vendor. Many designs add colored marks around the eyes. The wide stare and fixed grin give several versions a slightly unnerving look, which fits the emoji's mocking and creepy uses.",
   "faqs": [
-    { "q": "What does 🤡 mean in texting?", "a": "Usually that someone is acting like a fool. It can target another person as an insult or the sender as self-deprecation. Circus and party meanings are possible but much rarer." },
-    { "q": "What does it mean when someone calls you 🤡?", "a": "They think what you said or did was ridiculous. Among friends it can be teasing. From strangers online it is a dismissive insult, and there is rarely much to gain by arguing with it." },
-    { "q": "What does 🤡 mean from a girl or guy?", "a": "The meaning is the same from anyone. About themselves, it means “I feel stupid,” often for trusting or hoping too much. About you, it means they think you behaved foolishly or let them down." },
-    { "q": "Is the clown emoji offensive?", "a": "It is an insult when aimed at a person, though a mild one compared with profanity. It is not offensive when used about yourself or literally about clowns. In some political arguments it is used with real contempt." },
-    { "q": "When was the clown emoji added?", "a": "It was approved in Unicode 9.0 in 2016. Its use as slang for foolishness grew quickly on social media in the years that followed." }
+    {
+      "q": "What does 🤡 mean in texting?",
+      "a": "Usually that someone is acting like a fool. It can target another person as an insult or the sender as self-deprecation. Circus and party meanings are possible but much rarer."
+    },
+    {
+      "q": "What does it mean when someone calls you 🤡?",
+      "a": "They think what you said or did was ridiculous. Among friends it can be teasing. From strangers online it is a dismissive insult, and there is rarely much to gain by arguing with it."
+    },
+    {
+      "q": "What does “putting on clown makeup” mean?",
+      "a": "It describes knowingly setting yourself up for disappointment, like trusting a flaky friend's promise one more time. The meme shows someone applying clown makeup step by step as they talk themselves into a bad decision. The emoji, often paired with 💄, is the short version, and it is usually aimed at yourself."
+    },
+    {
+      "q": "Is the clown emoji offensive?",
+      "a": "It is an insult when aimed at a person, though a mild one compared with profanity. It is not offensive when used about yourself or literally about clowns. In some political arguments it is used with real contempt."
+    },
+    {
+      "q": "When was the clown emoji added?",
+      "a": "It was approved in Unicode 9.0 in 2016. Its use as slang for foolishness grew quickly on social media in the years that followed."
+    }
   ],
-  "related": ["joker", "zany-face", "skull", "pile-of-poo", "performing-arts", "person-facepalming"]
+  "related": [
+    "joker",
+    "zany-face",
+    "skull",
+    "pile-of-poo",
+    "performing-arts",
+    "person-facepalming"
+  ]
 }

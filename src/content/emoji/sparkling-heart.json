@@ -1,5 +1,6 @@
 {
   "slug": "sparkling-heart",
+  "updated": "2026-12-19",
   "title": "Sparkling Heart Emoji 💖 Meaning: Love That Glitters",
   "description": "The 💖 sparkling heart emoji is a pink heart with stars. It shows excited, bubbly affection and admiration. See how it differs from ❤️, 💕 and 💗.",
   "summary": "The 💖 sparkling heart emoji is a pink heart with twinkling stars around it. It expresses enthusiastic, glowing affection: love with extra excitement. People use it for close friends, partners, things they adore, and compliments, and it is tied to a cute, glittery, feminine style.",
@@ -11,7 +12,7 @@
   "contexts": [
     { "label": "In texting", "body": "It rounds off compliments, thanks, and congratulations with visible enthusiasm: 'so proud of you 💖.' Friends trade it constantly. Compared with 💕 it feels a bit more special, as if the sender is making a point of how much they mean it." },
     { "label": "On TikTok and Instagram", "body": "Comment sections under makeup looks, outfit posts, and fan edits are full of 💖. It works as hype and as branding for hyper-feminine content. Creators add it to captions about self-love and confidence, and it often sits next to ✨, 🎀, and 🦋." },
-    { "label": "From a crush", "body": "It is a good sign but not proof. Someone who sends 💖 likes you and wants you to feel appreciated. People who use it with all their friends mean friendliness. If it appears only for you, or with flirty words, it leans romantic." }
+    { "label": "In fandoms", "body": "Stan accounts use 💖 for idols, especially in pop and K-pop fandoms where hearts are part of everyday fan language. It shows up in birthday projects, comeback countdowns and replies to an artist's new selfie, often in long rows. Here it means adoration from a distance, and nobody involved reads it as romantic." }
   ],
   "examples": [
     { "text": "You got in!! I knew you would 💖", "meaning": "Joyful pride in a friend's achievement." },
@@ -35,14 +36,14 @@
   "avoid": [
     "Do not use it for condolences or serious conversations, where glitter feels out of step.",
     "Avoid it in professional messages unless your workplace is very informal, as it can seem overly cute.",
-    "Be careful using it after criticism, since it may be read as passive-aggressive."
+    "Skip it in the middle of a real argument with a partner, where glitter can look like you are not taking the problem seriously."
   ],
   "design": "The emoji shows a pink heart accompanied by small yellow or white four-pointed stars, usually two or three. Shades of pink vary from soft to hot pink depending on the vendor, and the stars may sit on the heart or around it. Every major platform keeps the pink-plus-sparkle combination.",
   "faqs": [
-    { "q": "What does 💖 mean from a girl?", "a": "It means she is fond of you and feeling warm or excited. Girls often use it with friends, so it is not automatically romantic. If she reserves it for you or pairs it with flirty messages, it likely is." },
-    { "q": "What does 💖 mean from a guy?", "a": "He is being openly affectionate. Because many guys default to plain hearts, choosing the sparkling one tends to be deliberate: he wants the message to feel sweet and special." },
-    { "q": "Is 💖 romantic or friendly?", "a": "Both. It is among the most flexible hearts. The relationship and the words around it determine the meaning, and by itself it mainly says 'I adore this.'" },
-    { "q": "How can I tell 💖 and 💗 apart?", "a": "They are both pink and used similarly. 💖 has stars and suggests sparkle and excitement. 💗 has concentric outlines and suggests a heart growing or pulsing with emotion." }
+    { "q": "Is 💖 romantic or friendly?", "a": "Both, from anyone. It is among the most flexible hearts, and many people use it freely with friends, so it is not automatically romantic. If someone reserves it for you, or sends it alongside flirty messages, it leans that way. By itself it mainly says “I adore this.”" },
+    { "q": "How can I tell 💖 and 💗 apart?", "a": "They are both pink and used similarly. 💖 has stars and suggests sparkle and excitement. 💗 has concentric outlines and suggests a heart growing or pulsing with emotion." },
+    { "q": "When was 💖 added?", "a": "💖 was part of the original 2010 emoji set, carried over from Japanese phone carriers along with other decorated pink hearts such as 💗 and 💓. That is why it displays reliably even on old devices, and why it served as many people's pink heart long before a plain 🩷 existed." },
+    { "q": "What does 💖 mean after criticism?", "a": "Placed after a pointed comment, the glittery heart can read as fake sweetness, the emoji version of “bless your heart.” The sparkle makes the contrast sharper than a plain heart would. If you mean it sincerely after giving feedback, add a kind sentence so it does not come across as passive-aggressive." }
   ],
   "related": ["growing-heart", "two-hearts", "sparkles", "pink-heart", "red-heart", "ribbon"]
 }

@@ -27,23 +27,62 @@
     }
   ],
   "examples": [
-    { "text": "Dawn patrol was unreal this morning 🌊🏄", "meaning": "A surfer reporting an excellent early session." },
-    { "text": "Missing her comes in waves 🌊", "meaning": "Grief or longing that rises and falls unpredictably." },
-    { "text": "This beat is so 🌊", "meaning": "Slang praise: the music is smooth and cool." },
-    { "text": "Beach house booked for July 🌊☀️", "meaning": "Announcing summer plans by the sea." },
-    { "text": "Vote like it matters 🌊", "meaning": "A call for Democratic turnout, invoking the blue wave." },
-    { "text": "Fresh cut, waves spinning 🌊", "meaning": "Showing off a waves hairstyle after a haircut." }
+    {
+      "text": "Dawn patrol was unreal this morning 🌊🏄",
+      "meaning": "A surfer reporting an excellent early session."
+    },
+    {
+      "text": "Missing her comes in waves 🌊",
+      "meaning": "Grief or longing that rises and falls unpredictably."
+    },
+    {
+      "text": "This beat is so 🌊",
+      "meaning": "Slang praise: the music is smooth and cool."
+    },
+    {
+      "text": "Beach house booked for July 🌊☀️",
+      "meaning": "Announcing summer plans by the sea."
+    },
+    {
+      "text": "Vote like it matters 🌊",
+      "meaning": "A call for Democratic turnout, invoking the blue wave."
+    },
+    {
+      "text": "Fresh cut, waves spinning 🌊",
+      "meaning": "Showing off a waves hairstyle after a haircut."
+    }
   ],
   "combos": [
-    { "combo": "🌊🏄", "meaning": "Surfing, or riding out whatever life sends." },
-    { "combo": "🌊☀️", "meaning": "A sunny day at the beach." },
-    { "combo": "🌊🐚", "meaning": "Seaside aesthetics, beachcombing and mermaid-style themes." },
-    { "combo": "🌊😮‍💨", "meaning": "A surge of emotion or work has passed and relief sets in." }
+    {
+      "combo": "🌊🏄",
+      "meaning": "Surfing, or riding out whatever life sends."
+    },
+    {
+      "combo": "🌊☀️",
+      "meaning": "A sunny day at the beach."
+    },
+    {
+      "combo": "🌊🐚",
+      "meaning": "Seaside aesthetics, beachcombing and mermaid-style themes."
+    },
+    {
+      "combo": "🌊😮‍💨",
+      "meaning": "A surge of emotion or work has passed and relief sets in."
+    }
   ],
   "confusedWith": [
-    { "slug": "waving-hand", "difference": "👋 is the wave you make with your hand to say hello or goodbye. Searching “wave” brings up both, but 🌊 is water and never a greeting." },
-    { "slug": "sweat-droplets", "difference": "💦 shows splashing drops and is strongly associated with sweat and sexual innuendo. 🌊 is a body of water in motion and stays mostly scenic or metaphorical." },
-    { "slug": "droplet", "difference": "💧 is a single drop for drinking water, tears or drip. 🌊 is water at ocean scale, with a sense of force and movement the droplet lacks." }
+    {
+      "slug": "waving-hand",
+      "difference": "👋 is the wave you make with your hand to say hello or goodbye. Searching “wave” brings up both, but 🌊 is water and never a greeting."
+    },
+    {
+      "slug": "sweat-droplets",
+      "difference": "💦 shows splashing drops and is strongly associated with sweat and sexual innuendo. 🌊 is a body of water in motion and stays mostly scenic or metaphorical."
+    },
+    {
+      "slug": "droplet",
+      "difference": "💧 is a single drop for drinking water, tears or drip. 🌊 is water at ocean scale, with a sense of force and movement the droplet lacks."
+    }
   ],
   "avoid": [
     "Do not use it lightly in posts about tsunamis, floods or drownings.",
@@ -52,10 +91,30 @@
   ],
   "design": "A tall blue wave curls over to one side, its crest breaking into white foam. Several platforms, Apple's most recognizably, draw the foam in finger-like claws that recall Hokusai's famous print, while others use a simpler rounded curl, and some versions show one or two smaller swells behind. The direction of the curl varies by platform.",
   "faqs": [
-    { "q": "What does 🌊 mean in slang?", "a": "It can mean wavy, a compliment for something smooth and stylish, or refer to the waves hairstyle. In political posts it means a blue wave. Otherwise it describes anything that arrives in a surge." },
-    { "q": "What does 🌊 mean from a guy or a girl?", "a": "Usually the beach, a trip or a mood. Flirtatious use exists, hinting at arousal, but it is uncommon and depends heavily on the conversation. Most of the time a wave is just a wave." },
-    { "q": "Is the wave emoji based on a famous painting?", "a": "Many designs resemble The Great Wave off Kanagawa, the nineteenth-century print by the Japanese artist Hokusai, especially in the clawed foam. The emoji is officially just a water wave, but the likeness is widely noted." },
-    { "q": "What does 🌊 mean in a Twitter or X name?", "a": "During recent U.S. election cycles, a wave in a display name has commonly signaled support for Democratic candidates. Outside that context it more often indicates a surfer or a love of the ocean." }
+    {
+      "q": "What does 🌊 mean in slang?",
+      "a": "It can mean wavy, a compliment for something smooth and stylish, or refer to the waves hairstyle. In political posts it means a blue wave. Otherwise it describes anything that arrives in a surge."
+    },
+    {
+      "q": "What does 🌊🌊🌊 mean?",
+      "a": "A row of waves usually means a flood of something: emotions, messages, new followers or a crowd surging in. In political posts it can echo the “blue wave” slogan. Under a beach photo it simply means big surf. The topic next to it tells you which kind of wave is rolling in."
+    },
+    {
+      "q": "Is the wave emoji based on a famous painting?",
+      "a": "Many designs resemble The Great Wave off Kanagawa, the nineteenth-century print by the Japanese artist Hokusai, especially in the clawed foam. The emoji is officially just a water wave, but the likeness is widely noted."
+    },
+    {
+      "q": "What does 🌊 mean in a Twitter or X name?",
+      "a": "During recent U.S. election cycles, a wave in a display name has commonly signaled support for Democratic candidates. Outside that context it more often indicates a surfer or a love of the ocean."
+    }
   ],
-  "related": ["person-surfing", "droplet", "desert-island", "anchor", "spouting-whale", "beach-with-umbrella"]
+  "related": [
+    "person-surfing",
+    "droplet",
+    "desert-island",
+    "anchor",
+    "spouting-whale",
+    "beach-with-umbrella"
+  ],
+  "updated": "2026-12-19"
 }

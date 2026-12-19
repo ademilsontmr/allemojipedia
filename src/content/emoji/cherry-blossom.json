@@ -1,5 +1,6 @@
 {
   "slug": "cherry-blossom",
+  "updated": "2026-12-19",
   "title": "Cherry Blossom Emoji 🌸 Meaning: Sakura and Soft Spring",
   "description": "The 🌸 cherry blossom emoji stands for spring, Japan’s sakura season and a soft pink, feminine mood. See how it is used in captions, bios and sweet messages.",
   "summary": "The 🌸 cherry blossom emoji is a pink five-petaled flower representing sakura, the cherry blossoms celebrated in Japan each spring. It signals springtime, gentleness and fleeting beauty, and it is one of the most popular decorative emojis for soft, feminine or pastel-themed posts.",
@@ -15,15 +16,15 @@
     },
     {
       "label": "In texting",
-      "body": "Friends add it to make a message warmer: “hope today is gentle on you 🌸.” It suits thank-yous, good-morning wishes and compliments, especially between women. It is affectionate without being romantic, which makes it safe for acquaintances, relatives and group chats."
+      "body": "Friends add it to make a message warmer: “hope today is gentle on you 🌸.” It suits thank-yous, good-morning wishes, get-well messages and compliments on a photo. It is affectionate without being romantic, which makes it safe for acquaintances, relatives and group chats."
     },
     {
       "label": "Around the world",
       "body": "In Japan it marks hanami, the start of the school and business year in April, and anything traditionally Japanese. South Korea and China have their own cherry blossom festivals where it is used the same way. In Washington, D.C., Vancouver and other cities with famous trees, it appears every bloom season."
     },
     {
-      "label": "From a crush",
-      "body": "A cherry blossom from someone you like is sweet but mild. They may be telling you that you are pretty, or simply writing in a soft style. It does not carry the direct romantic charge of a rose. Treat it as warmth and look for clearer signs before assuming more."
+      "label": "In seasonal food and products",
+      "body": "Every spring, cafes and snack brands roll out sakura editions, and 🌸 is how they announce them. In Japan, pink sakura lattes, sakura mochi and limited-edition snack flavors are a yearly ritual, and posts about them carry the flower along with 🍡. Outside Japan, bakeries and bubble tea shops borrow the theme for pink drinks and pastries, using the emoji as shorthand for the flavor."
     }
   ],
   "examples": [
@@ -85,15 +86,15 @@
     "Do not use it as a generic stand-in for all Asian cultures, since it is specifically tied to Japanese sakura.",
     "Skip it in stern or urgent messages, where its softness clashes with the content."
   ],
-  "design": "The emoji is a single pink flower viewed head-on, with five rounded petals, each notched at the tip, and a darker pink or red center with stamens. Apple’s has delicate shading; Google’s and Samsung’s are flatter. The notched petals are the detail that identifies it as a cherry blossom. Color and shape are consistent across platforms.",
+  "design": "The emoji is a single pink flower seen head-on, with five rounded petals, each notched at the tip, and a darker pink or red center with stamens. The notched petals are the detail that identifies it as a cherry blossom rather than a generic flower. Shading and exact tones differ a little between platforms, but the color and shape stay recognizable everywhere.",
   "faqs": [
     {
-      "q": "What does 🌸 mean from a girl?",
-      "a": "Usually that she is being friendly, sweet or simply likes the look of it. It is one of the most common decorative emojis among women and girls. It is not a strong romantic signal, though it does show warmth."
+      "q": "When is cherry blossom season?",
+      "a": "In Japan the main bloom usually comes between late March and early April, starting in the south and moving north; Okinawa blooms as early as January and Hokkaido not until May. Washington, D.C. typically peaks in late March or early April. Each bloom lasts only a week or two."
     },
     {
-      "q": "What does 🌸 mean from a guy?",
-      "a": "He may be complimenting you as pretty or delicate, matching your texting style, or referring to spring or Japan. Men use it less often, so it can be a deliberate gentle gesture. It is softer than a rose or heart."
+      "q": "What does 🌸 mean from a guy or girl?",
+      "a": "Usually friendliness and warmth rather than romance. It may be a compliment, a sign that they like the soft look of the emoji, or a reference to spring or Japan. It is gentler than a rose or a heart, so look for clearer signals before reading it as flirting."
     },
     {
       "q": "What does the cherry blossom symbolize in Japan?",
@@ -104,5 +105,12 @@
       "a": "🌸 is a pale pink cherry blossom linked to spring and Japan. 🌺 is a hibiscus, a bold tropical flower linked to islands and summer. Choose the first for soft and delicate, the second for vacation and heat."
     }
   ],
-  "related": ["hibiscus", "tulip", "white-flower", "blossom", "flag-japan", "ribbon"]
+  "related": [
+    "hibiscus",
+    "tulip",
+    "white-flower",
+    "blossom",
+    "flag-japan",
+    "ribbon"
+  ]
 }

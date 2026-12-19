@@ -3,6 +3,7 @@ title: "iPhone vs Android Emojis: Why They Look Different"
 description: "iPhone vs Android emojis: why the same emoji looks different on Apple, Google, Samsung and Microsoft devices, which ones cause mix-ups, and what gets lost."
 excerpt: "The same emoji is drawn differently by Apple, Google, Samsung and Microsoft. Here is why, which designs cause misunderstandings, and what breaks in transit."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Platforms"
 heroEmoji: "📱"
 keyTakeaways:
@@ -98,14 +99,24 @@ Convergence is not uniformity. Each set keeps its own palette and rendering styl
 
 ## When new emojis arrive on each platform
 
-The Unicode Consortium approves a new batch of emojis roughly once a year, typically in September. Nothing appears on phones that day. Each vendor has to draw the new characters and ship them in a software update, and their schedules differ.
+The Unicode Consortium approves a new batch of emojis roughly once a year, typically in September. Nothing appears on phones that day. Emojis are part of each operating system's font, so each vendor has to draw the new characters and ship them in a system update, and their schedules differ. Installing a keyboard app does not speed this up: a keyboard can only type characters the system already knows how to draw.
 
-- **Google** usually publishes its Noto designs soon after approval and brings them to Pixel phones within months. Many Android apps can also show new emojis on older Android versions through a compatibility library, so support inside an app can run ahead of the system keyboard.
-- **Apple** has in recent years added each batch in a mid-cycle iOS update in the months after approval, often the following spring, rather than in the big autumn release.
-- **Samsung** bundles new emojis with One UI updates, so timing depends on when a given Galaxy model receives that version.
+| Platform | Usual timing | Where to update |
+|---|---|---|
+| Google Pixel | First, often within months of approval | Settings > System > Software updates |
+| iPhone and iPad | A spring point release (the ".4" update) after autumn approval | Settings > General > Software Update |
+| Mac | The macOS update that matches that iOS release | System Settings > General > Software Update |
+| Samsung Galaxy | With a One UI update, usually after Pixel | Settings > Software update |
+| Other Android phones | Depends on the manufacturer | The phone's system update screen |
+| Windows | Windows 11 updates, typically last | Settings > Windows Update |
+
+- **Google** usually publishes its Noto Color Emoji designs soon after approval and brings them to Pixel phones first. Many Android apps can also show new emojis on older Android versions through a compatibility library, so support inside an app can run ahead of the system keyboard.
+- **Apple** has for several years added the previous autumn's batch in a spring point release, the ".4" update, rather than in the big autumn release. Emoji 17.0 followed that general pattern in 2026. An iPhone that cannot run the current iOS version does not get the new emojis.
+- **Samsung** draws its own set and bundles new emojis with One UI updates, so timing depends on when a given Galaxy model receives that version. Older models may wait longer or never get it.
 - **Microsoft** adds them in Windows 11 updates, typically later than the phone makers.
+- **Apps with their own artwork**, such as WhatsApp, and websites like X and Discord draw emojis with their own image sets. They can show a new emoji before your phone does, but only inside that app or site, and the person you message still needs a device that knows the character.
 
-The practical consequence is a gap of several months each year when a new emoji exists on some phones and not others. During that gap, a recipient on an older system sees a box, a question mark, or nothing. Our guide to the [new emojis for 2026](/blog/new-emojis-2026/) tracks the current batch, and [how new emojis get approved](/blog/how-new-emojis-get-approved/) explains the process behind it.
+The practical consequence is a gap of several months each year when a new emoji exists on some phones and not others. During that gap, a recipient on an older system sees a box, a question mark, or nothing. Our guide to the [new emojis for 2026](/blog/new-emojis-2026/) covers the current batch, the [Emoji 18.0 report](/blog/emoji-18-0-new-emojis/) covers the one approved in 2026, and [how new emojis get approved](/blog/how-new-emojis-get-approved/) explains the process behind them.
 
 ## What gets lost between phones
 
@@ -134,7 +145,7 @@ Whatever you do on your own device has no effect on recipients. The picture is a
 3. **Be wary of brand-new emojis.** For the first several months after a release, assume some recipients will see a box.
 4. **Do not hang the meaning on a subtle face.** If the difference between friendly and sarcastic rests on one emoji, add words.
 
-## A rule of thumb for cross-platform messages
+## Safe and risky choices across platforms
 
 Use this table when the tone matters, for example with a client, a new match, or a family group spread across different phones.
 

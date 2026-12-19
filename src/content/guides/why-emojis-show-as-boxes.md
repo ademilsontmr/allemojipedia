@@ -3,6 +3,7 @@ title: "Why Emojis Show as Boxes or Question Marks, and the Fix"
 description: "Why emojis show as boxes, question marks or odd symbols, or split into pieces, on your phone or PC, what each symptom means, and how to fix every case."
 excerpt: "An empty box, a question mark or an emoji broken into parts each point to a different cause. Match your symptom to the reason and the fix in this guide."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Platforms"
 heroEmoji: "⬜"
 keyTakeaways:
@@ -64,12 +65,11 @@ The table below shows recent emoji versions, examples from each, and the iOS rel
 | 15.1 | 2023 | [Head shaking horizontally](/emojis/head-shaking-horizontally/), phoenix, lime | iOS 17.4 |
 | 16.0 | 2024 | [Face with bags under eyes](/emojis/face-with-bags-under-eyes/), fingerprint, shovel | iOS 18.4 |
 | 17.0 | 2025 | Distorted face, fight cloud, orca | An iOS 26 update in 2026 |
+| 18.0 | 2026 | Cracking face, pickle, lighthouse | Not yet; expected on devices in 2027 |
 
-If the box arrived in a message from someone who just updated their phone, the newest row is the likely culprit. The current batch is covered in [new emojis in 2026](/blog/new-emojis-2026/).
+If the box arrived in a message from someone who just updated their phone, the newest row is the likely culprit. The current batch is covered in [new emojis in 2026](/blog/new-emojis-2026/). The nine emojis in [Emoji 18.0](/blog/emoji-18-0-new-emojis/), approved in 2026, will show as boxes almost everywhere until updates bring them in 2027.
 
-Android is less uniform. Google's Pixel phones, Samsung phones and other brands each ship their own emoji font on their own schedule, and Samsung in particular draws its own designs, which tend to arrive with its One UI updates. Since Android 12, Google has been able to update emoji fonts separately from full operating system upgrades, and many apps use a Google-provided compatibility library that lets them display recent emojis on older Android versions. The result is that the same Android phone may show a new emoji correctly in one app and as a box in another.
-
-Windows adds emojis through Windows 11 updates. Windows 10 stopped at an older set and reached the end of regular support in October 2025, so it will keep showing boxes for newer emojis in programs that rely on the system font.
+Android is less uniform: Pixel phones usually get new emojis first, Samsung with its later One UI updates, and Windows 11 typically last, a schedule laid out platform by platform in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/). Because many Android apps use a Google compatibility library to display recent emojis, the same phone may show a new emoji correctly in one app and as a box in another, and Windows 10, which reached the end of regular support in October 2025, will keep showing boxes for newer emojis in programs that rely on the system font.
 
 ## Emojis that split into pieces
 
@@ -124,8 +124,7 @@ These symptoms are not about missing pictures. The emoji's data was damaged in t
 ### iPhone and iPad
 
 1. Open Settings, then General, then Software Update, and install the newest version offered.
-2. New emojis usually arrive in a spring point release, not the big autumn release, so a phone that is "up to date" in October may still gain emojis in March or April.
-3. There is no way to add emojis to an iPhone separately from iOS. If your model no longer receives updates, newer emojis will remain boxes.
+2. There is no way to add emojis to an iPhone separately from iOS. If your model no longer receives updates, newer emojis will remain boxes.
 
 ### Android
 

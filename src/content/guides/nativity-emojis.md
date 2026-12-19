@@ -3,6 +3,7 @@ title: "Nativity Emojis: Manger Scene, Star of Bethlehem, and Magi"
 description: "How to build a nativity scene in emoji: the Holy Family, ox and donkey, shepherds, angels, the Magi, and the stand-ins for the Star of Bethlehem and the manger."
 excerpt: "Build the manger scene in emoji, from the Holy Family and the ox and donkey to the shepherds, angels, Magi, and the star, with captions for parish and family posts."
 pubDate: 2026-11-19
+updatedDate: 2026-12-19
 category: "Holidays"
 heroEmoji: "🌟"
 copyList:
@@ -198,7 +199,7 @@ The [candle](/emojis/candle/) counts the weeks, the [purple heart](/emojis/purpl
 
 ## Quick reference: the scene in one line
 
-When you just need the right symbol fast, this rule of thumb covers almost every post: star on top, stable around, Child in the middle, family beside, animals at the edge, kings arriving last.
+Build the scene in the order you would set up a crib: star on top, stable around, Child in the middle, family beside, animals at the edge, kings arriving last.
 
 1. **Star:** 🌟 (or ⭐)
 2. **Stable:** 🛖

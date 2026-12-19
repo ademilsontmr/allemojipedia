@@ -3,6 +3,7 @@ title: "Is There a Seahorse Emoji? No, and Here Is Why You Remember One"
 description: "Is there a seahorse emoji? No. Unicode has never had one, not even in Emoji 18.0. Why you remember it anyway, why chatbots glitch on it, and what to use instead."
 excerpt: "There is no seahorse emoji, not even in Emoji 18.0. Here is why so many people are sure they have used one, and the best stand-ins to send instead."
 pubDate: 2026-11-24
+updatedDate: 2026-12-19
 category: "Culture"
 heroEmoji: "🐠"
 keyTakeaways:
@@ -34,8 +35,6 @@ keywords:
 
 No, there is no seahorse emoji. Unicode, the standard that defines every emoji your phone can type, has never included one, and the latest release, Emoji 18.0 from 2026, did not add one either. If you remember sending a seahorse, you most likely sent a tropical fish, a dragon, a sticker or an image, and you are in very large company.
 
-The rest of this guide explains where the memory comes from, why the question took off online in 2025, which emojis people use instead, and what it would take to get a real seahorse added.
-
 ## How to check for yourself
 
 You do not have to take anyone's word for it. There are three quick ways to confirm that no seahorse exists.
@@ -44,7 +43,7 @@ You do not have to take anyone's word for it. There are three quick ways to conf
 2. **Check the official list.** The Unicode Consortium publishes every emoji in its [full emoji list](https://unicode.org/emoji/charts/full-emoji-list.html). Search the page for "seahorse" and nothing comes up.
 3. **Browse the animal category.** Our [animals and nature](/categories/animals-and-nature/) category includes every marine animal currently in the standard, from the 2010-era fish to the [orca added in Emoji 17.0](/blog/new-emojis-2026/). Our full emoji list, which includes Emoji 18.0, has no seahorse entry.
 
-The Emoji 18.0 additions are a cracking face, leftward and rightward thumb signs, a monarch butterfly, a pickle, a lighthouse, a meteor, an eraser and a net with a handle. The net is the only one with a nautical feel, and it is not a seahorse.
+The Emoji 18.0 additions are a cracking face, leftward and rightward thumb signs, a monarch butterfly, a pickle, a lighthouse, a meteor, an eraser and a net with a handle. The lighthouse and the net are the only ones with a nautical feel, and neither is a sea animal.
 
 ## Why so many people remember a seahorse emoji
 
@@ -86,7 +85,7 @@ The practical lesson is simple. For questions about whether a specific emoji exi
 
 ## Sea creature emojis that do exist
 
-These are the real emojis closest to a seahorse, with their official names and the year they entered the standard. Years refer to when Unicode first included the character as an emoji; the 2010 entries are the original Japanese carrier set that Unicode adopted, covered in our [history of emoji](/blog/history-of-emoji/).
+These are the real emojis closest to a seahorse, with their official names and the year they entered the standard. Years refer to the Unicode version that first encoded the character; most of the 2010 entries came from the original Japanese carrier sets that Unicode adopted in version 6.0, covered in our [history of emoji](/blog/history-of-emoji/).
 
 | Emoji | Official name | Year | Why it gets mistaken for a seahorse |
 |---|---|---|---|
@@ -94,7 +93,7 @@ These are the real emojis closest to a seahorse, with their official names and t
 | 🐟 | Fish | 2010 | Same ocean row in the picker |
 | 🐡 | Blowfish | 2010 | Spiny and cartoonish |
 | 🐲 | Dragon Face | 2010 | Snout and head ridges |
-| 🐉 | Dragon | 2015 | Curled body and ridged back |
+| 🐉 | Dragon | 2010 | Curled body and ridged back |
 | 🐴 | Horse Face | 2010 | The "horse" half of the name |
 | 🦄 | Unicorn | 2015 | Horse head with a fantasy look |
 | 🦐 | Shrimp | 2016 | Small, curled sea animal |

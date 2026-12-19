@@ -3,6 +3,7 @@ title: "New Emojis in 2026: Every Emoji 17.0 Addition Explained"
 description: "The new emojis on phones in 2026 come from Emoji 17.0: distorted face, fight cloud, hairy creature, orca, trombone and more. Meanings and how to get them."
 excerpt: "Distorted face, fight cloud, a hairy creature, an orca and a trombone: what the Emoji 17.0 additions mean and how to get them on your phone."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Culture"
 heroEmoji: "🆕"
 keyTakeaways:
@@ -123,21 +124,7 @@ An apple eaten down to the core. Food emoji usually show the food at its best, s
 
 ## How to get the new emojis on your device
 
-Emoji are part of your operating system's font. Installing a keyboard app does not add them, because the keyboard can only type characters the system knows how to draw. You need a system update.
-
-**iPhone and iPad.** Go to Settings, then General, then Software Update. For several years Apple has added the previous autumn's emoji in a spring point release (the ".4" update), and Emoji 17.0 followed that general schedule in 2026. If your iPhone cannot run the current iOS version, it will not get the new emoji.
-
-**Google Pixel.** Google publishes its Noto Color Emoji designs around the time Unicode approves a release, and Pixel phones are usually the first Android devices to receive them through a system update. Check Settings, System, Software updates.
-
-**Samsung Galaxy.** Samsung draws its own emoji and ships them with One UI updates, which generally trail Pixel phones. Check Settings, Software update. Older Galaxy models may wait longer or not receive the update.
-
-**Other Android phones.** Timing depends on the manufacturer. Some apps, including WhatsApp, use their own emoji artwork and add new emoji through an app update, so you may see new emoji inside one app before the rest of your phone has them.
-
-**Windows and Mac.** macOS gets new emoji in the update that matches the iOS release. Windows adds them through Windows 11 updates, typically later than phones.
-
-**The web.** Sites like X and Discord draw emoji with their own image sets, so support depends on the site, not your device.
-
-Step-by-step ways to open the emoji picker on each system are in [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).
+Emojis are part of your operating system's font, so you need a system update, not a keyboard app. Pixel phones usually get a new set first, iPhones in Apple's spring ".4" update, Samsung with a later One UI update and Windows last; the full platform-by-platform schedule, with where to find each update, is in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/). Step-by-step ways to open the emoji picker on each system are in [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/).
 
 ## What the other person sees
 
@@ -155,7 +142,9 @@ Eight new characters is small compared with releases a decade ago, and it is int
 
 Every emoji in the 17.0 set went through the same route: a written proposal with evidence of expected use, review, a published candidate list, and final approval about two years after submission. The full process, including what gets rejected, is in [how new emojis get approved](/blog/how-new-emojis-get-approved/), and the longer backstory is in the [history of emoji](/blog/history-of-emoji/).
 
-## What comes after Emoji 17.0
+## What comes after Emoji 17.0: Emoji 18.0
+
+The next set is already approved. Emoji 18.0, part of the Unicode release published in September 2026, adds nine new emojis, among them a cracking face, a pickle, a monarch butterfly, a lighthouse and two sideways thumbs. They will reach phones during 2027 through the same system updates described above. Our news report on [Emoji 18.0](/blog/emoji-18-0-new-emojis/) lists all nine with what each one is likely to be used for.
 
 Unicode works on a yearly cycle, with each new version normally finalized in September and reaching phones over the following months. Candidate lists for upcoming versions are published in advance, but candidates can be renamed, redesigned or dropped before approval, and vendor artwork is not final until it ships.
 

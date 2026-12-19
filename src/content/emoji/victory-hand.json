@@ -1,5 +1,6 @@
 {
   "slug": "victory-hand",
+  "updated": "2026-12-19",
   "title": "Peace Sign Emoji ✌️ Meaning: Peace, Victory or Goodbye",
   "description": "✌️ is the peace sign: peace, victory, a photo pose or a breezy “I'm out.” Learn what the victory hand emoji means in texts and why direction matters abroad.",
   "summary": "The ✌️ victory hand emoji, better known as the peace sign, means peace, goodwill or a relaxed goodbye. It can also mean victory, the number two, or the pose people strike in photos. Among younger users it often signs off a message with the sense of “peace out, I'm leaving.”",
@@ -24,36 +25,97 @@
     }
   ],
   "examples": [
-    { "text": "Alright I'm off to bed ✌️", "meaning": "A casual, friendly goodbye." },
-    { "text": "Got dumped and my car broke down ✌️", "meaning": "Deadpan humor: reporting misfortune with fake cheerfulness." },
-    { "text": "Beach day with the girls ✌️☀️", "meaning": "Relaxed, happy mood in a photo caption." },
-    { "text": "Only ✌️ more shifts until vacation", "meaning": "The number two, counting down." },
-    { "text": "Yeah the meeting was ✌️productive✌️", "meaning": "Sarcastic air quotes; it was not productive." },
-    { "text": "Love and peace to everyone today ✌️❤️", "meaning": "A sincere wish for peace and goodwill." }
+    {
+      "text": "Alright I'm off to bed ✌️",
+      "meaning": "A casual, friendly goodbye."
+    },
+    {
+      "text": "Got dumped and my car broke down ✌️",
+      "meaning": "Deadpan humor: reporting misfortune with fake cheerfulness."
+    },
+    {
+      "text": "Beach day with the girls ✌️☀️",
+      "meaning": "Relaxed, happy mood in a photo caption."
+    },
+    {
+      "text": "Only ✌️ more shifts until vacation",
+      "meaning": "The number two, counting down."
+    },
+    {
+      "text": "Yeah the meeting was ✌️productive✌️",
+      "meaning": "Sarcastic air quotes; it was not productive."
+    },
+    {
+      "text": "Love and peace to everyone today ✌️❤️",
+      "meaning": "A sincere wish for peace and goodwill."
+    }
   ],
   "combos": [
-    { "combo": "✌️😎", "meaning": "Cool, unbothered confidence; often a relaxed sign-off." },
-    { "combo": "✌️❤️", "meaning": "Peace and love, the classic hippie pairing." },
-    { "combo": "✌️😗", "meaning": "The pouty selfie pose with a peace sign, used playfully or to mock that pose." },
-    { "combo": "✌️🌈", "meaning": "Good vibes and harmony, with a retro or festival feel." }
+    {
+      "combo": "✌️😎",
+      "meaning": "Cool, unbothered confidence; often a relaxed sign-off."
+    },
+    {
+      "combo": "✌️❤️",
+      "meaning": "Peace and love, the classic hippie pairing."
+    },
+    {
+      "combo": "✌️😗",
+      "meaning": "The pouty selfie pose with a peace sign, used playfully or to mock that pose."
+    },
+    {
+      "combo": "✌️🌈",
+      "meaning": "Good vibes and harmony, with a retro or festival feel."
+    }
   ],
   "confusedWith": [
-    { "slug": "peace-symbol", "difference": "☮️ is the circular peace symbol created for the nuclear disarmament movement. It represents peace as a cause or ideal. ✌️ is a hand gesture with a broader, more casual range: goodbye, photo pose, victory or the number two." },
-    { "slug": "crossed-fingers", "difference": "🤞 twists the two fingers around each other to wish for luck. ✌️ holds them apart in a V. At small sizes they look alike, but one hopes and the other greets, celebrates or leaves." },
-    { "slug": "sign-of-the-horns", "difference": "🤘 raises the index and little fingers for rock music and excitement. ✌️ raises the index and middle fingers. The horns are loud and rowdy, while the peace sign is mellow." }
+    {
+      "slug": "peace-symbol",
+      "difference": "☮️ is the circular peace symbol created for the nuclear disarmament movement. It represents peace as a cause or ideal. ✌️ is a hand gesture with a broader, more casual range: goodbye, photo pose, victory or the number two."
+    },
+    {
+      "slug": "crossed-fingers",
+      "difference": "🤞 twists the two fingers around each other to wish for luck. ✌️ holds them apart in a V. At small sizes they look alike, but one hopes and the other greets, celebrates or leaves."
+    },
+    {
+      "slug": "sign-of-the-horns",
+      "difference": "🤘 raises the index and little fingers for rock music and excitement. ✌️ raises the index and middle fingers. The horns are loud and rowdy, while the peace sign is mellow."
+    }
   ],
   "avoid": [
     "Do not sign off with a breezy ✌️ in a serious conversation, where it can look like you are brushing the person off.",
     "Avoid the “bad news plus peace sign” joke with people who may take the message literally and worry.",
     "In person, never flip the gesture so the back of your hand faces someone in the UK, Ireland or Australia."
   ],
-  "design": "A hand with index and middle fingers raised and spread in a V, the remaining fingers folded under the thumb, with the palm toward the viewer. Apple, Google, Samsung and Microsoft all use this palm-forward orientation. It is an older text symbol that predates emoji, so on some systems it can appear as a plain black-and-white glyph unless shown in emoji style.",
+  "design": "A hand with index and middle fingers raised and spread in a V, the remaining fingers folded under the thumb, with the palm toward the viewer. Designs consistently use this palm-forward orientation. It is an older text symbol that predates emoji, so on some systems it can appear as a plain black-and-white glyph unless shown in emoji style.",
   "faqs": [
-    { "q": "What does ✌️ mean from a girl?", "a": "Usually a friendly, relaxed goodbye or a sign that she is in a good mood. In selfie captions it is just a cute pose. Right after disappointing news, it may be a joking way of acting unbothered." },
-    { "q": "What does ✌️ mean from a guy?", "a": "Most often “peace,” “later” or “all good.” Guys commonly use it to end a conversation without sounding abrupt. It is casual and friendly and does not usually carry romantic meaning." },
-    { "q": "Why is the peace sign emoji called victory hand?", "a": "The V gesture meant victory during World War II before peace campaigners adopted it in the 1960s. Unicode named the character after the earlier meaning, but nearly everyone today calls it the peace sign." },
-    { "q": "Is the peace sign emoji offensive anywhere?", "a": "The emoji itself is not, because it shows the palm facing out. The reversed hand gesture, back of the hand outward, is an insult in Britain, Ireland, Australia and New Zealand. That applies to real-life gestures, not the standard emoji." },
-    { "q": "What does ✌️ mean at the end of a text?", "a": "It is a sign-off meaning “peace” or “I'm out.” It closes the conversation on a laid-back note. When it follows an announcement such as quitting something, it underlines that the sender is leaving without regret." }
+    {
+      "q": "What does ✌️ mean in a selfie?",
+      "a": "In photos the peace sign is a pose, long a standard in Japan and across East Asia and now common everywhere. In a caption it adds the same carefree, cheerful energy. Paired with a pout or a duck face, as in ✌️😗, it can be ironic, poking fun at classic selfie poses."
+    },
+    {
+      "q": "Can ✌️ mean the number two?",
+      "a": "Sometimes. Holding up two fingers is a natural way to show the number, so ✌️ appears in posts about a second anniversary, a toddler turning two or a team's second straight win. Context makes it clear, since a peace sign on its own rarely needs counting."
+    },
+    {
+      "q": "Why is the peace sign emoji called victory hand?",
+      "a": "The V gesture meant victory during World War II before peace campaigners adopted it in the 1960s. Unicode named the character after the earlier meaning, but nearly everyone today calls it the peace sign."
+    },
+    {
+      "q": "Is the peace sign emoji offensive anywhere?",
+      "a": "The emoji itself is not, because it shows the palm facing out. The reversed hand gesture, back of the hand outward, is an insult in Britain, Ireland, Australia and New Zealand. That applies to real-life gestures, not the standard emoji."
+    },
+    {
+      "q": "What does ✌️ mean at the end of a text?",
+      "a": "It is a sign-off meaning “peace” or “I'm out.” It closes the conversation on a laid-back note. When it follows an announcement such as quitting something, it underlines that the sender is leaving without regret."
+    }
   ],
-  "related": ["peace-symbol", "crossed-fingers", "call-me-hand", "waving-hand", "smiling-face-with-sunglasses", "sign-of-the-horns"]
+  "related": [
+    "peace-symbol",
+    "crossed-fingers",
+    "call-me-hand",
+    "waving-hand",
+    "smiling-face-with-sunglasses",
+    "sign-of-the-horns"
+  ]
 }

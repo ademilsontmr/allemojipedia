@@ -1,5 +1,6 @@
 {
   "slug": "heart-with-arrow",
+  "updated": "2026-12-19",
   "title": "Heart With Arrow Emoji 💘 Meaning: Struck by Cupid",
   "description": "The 💘 heart with arrow emoji means falling in love or having a crush, as if hit by Cupid's arrow. See how it is used in texts and on Valentine's Day.",
   "summary": "The 💘 heart with arrow emoji shows a heart pierced by an arrow, a reference to Cupid. It means being lovestruck: falling for someone, having a crush, or feeling smitten. It is common on Valentine's Day and in messages about new romance, matchmaking, and love at first sight.",
@@ -9,9 +10,18 @@
     "Valentine's Day is its busiest season, when it decorates cards, promotions, and party invitations as shorthand for Cupid. The arrow occasionally leads people to read it as heartache, a wounded heart, but that is not the usual meaning; pain belongs to 💔. In practice 💘 is upbeat, flirtatious, and a touch dramatic."
   ],
   "contexts": [
-    { "label": "From a crush", "body": "This is a fairly direct signal. Sending 💘 after a date or a compliment says 'you got me.' It is more specific than a red heart because it names the feeling as romantic attraction. If someone you are getting to know uses it about you, they are saying they are smitten." },
-    { "label": "In texting", "body": "Friends report crushes with it and tease each other about theirs. Couples use it in early, giddy stages, or later to say a partner still makes them swoon. It also works for non-romantic infatuations, such as a new city, a song, or a puppy that has stolen your heart." },
-    { "label": "On holidays", "body": "On Valentine's Day 💘 stands for Cupid himself, appearing in greetings, classroom valentines, and event names. Brands use it in gift guides and date-night promotions. Singles use it wryly in posts about dodging Cupid or waiting for his aim to improve." }
+    {
+      "label": "From a crush",
+      "body": "This is a fairly direct signal. Sending 💘 after a date or a compliment says 'you got me.' It is more specific than a red heart because it names the feeling as romantic attraction. If someone you are getting to know uses it about you, they are saying they are smitten."
+    },
+    {
+      "label": "In texting",
+      "body": "Friends report crushes with it and tease each other about theirs. Couples use it in early, giddy stages, or later to say a partner still makes them swoon. It also works for non-romantic infatuations, such as a new city, a song, or a puppy that has stolen your heart."
+    },
+    {
+      "label": "On holidays",
+      "body": "On Valentine's Day 💘 stands for Cupid himself, appearing in greetings, classroom valentines, and event names. Brands use it in gift guides and date-night promotions. Singles use it wryly in posts about dodging Cupid or waiting for his aim to improve."
+    }
   ],
   "examples": [
     { "text": "She laughed at my worst joke. I'm done for 💘", "meaning": "The sender has fallen hard for someone." },
@@ -32,13 +42,13 @@
     { "slug": "growing-heart", "difference": "💗 shows a heart expanding and suggests affection that is building steadily. 💘 is the sudden version, love as a bolt from nowhere." }
   ],
   "avoid": [
-    "Do not send it to friends or coworkers who might take it as a romantic advance, since it is one of the more explicitly amorous hearts.",
+    "Friends and coworkers can easily take 💘 as a romantic advance, since it is one of the more explicitly amorous hearts.",
     "Avoid using it to express heartache, because most readers will see infatuation instead."
   ],
   "design": "The emoji is a pink or red heart with an arrow passing diagonally through it, the point emerging on one side and the fletching on the other. The heart's shade varies by vendor, from bright pink to deep red, and arrow colors differ as well. The arrow's direction is not consistent across platforms.",
   "faqs": [
-    { "q": "What does 💘 mean from a guy?", "a": "He is saying he is taken with you, or with whatever he is talking about. Directed at you, it is a clear sign of romantic interest. Men tend to use it less than plain hearts, so it often carries extra intent." },
-    { "q": "What does 💘 mean from a girl?", "a": "It usually means she has a crush or feels swept off her feet. Check the target: about you, it is flirtation; about a singer or a pair of boots, it is just enthusiasm." },
+    { "q": "What does 💘 mean from a guy or a girl?", "a": "Check what the heart is aimed at. About you, especially after a date or a compliment, it says they are smitten and is a clear sign of romantic interest. About a singer, a city or a pair of boots, it is enthusiasm. Gender does not change the meaning." },
+    { "q": "What is the difference between 💘 and 💝?", "a": "💘 is a heart pierced by Cupid’s arrow and means falling for someone. 💝 is a heart tied with a ribbon and suggests love given as a gift, so it suits presents, thank-yous and Valentine’s cards. One describes a feeling; the other offers it." },
     { "q": "Does 💘 mean heartbreak?", "a": "No. Although an arrow through a heart could look painful, the image refers to Cupid's arrow causing love. For heartbreak, people use 💔." },
     { "q": "Is 💘 only for Valentine's Day?", "a": "It is most visible in February, but it works any time someone is falling for someone. It has been part of the standard emoji set since 2010." }
   ],

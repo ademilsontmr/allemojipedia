@@ -5,7 +5,7 @@
   "summary": "The 😤 face with steam from nose huffs two puffs of air with closed eyes and a frown. Western users mostly read it as fuming with frustration or indignation. It was originally meant to show triumph and pride, and it is still widely used for determination, as in “let's go” before a challenge.",
   "meaning": [
     "Two meanings live in this emoji, and they pull in opposite directions. The first is irritation: someone huffing after being disrespected, ignored or made to wait. “He left me on read 😤” is annoyed, a little haughty, and not yet truly angry. The emoji suits indignation better than rage, the mood of crossed arms and a sharp exhale.",
-    "The second meaning is the original one. Unicode once named this character “face with look of triumph,” reflecting a Japanese comics convention in which a forceful snort through the nose shows pride, defiance or fighting spirit. A character who has just won, or who refuses to back down, exhales exactly like this. Seen that way, the closed eyes are smug, not pained.",
+    "The second meaning is the original one. Its formal Unicode name is still “face with look of triumph” (only the short display name became face with steam from nose), a name reflecting a Japanese comics convention in which a forceful snort through the nose shows pride, defiance or fighting spirit. A character who has just won, or who refuses to back down, exhales exactly like this. Seen that way, the closed eyes are smug, not pained.",
     "Modern usage blends the two into determination. Athletes and gym-goers post 😤 to mean locked in and ready to work, fans use it when their team is fired up, and people celebrating a hard-earned success add it as a proud “and I did that.” Because readers may see anger where the sender meant confidence, the words around it matter more than usual."
   ],
   "contexts": [
@@ -18,7 +18,7 @@
       "body": "This is its most confident setting. Captions such as “5am workout done 😤” or “playoffs start tonight 😤” signal intensity and readiness. Paired with 💪 or 🔥 it is pure motivation. Opposing fans may use the same emoji to stew over a referee's call, so both senses show up on game day."
     },
     {
-      "label": "From a crush or partner",
+      "label": "With a partner",
       "body": "Here it is usually mock annoyance. “You didn't say goodnight 😤” is a pout that invites you to make it up to them, not a real accusation. If the surrounding messages are short and cold, take the frustration more seriously."
     },
     {
@@ -27,23 +27,62 @@
     }
   ],
   "examples": [
-    { "text": "Waited 40 minutes and they gave my table away 😤", "meaning": "Indignant about being treated badly." },
-    { "text": "New personal record on deadlift 😤💪", "meaning": "Proud and pumped after an achievement." },
-    { "text": "You watched the finale without me?? 😤", "meaning": "Playfully offended at a friend or partner." },
-    { "text": "Nobody believed we could win. Look at us now 😤", "meaning": "Triumphant defiance toward doubters." },
-    { "text": "Fine. I'll do it myself 😤", "meaning": "Exasperated and determined at once." },
-    { "text": "Exam tomorrow. Locked in 😤", "meaning": "Focused and ready to take on a challenge." }
+    {
+      "text": "Waited 40 minutes and they gave my table away 😤",
+      "meaning": "Indignant about being treated badly."
+    },
+    {
+      "text": "New personal record on deadlift 😤💪",
+      "meaning": "Proud and pumped after an achievement."
+    },
+    {
+      "text": "You watched the finale without me?? 😤",
+      "meaning": "Playfully offended at a friend or partner."
+    },
+    {
+      "text": "Nobody believed we could win. Look at us now 😤",
+      "meaning": "Triumphant defiance toward doubters."
+    },
+    {
+      "text": "Fine. I'll do it myself 😤",
+      "meaning": "Exasperated and determined at once."
+    },
+    {
+      "text": "Exam tomorrow. Locked in 😤",
+      "meaning": "Focused and ready to take on a challenge."
+    }
   ],
   "combos": [
-    { "combo": "😤💪", "meaning": "Determined and strong; standard gym and motivation pairing." },
-    { "combo": "😤🔥", "meaning": "Fired up and ready to compete." },
-    { "combo": "😤🙄", "meaning": "Irritated and unimpressed with someone's behavior." },
-    { "combo": "😤👏", "meaning": "Proud applause, often for one's own team or effort." }
+    {
+      "combo": "😤💪",
+      "meaning": "Determined and strong; standard gym and motivation pairing."
+    },
+    {
+      "combo": "😤🔥",
+      "meaning": "Fired up and ready to compete."
+    },
+    {
+      "combo": "😤🙄",
+      "meaning": "Irritated and unimpressed with someone's behavior."
+    },
+    {
+      "combo": "😤👏",
+      "meaning": "Proud applause, often for one's own team or effort."
+    }
   ],
   "confusedWith": [
-    { "slug": "angry-face", "difference": "😠 scowls with open, glaring eyes and is plainly angry. 😤 closes its eyes and snorts, which reads as huffy, proud or determined. Only 😤 can be positive." },
-    { "slug": "face-exhaling", "difference": "😮‍💨 blows a single puff from its mouth in a sigh of relief, tiredness or disappointment. 😤 blows two jets from its nose with a frown, showing frustration or resolve." },
-    { "slug": "enraged-face", "difference": "😡 is bright red and furious. 😤 stays yellow and is far milder: annoyed, indignant or simply fired up." }
+    {
+      "slug": "angry-face",
+      "difference": "😠 scowls with open, glaring eyes and is plainly angry. 😤 closes its eyes and snorts, which reads as huffy, proud or determined. Only 😤 can be positive."
+    },
+    {
+      "slug": "face-exhaling",
+      "difference": "😮‍💨 blows a single puff from its mouth in a sigh of relief, tiredness or disappointment. 😤 blows two jets from its nose with a frown, showing frustration or resolve."
+    },
+    {
+      "slug": "enraged-face",
+      "difference": "😡 is bright red and furious. 😤 stays yellow and is far milder: annoyed, indignant or simply fired up."
+    }
   ],
   "avoid": [
     "Do not use it with people who may take it as real anger, especially at work.",
@@ -52,11 +91,34 @@
   ],
   "design": "A yellow face with closed eyes, slanted eyebrows, a frown and two white puffs of steam shooting from the nostrils. All major platforms keep these elements. Some draw the brows angrily, pushing the design toward fury, while others look more smug, which is closer to the original idea of a victorious snort.",
   "faqs": [
-    { "q": "Is 😤 angry or proud?", "a": "It can be either. Most English speakers use it for frustration or indignation, but its original Unicode name was “face with look of triumph,” and it is still common for pride and determination. Check the message it comes with." },
-    { "q": "What does 😤 mean from a guy?", "a": "Often that he is fired up or proud, particularly around sports, the gym or a win. In a conversation between the two of you, it is usually playful annoyance, such as pretending to be offended that you ignored him." },
-    { "q": "What does 😤 mean from a girl?", "a": "Typically mock frustration or a pout: she is letting you know something bothered her without making it a fight. It can also mean she is feeling determined or pleased with herself after an accomplishment." },
-    { "q": "Why does the triumph emoji have steam coming out of its nose?", "a": "In Japanese manga and anime, a sharp snort through the nose shows a character full of pride, energy or defiance. The emoji came from that tradition. Outside Japan the same image suggests an angry bull, hence the mixed meanings." },
-    { "q": "What separates 😤 from 😮‍💨?", "a": "😮‍💨 is a sigh: relief, fatigue or resignation. 😤 is a huff: irritation, pride or determination. One lets tension go, the other builds it up." }
+    {
+      "q": "Is 😤 angry or proud?",
+      "a": "It can be either. Most English speakers use it for frustration or indignation, but its formal Unicode name is still “face with look of triumph,” and it is still common for pride and determination. Check the message it comes with."
+    },
+    {
+      "q": "What does 😤 mean from a guy or a girl?",
+      "a": "Gender does not change it. Around sports, the gym or a win, it means fired up or proud. In a one-on-one chat it is usually playful annoyance or a pout, like pretending to be offended that you forgot to text, and it invites you to make it up to them."
+    },
+    {
+      "q": "Why is it called the triumph emoji?",
+      "a": "Because its formal Unicode name is “face with look of triumph.” Keyboards and emoji sites display the shorter name face with steam from nose, which describes the picture rather than the feeling, but the official name never changed. That is why many people and some apps still call 😤 the triumph face."
+    },
+    {
+      "q": "Why does the triumph emoji have steam coming out of its nose?",
+      "a": "In Japanese manga and anime, a sharp snort through the nose shows a character full of pride, energy or defiance. The emoji came from that tradition. Outside Japan the same image suggests an angry bull, hence the mixed meanings."
+    },
+    {
+      "q": "What separates 😤 from 😮‍💨?",
+      "a": "😮‍💨 is a sigh: relief, fatigue or resignation. 😤 is a huff: irritation, pride or determination. One lets tension go, the other builds it up."
+    }
   ],
-  "related": ["angry-face", "enraged-face", "face-exhaling", "flexed-biceps", "unamused-face", "fire"]
+  "related": [
+    "angry-face",
+    "enraged-face",
+    "face-exhaling",
+    "flexed-biceps",
+    "unamused-face",
+    "fire"
+  ],
+  "updated": "2026-12-19"
 }

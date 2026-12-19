@@ -3,6 +3,7 @@ title: "Emojis at Work: Etiquette for Slack, Teams, and Email"
 description: "When emojis help at work and when they hurt: practical etiquette for Slack and Teams reactions, email, messages to your boss, and conversations with clients."
 excerpt: "A practical guide to emojis at work: which ones are safe, how reactions function in Slack and Teams, and where to hold back with bosses and clients."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Culture"
 heroEmoji: "💼"
 keyTakeaways:
@@ -33,8 +34,6 @@ keywords:
 ---
 
 Emojis are acceptable in most workplaces as long as they do a job: acknowledging a message, showing warmth in a short reply, or marking status. The etiquette comes down to three habits. Use reactions for acknowledgment, mirror the person you are talking to, and keep emojis away from bad news, formal decisions, and anyone you have not yet built a rapport with.
-
-The rest of this guide covers how that works in Slack, Microsoft Teams, and email, and how it changes with your boss, with clients, and across cultures and generations.
 
 ## Why emojis belong in work chat at all
 
@@ -151,7 +150,7 @@ Three kinds of difference cause most workplace emoji misreadings.
 
 **Generation.** Broadly, older colleagues tend to use emojis literally, so a smile is a smile, while younger colleagues are more likely to treat some of the same emojis as ironic or cold and to use the skull for laughter. Neither reading is wrong. When a message from someone of a different generation lands oddly, assume the literal, friendly meaning first.
 
-**Accessibility.** Screen readers announce each emoji by its name, so "Great job 👏👏👏👏👏" is read aloud as "clapping hands" five times. Use one, place it at the end of the sentence, and do not substitute emojis for words that carry meaning. Skin-tone choices come up here too: most people pick the tone closest to their own or leave the default yellow, as discussed in [emoji skin tones explained](/blog/emoji-skin-tones-explained/). More on writing for assistive technology is in the [emoji accessibility guide](/blog/emoji-accessibility-screen-readers/).
+**Accessibility.** Colleagues who use screen readers hear every emoji spoken aloud, so keep to one, at the end of the sentence; the [emoji accessibility guide](/blog/emoji-accessibility-screen-readers/) explains why. Skin-tone choices come up here too: most people pick the tone closest to their own or leave the default yellow, as discussed in [emoji skin tones explained](/blog/emoji-skin-tones-explained/).
 
 ## When to leave emojis out entirely
 
@@ -173,6 +172,6 @@ Run through this list when you are unsure:
 3. **Is the news good or neutral?** If it is bad, sensitive, or about money, remove the emoji.
 4. **Could it be read as flirtation, sarcasm, or mockery by someone who dislikes me?** If so, change it.
 5. **Is a reaction enough?** If you are only acknowledging, react instead of replying.
-6. **One is plenty.** A second and third emoji rarely add meaning, and they slow down anyone using a screen reader.
+6. **One is plenty.** A second and third emoji rarely add meaning.
 
 When none of those questions raises a flag, send it. An accurate, friendly emoji in the right place makes workplace writing clearer, and that is the whole case for using them.

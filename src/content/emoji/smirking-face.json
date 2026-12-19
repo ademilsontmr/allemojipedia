@@ -1,5 +1,6 @@
 {
   "slug": "smirking-face",
+  "updated": "2026-12-19",
   "title": "Smirking Face Emoji 😏 Meaning: Flirty, Smug or Both",
   "description": "The smirking face emoji 😏 is a sly half-smile that turns almost any sentence suggestive or smug. See what it means from a guy or girl, at work, and when to avoid it.",
   "summary": "😏 is a half-smile with eyes glancing to the side. It signals innuendo, flirting or smug satisfaction. Added to a sentence, it tells the reader there is a second meaning, usually a suggestive one, or that the sender is feeling very pleased with themselves.",
@@ -28,23 +29,62 @@
     }
   ],
   "examples": [
-    { "text": "Wear the blue dress tonight 😏", "meaning": "Flirtatious; the sender finds the recipient attractive in it and is saying so indirectly." },
-    { "text": "Told you they'd win by ten 😏", "meaning": "Smug satisfaction at being proven right." },
-    { "text": "I know what you did last night 😏", "meaning": "Teasing a friend about something the sender found out." },
-    { "text": "You'll find out what the surprise is later 😏", "meaning": "Hinting at something good while enjoying keeping it secret." },
-    { "text": "Roommate's away all weekend 😏", "meaning": "Suggesting the empty apartment creates an opportunity for a private visit." },
-    { "text": "Oh, so NOW you want my advice 😏", "meaning": "Playfully gloating that someone has come around." }
+    {
+      "text": "Wear the blue dress tonight 😏",
+      "meaning": "Flirtatious; the sender finds the recipient attractive in it and is saying so indirectly."
+    },
+    {
+      "text": "Told you they'd win by ten 😏",
+      "meaning": "Smug satisfaction at being proven right."
+    },
+    {
+      "text": "I know what you did last night 😏",
+      "meaning": "Teasing a friend about something the sender found out."
+    },
+    {
+      "text": "You'll find out what the surprise is later 😏",
+      "meaning": "Hinting at something good while enjoying keeping it secret."
+    },
+    {
+      "text": "Roommate's away all weekend 😏",
+      "meaning": "Suggesting the empty apartment creates an opportunity for a private visit."
+    },
+    {
+      "text": "Oh, so NOW you want my advice 😏",
+      "meaning": "Playfully gloating that someone has come around."
+    }
   ],
   "combos": [
-    { "combo": "😏🔥", "meaning": "Finding someone or something very attractive, said with confidence." },
-    { "combo": "😏👀", "meaning": "Noticing something suggestive or interesting and making it known." },
-    { "combo": "😏😈", "meaning": "Mischievous or openly naughty intentions." },
-    { "combo": "😏☕", "meaning": "Smugly watching drama unfold while staying out of it." }
+    {
+      "combo": "😏🔥",
+      "meaning": "Finding someone or something very attractive, said with confidence."
+    },
+    {
+      "combo": "😏👀",
+      "meaning": "Noticing something suggestive or interesting and making it known."
+    },
+    {
+      "combo": "😏😈",
+      "meaning": "Mischievous or openly naughty intentions."
+    },
+    {
+      "combo": "😏☕",
+      "meaning": "Smugly watching drama unfold while staying out of it."
+    }
   ],
   "confusedWith": [
-    { "slug": "winking-face", "difference": "😉 is lighter and friendlier, used for jokes, hints and mild flirting that few people would mind. 😏 is more loaded and self-assured. A wink says “just kidding”; a smirk says “you know exactly what I mean.”" },
-    { "slug": "unamused-face", "difference": "😒 has the same sideways eyes, which is why the two get mixed up at small sizes, but its mouth turns down in annoyance. 😏 turns one corner up. One is displeased, the other is pleased with itself." },
-    { "slug": "smiling-face-with-horns", "difference": "😈 is openly devilish and signals naughtiness or troublemaking with no subtlety. 😏 only implies. People often escalate from the smirk to the horns when the hint has been understood." }
+    {
+      "slug": "winking-face",
+      "difference": "😉 is lighter and friendlier, used for jokes, hints and mild flirting that few people would mind. 😏 is more loaded and self-assured. A wink says “just kidding”; a smirk says “you know exactly what I mean.”"
+    },
+    {
+      "slug": "unamused-face",
+      "difference": "😒 has the same sideways eyes, which is why the two get mixed up at small sizes, but its mouth turns down in annoyance. 😏 turns one corner up. One is displeased, the other is pleased with itself."
+    },
+    {
+      "slug": "smiling-face-with-horns",
+      "difference": "😈 is openly devilish and signals naughtiness or troublemaking with no subtlety. 😏 only implies. People often escalate from the smirk to the horns when the hint has been understood."
+    }
   ],
   "avoid": [
     "Do not send it to coworkers, clients or anyone you have a professional relationship with.",
@@ -53,11 +93,33 @@
   ],
   "design": "A yellow face with a lopsided half-smile, raised or relaxed brows, and eyes looking off to one side. Platforms agree on the expression, with small differences in how far the mouth curls and whether the eyebrows are drawn. The sideways gaze is shared with the unamused face, and the two differ mainly in the direction the mouth bends.",
   "faqs": [
-    { "q": "What does 😏 mean from a guy?", "a": "Most often that he is flirting or hinting at something suggestive. It can also be plain smugness after being right about something. If it follows a compliment or a plan to meet up, the flirty reading is the safe assumption." },
-    { "q": "What does 😏 mean from a girl?", "a": "The same range: flirtation, teasing or self-satisfaction. After a playful or suggestive line, she is likely signaling interest. After winning an argument or making a prediction, she is simply enjoying the win." },
-    { "q": "Is 😏 always sexual?", "a": "No, but it frequently carries that implication, so readers tend to look for it. Smugness and “I know your secret” teasing are common non-sexual uses. If you do not want the suggestive reading, pick a different emoji with people you do not know well." },
-    { "q": "How should I reply to 😏?", "a": "If you welcome the flirting, answer in kind with a tease or your own smirk. If you are unsure what they meant, ask lightly: “what's that face for?” If you are not interested, respond to the literal content and leave the emoji unacknowledged." },
-    { "q": "Is 😏 the same as 😒?", "a": "They share side-glancing eyes but mean opposite things. 😏 smiles on one side and is flirty or smug. 😒 frowns and is annoyed or unimpressed. Mixing them up can turn a flirtatious message into a sulky one." }
+    {
+      "q": "What does 😏 mean from a guy or girl?",
+      "a": "Most often flirtation or a suggestive hint, especially after a compliment, a playful line or a plan to meet up. It can also be plain smugness after being right about something or winning an argument. If the message is about you, the flirty reading is the likelier one."
+    },
+    {
+      "q": "Can 😏 come across as rude?",
+      "a": "Yes, when it gloats. \"Told you so 😏\" after a friend's small mistake is teasing, but the same face after someone's real setback looks smug and unkind. Under a stranger's photo it can feel leering. With people who know your humor it is mostly harmless."
+    },
+    {
+      "q": "Is 😏 always sexual?",
+      "a": "No, but it frequently carries that implication, so readers tend to look for it. Smugness and “I know your secret” teasing are common non-sexual uses. If you do not want the suggestive reading, pick a different emoji with people you do not know well."
+    },
+    {
+      "q": "How should I reply to 😏?",
+      "a": "If you welcome the flirting, answer in kind with a tease or your own smirk. If you are unsure what they meant, ask lightly: “what's that face for?” If you are not interested, respond to the literal content and leave the emoji unacknowledged."
+    },
+    {
+      "q": "Is 😏 the same as 😒?",
+      "a": "They share side-glancing eyes but mean opposite things. 😏 smiles on one side and is flirty or smug. 😒 frowns and is annoyed or unimpressed. Mixing them up can turn a flirtatious message into a sulky one."
+    }
   ],
-  "related": ["winking-face", "smiling-face-with-horns", "unamused-face", "eyes", "face-with-raised-eyebrow", "smiling-face-with-sunglasses"]
+  "related": [
+    "winking-face",
+    "smiling-face-with-horns",
+    "unamused-face",
+    "eyes",
+    "face-with-raised-eyebrow",
+    "smiling-face-with-sunglasses"
+  ]
 }

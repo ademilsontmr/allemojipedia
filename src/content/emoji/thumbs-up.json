@@ -1,5 +1,6 @@
 {
   "slug": "thumbs-up",
+  "updated": "2026-12-19",
   "title": "Thumbs Up Emoji 👍 Meaning: Approval or Passive-Aggressive?",
   "description": "The 👍 thumbs up emoji means yes, got it or good job. Here is why younger users can read it as curt or sarcastic, and when it is the wrong reply to send.",
   "summary": "The 👍 thumbs up emoji means approval, agreement or simple acknowledgment: yes, sounds good, got it, nice work. It is one of the most common ways to answer a message without typing a word. Sent alone, though, some people, especially younger ones, read it as cold, dismissive or quietly annoyed.",
@@ -47,14 +48,14 @@
     { "slug": "check-mark-button", "difference": "✅ marks a task as done or an item as verified, with no emotional tone at all. 👍 is a human gesture, so it carries attitude, whether friendly, lukewarm or sarcastic, in a way a check mark does not." }
   ],
   "avoid": [
-    "Do not send a lone 👍 in reply to someone opening up about something painful or personal.",
+    "A lone 👍 in reply to someone opening up about something painful feels like a door closing.",
     "Skip it when a real decision is being requested and you have not actually decided, because it will be read as a firm yes.",
     "Be cautious with recipients from cultures where the raised thumb is traditionally a rude gesture."
   ],
-  "design": "The emoji shows a single hand in a loose fist with the thumb pointing straight up. Most platforms draw the hand from the back or side with the thumb toward the top of the frame, in default yellow unless a skin tone is chosen. Designs are consistent across Apple, Google, Samsung and Microsoft; the differences are limited to shading, the angle of the wrist and whether a cuff of forearm is visible.",
+  "design": "The emoji shows a single hand in a loose fist with the thumb pointing straight up. Most platforms draw the hand from the back or side with the thumb toward the top of the frame, in default yellow unless a skin tone is chosen. Designs are consistent across platforms; the differences are limited to shading, the angle of the wrist and whether a cuff of forearm is visible.",
   "faqs": [
     { "q": "Is the thumbs up emoji rude?", "a": "Not by intention in most cases, but it can feel rude. Many younger users find a lone 👍 dismissive or passive-aggressive, especially as a reply to a long message. With older relatives or in work chat it is almost always meant sincerely." },
-    { "q": "What does 👍 mean from a girl or a guy?", "a": "It means the same from anyone: acknowledgment without much enthusiasm. If you sent something flirty and received only a thumb, the person is being polite rather than engaged. If you sent logistics, it simply means yes." },
+    { "q": "What is the shortcode for 👍?", "a": "In Slack, GitHub and many other apps that use colon shortcodes, typing :+1: or :thumbsup: inserts 👍, and :-1: gives the thumbs down. In GitHub issues and pull requests it is a common reaction for showing agreement without adding a comment that notifies everyone." },
     { "q": "Can a thumbs up emoji count as agreeing to a contract?", "a": "It can. In a 2023 Saskatchewan case, a judge ruled that a 👍 sent in response to a contract photo was a valid acceptance, and the sender had to pay damages. Courts look at context, so do not use it casually on documents." },
     { "q": "What does the thumbs up reaction mean on iMessage and WhatsApp?", "a": "As a tapback or reaction, 👍 means “seen and agreed” and is lighter than sending the emoji as its own message. It is widely accepted as a way to acknowledge something without notifying everyone with a new reply." },
     { "q": "When was the thumbs up emoji added?", "a": "It was part of the original Unicode emoji set released in 2010 and has been on every major phone keyboard since emoji became standard. Skin tone options arrived later, letting users change the default yellow hand." }

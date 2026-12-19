@@ -9,28 +9,76 @@
     "It also has a literal side that the other pink hearts lack. A first ultrasound, a baby's heartbeat, a fitness tracker reading, or a post about heart health may use it to mean an actual pulse. For medical realism people now have 🫀, but 💓 remains the friendlier choice when the heartbeat in question is good news."
   ],
   "contexts": [
-    { "label": "From a crush", "body": "It is an encouraging sign. 💓 suggests you make their heart race, which is a physical, romantic kind of interest. People send it after a flirty exchange, a first kiss, or a photo they like. It is more specific about attraction than 💕 and softer than a red heart." },
-    { "label": "In texting", "body": "Use it for excitement you can feel: 'two days until I see you 💓.' Friends use it for thrilling news and for nervous anticipation. It adds energy to a message, so it fits upbeat moments better than calm, settled affection." },
-    { "label": "In fitness and health posts", "body": "Runners and gym-goers put it in captions about cardio sessions and heart-rate zones. Expectant parents use it when sharing that they heard a heartbeat at a scan. Health campaigns about blood pressure or heart disease use it to keep the tone approachable." }
+    {
+      "label": "From a crush",
+      "body": "It is an encouraging sign. 💓 suggests you make their heart race, which is a physical, romantic kind of interest. People send it after a flirty exchange, a first kiss, or a photo they like. It is more specific about attraction than 💕 and softer than a red heart."
+    },
+    {
+      "label": "In texting",
+      "body": "Use it for excitement you can feel: 'two days until I see you 💓.' Friends use it for thrilling news and for nervous anticipation. It adds energy to a message, so it fits upbeat moments better than calm, settled affection."
+    },
+    {
+      "label": "In fitness and health posts",
+      "body": "Runners and gym-goers put it in captions about cardio sessions and heart-rate zones. Expectant parents use it when sharing that they heard a heartbeat at a scan. Health campaigns about blood pressure or heart disease use it to keep the tone approachable."
+    }
   ],
   "examples": [
-    { "text": "He held my hand the whole movie 💓", "meaning": "A fluttery reaction to a romantic moment." },
-    { "text": "Boarding now, see you in three hours 💓", "meaning": "Excited anticipation about a reunion." },
-    { "text": "We heard the heartbeat today 💓", "meaning": "A literal reference to a baby's heartbeat at a prenatal visit." },
-    { "text": "Results come out at noon and my heart is going 💓💓", "meaning": "Nervous, pounding suspense." },
-    { "text": "5K done, heart rate through the roof 💓", "meaning": "Literal use after a workout." },
-    { "text": "Your voice notes do something to me 💓", "meaning": "Flirtatious admission of being affected by someone." }
+    {
+      "text": "He held my hand the whole movie 💓",
+      "meaning": "A fluttery reaction to a romantic moment."
+    },
+    {
+      "text": "Boarding now, see you in three hours 💓",
+      "meaning": "Excited anticipation about a reunion."
+    },
+    {
+      "text": "We heard the heartbeat today 💓",
+      "meaning": "A literal reference to a baby's heartbeat at a prenatal visit."
+    },
+    {
+      "text": "Results come out at noon and my heart is going 💓💓",
+      "meaning": "Nervous, pounding suspense."
+    },
+    {
+      "text": "5K done, heart rate through the roof 💓",
+      "meaning": "Literal use after a workout."
+    },
+    {
+      "text": "Your voice notes do something to me 💓",
+      "meaning": "Flirtatious admission of being affected by someone."
+    }
   ],
   "combos": [
-    { "combo": "💓🦋", "meaning": "Butterflies in the stomach over a crush." },
-    { "combo": "😳💓", "meaning": "Flustered with a pounding heart." },
-    { "combo": "🏃‍♀️💓", "meaning": "Cardio exercise and an elevated heart rate." },
-    { "combo": "👶💓", "meaning": "A baby's heartbeat or love for a newborn." }
+    {
+      "combo": "💓🦋",
+      "meaning": "Butterflies in the stomach over a crush."
+    },
+    {
+      "combo": "😳💓",
+      "meaning": "Flustered with a pounding heart."
+    },
+    {
+      "combo": "🏃‍♀️💓",
+      "meaning": "Cardio exercise and an elevated heart rate."
+    },
+    {
+      "combo": "👶💓",
+      "meaning": "A baby's heartbeat or love for a newborn."
+    }
   ],
   "confusedWith": [
-    { "slug": "growing-heart", "difference": "💗 is ringed by complete outlines and suggests feelings expanding. 💓 has a few arcs above it for a thumping beat. Choose beating for excitement and nerves, growing for being touched or growing fonder." },
-    { "slug": "anatomical-heart", "difference": "🫀 is a realistic organ with vessels, used for medicine, biology, and sometimes raw, literal emotion. 💓 is a stylized pink heart that keeps heartbeat references cute and romantic." },
-    { "slug": "revolving-hearts", "difference": "💞 shows two hearts circling each other and is about a mutual bond. 💓 is a single heart reacting, so it describes how one person feels in the moment." }
+    {
+      "slug": "growing-heart",
+      "difference": "💗 is ringed by complete outlines and suggests feelings expanding. 💓 has a few arcs above it for a thumping beat. Choose beating for excitement and nerves, growing for being touched or growing fonder."
+    },
+    {
+      "slug": "anatomical-heart",
+      "difference": "🫀 is a realistic organ with vessels, used for medicine, biology, and sometimes raw, literal emotion. 💓 is a stylized pink heart that keeps heartbeat references cute and romantic."
+    },
+    {
+      "slug": "revolving-hearts",
+      "difference": "💞 shows two hearts circling each other and is about a mutual bond. 💓 is a single heart reacting, so it describes how one person feels in the moment."
+    }
   ],
   "avoid": [
     "Do not use it when describing worrying symptoms like palpitations, because it makes a medical concern look cute.",
@@ -38,10 +86,30 @@
   ],
   "design": "A pink heart with curved lines near its upper edges indicating vibration or a pulse. Some vendors place arcs on both sides and others on one. The heart is usually a mid to bright pink. At small sizes it resembles the growing heart, and the short motion lines are the distinguishing feature.",
   "faqs": [
-    { "q": "What does 💓 mean from a guy?", "a": "He is saying you, or something you did, made his heart beat faster. It is a romantic and somewhat vulnerable choice. From a boyfriend it expresses ongoing excitement about you." },
-    { "q": "What does 💓 mean from a girl?", "a": "It usually signals butterflies, excitement, or strong affection. If it follows something you said, you had an effect on her. With friends she may use it for thrilling news of any kind." },
-    { "q": "Does 💓 mean heartbeat?", "a": "Yes. It is the emoji most often used for a heartbeat in a positive sense, both figuratively for love and literally for things like prenatal scans and workouts. Its common shortcode is 'heartbeat.'" },
-    { "q": "Is 💓 more romantic than 💕?", "a": "Slightly. 💕 is a relaxed sign of affection used widely among friends. 💓 implies a physical reaction, which points more toward attraction, though both can be friendly." }
+    {
+      "q": "What does 💓 mean from a guy or a girl?",
+      "a": "From either, it says you or something you did made their heart beat faster, a romantic and slightly vulnerable admission. It usually follows a flirty exchange, a photo or a first date. Between friends it can mark thrilling news instead, so look at what it answers."
+    },
+    {
+      "q": "Can I use 💓 for a baby's heartbeat?",
+      "a": "Yes, and many expecting parents do. Ultrasound announcements and pregnancy updates often pair 💓 with 👶 to say the baby's heartbeat was seen or heard. In that setting it reads as joy and relief, not romance, and nobody will mistake it for flirting."
+    },
+    {
+      "q": "Does 💓 mean heartbeat?",
+      "a": "Yes. It is the emoji most often used for a heartbeat in a positive sense, both figuratively for love and literally for things like prenatal scans and workouts. Its common shortcode is 'heartbeat.'"
+    },
+    {
+      "q": "Is 💓 more romantic than 💕?",
+      "a": "Slightly. 💕 is a relaxed sign of affection used widely among friends. 💓 implies a physical reaction, which points more toward attraction, though both can be friendly."
+    }
   ],
-  "related": ["growing-heart", "revolving-hearts", "anatomical-heart", "two-hearts", "sparkling-heart", "flushed-face"]
+  "related": [
+    "growing-heart",
+    "revolving-hearts",
+    "anatomical-heart",
+    "two-hearts",
+    "sparkling-heart",
+    "flushed-face"
+  ],
+  "updated": "2026-12-19"
 }

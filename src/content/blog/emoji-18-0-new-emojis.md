@@ -1,9 +1,10 @@
 ---
 title: "Emoji 18.0: All 9 New Emojis, From Pickle to Lighthouse"
 description: "Emoji 18.0 adds nine new emojis: cracking face, pickle, monarch butterfly, lighthouse, meteor, eraser, net with handle and two sideways thumbs. What each one is."
-dek: "Unicode's 2026 emoji release is one of the smallest yet: nine new characters, 19 with skin tones. Here is what each one shows, what it is likely to be used for, and when it will reach your phone."
+dek: "Unicode's 2026 emoji release adds nine new emojis, 19 characters counting skin tones. Here is what each one shows, what it is likely to be used for, and when it will reach your phone."
 category: "Unicode Emoji Update"
 pubDate: 2026-11-24
+updatedDate: 2026-12-19
 hero: "🦋 🥒 ☄️ 👍 🌠 🫠"
 keywords: ["emoji 18.0", "new emojis 2027", "emoji 18.0 list", "pickle emoji", "cracking face emoji"]
 sources:
@@ -34,7 +35,7 @@ They are approved, but you probably cannot send them yet. Phone and computer mak
 
 The two thumbs each come in the five standard skin tones, which accounts for the other ten characters. Every other new emoji is a single character with no variants.
 
-We have not pasted the new characters into this article on purpose: on most devices today they would only display as boxes.
+Code points, names, keywords, sections and proposal numbers above are taken from the Unicode Consortium's [Emoji Recently Added, v18.0](https://www.unicode.org/emoji/charts-18.0/emoji-released.html) chart. We have not pasted the new characters into this article on purpose: on most devices today they would only display as boxes.
 
 ## The faces and hands
 

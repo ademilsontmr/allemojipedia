@@ -1,5 +1,6 @@
 {
   "slug": "star-struck",
+  "updated": "2026-12-19",
   "title": "Star-Struck Emoji 🤩 Meaning: Starry Eyes and Pure Hype",
   "description": "The star-struck emoji 🤩 has stars for eyes and a huge grin: amazed, thrilled, or dazzled by someone or something impressive. See when to use it over heart eyes.",
   "summary": "The 🤩 star-struck emoji shows a grinning face with stars for eyes. It means the sender is amazed, thrilled, or dazzled: by a celebrity, a performance, exciting news, or something that looks spectacular. It expresses excitement and admiration without the romantic tone of heart eyes.",
@@ -24,34 +25,92 @@
     }
   ],
   "examples": [
-    { "text": "WE GOT FLOOR SEATS 🤩", "meaning": "Thrilled about landing great concert tickets." },
-    { "text": "She actually replied to my comment 🤩", "meaning": "Star-struck that a celebrity or idol noticed them." },
-    { "text": "You look incredible in that dress 🤩", "meaning": "Dazzled by how glamorous someone looks." },
-    { "text": "First day at the new office tomorrow 🤩", "meaning": "Excited and looking forward to something new." },
-    { "text": "The fireworks over the harbor 🤩", "meaning": "Awed by a spectacular sight." },
-    { "text": "Your portfolio is unreal 🤩", "meaning": "Strong admiration for someone's work." }
+    {
+      "text": "WE GOT FLOOR SEATS 🤩",
+      "meaning": "Thrilled about landing great concert tickets."
+    },
+    {
+      "text": "She actually replied to my comment 🤩",
+      "meaning": "Star-struck that a celebrity or idol noticed them."
+    },
+    {
+      "text": "You look incredible in that dress 🤩",
+      "meaning": "Dazzled by how glamorous someone looks."
+    },
+    {
+      "text": "First day at the new office tomorrow 🤩",
+      "meaning": "Excited and looking forward to something new."
+    },
+    {
+      "text": "The fireworks over the harbor 🤩",
+      "meaning": "Awed by a spectacular sight."
+    },
+    {
+      "text": "Your portfolio is unreal 🤩",
+      "meaning": "Strong admiration for someone's work."
+    }
   ],
   "combos": [
-    { "combo": "🤩✨", "meaning": "Dazzling; glamorous look or magical moment." },
-    { "combo": "🤩🎉", "meaning": "Exciting news worth celebrating." },
-    { "combo": "🤩🙌", "meaning": "Amazed praise for an achievement." },
-    { "combo": "🤩🎤", "meaning": "Concert excitement or awe at a live performance." }
+    {
+      "combo": "🤩✨",
+      "meaning": "Dazzling; glamorous look or magical moment."
+    },
+    {
+      "combo": "🤩🎉",
+      "meaning": "Exciting news worth celebrating."
+    },
+    {
+      "combo": "🤩🙌",
+      "meaning": "Amazed praise for an achievement."
+    },
+    {
+      "combo": "🤩🎤",
+      "meaning": "Concert excitement or awe at a live performance."
+    }
   ],
   "confusedWith": [
-    { "slug": "smiling-face-with-heart-eyes", "difference": "😍 has hearts for eyes and signals love or attraction. 🤩 has stars and signals amazement and excitement. Use 🤩 when something is impressive and 😍 when it is lovable or gorgeous. 🤩 is the safer compliment for non-romantic relationships." },
-    { "slug": "dizzy", "difference": "💫 is a star with an orbit arc that originally stood for dizziness and is now mostly decorative. It is a symbol, not a reaction. 🤩 is a face showing someone dazzled." },
-    { "slug": "exploding-head", "difference": "🤯 means mind blown: shock, disbelief, or something too much to process. 🤩 is delighted amazement. A plot twist gets 🤯; a perfect performance gets 🤩." }
+    {
+      "slug": "smiling-face-with-heart-eyes",
+      "difference": "😍 has hearts for eyes and signals love or attraction. 🤩 has stars and signals amazement and excitement. Use 🤩 when something is impressive and 😍 when it is lovable or gorgeous. 🤩 is the safer compliment for non-romantic relationships."
+    },
+    {
+      "slug": "dizzy",
+      "difference": "💫 is a star with an orbit arc that originally stood for dizziness and is now mostly decorative. It is a symbol, not a reaction. 🤩 is a face showing someone dazzled."
+    },
+    {
+      "slug": "exploding-head",
+      "difference": "🤯 means mind blown: shock, disbelief, or something too much to process. 🤩 is delighted amazement. A plot twist gets 🤯; a perfect performance gets 🤩."
+    }
   ],
   "avoid": [
     "Don't use it in response to bad or sensitive news, where sparkling excitement is plainly wrong.",
     "Avoid piling several into professional announcements, which starts to read like a sales email."
   ],
-  "design": "A yellow face with a wide open grin and two large stars in place of eyes. The stars are yellow-orange on some platforms and a different shade, often with a highlight, on others so they stand out against the face. Apple, Google, Samsung, and Microsoft all keep the same structure; the mouth usually shows a row of upper teeth.",
+  "design": "A yellow face with a wide open grin and two large stars in place of eyes. The stars are yellow-orange on some platforms and a different shade, often with a highlight, on others so they stand out against the face. The structure is consistent across designs, and the mouth usually shows a row of upper teeth.",
   "faqs": [
-    { "q": "What is the difference between 🤩 and 😍?", "a": "Stars versus hearts. 🤩 says you are amazed or excited; 😍 says you are in love with what you see. 🤩 fits achievements, events, and glamour. 😍 fits beauty and attraction." },
-    { "q": "Is 🤩 flirty?", "a": "Not especially. Calling someone 🤩 is a compliment on how impressive they look, and it can be part of flirting, but it lacks the romantic signal of hearts or kisses. It is commonly sent between friends and colleagues." },
-    { "q": "What does 🤩 mean from a guy or a girl?", "a": "Excitement or admiration. If it is about your photo, they think you look fantastic. If it is about your news, they are thrilled for you. Any romantic meaning would come from the rest of the conversation." },
-    { "q": "When was the star-struck emoji added?", "a": "It was introduced in 2017 as part of Emoji 5.0. It gave people a way to show excitement that was distinct from the love implied by heart eyes." }
+    {
+      "q": "What is the difference between 🤩 and 😍?",
+      "a": "Stars versus hearts. 🤩 says you are amazed or excited; 😍 says you are in love with what you see. 🤩 fits achievements, events, and glamour. 😍 fits beauty and attraction."
+    },
+    {
+      "q": "Is 🤩 flirty?",
+      "a": "Not especially. Calling someone 🤩 is a compliment on how impressive they look, and it can be part of flirting, but it lacks the romantic signal of hearts or kisses. It is commonly sent between friends and colleagues."
+    },
+    {
+      "q": "What does 🤩 mean on a celebrity's post?",
+      "a": "In comments under a celebrity, it is a fan's awe: they are dazzled by a look, a performance or an announcement. Under a fan's photo with that celebrity, it says “I can't believe you met them.” It is admiration rather than romance, which is why it appears so freely in fandom spaces."
+    },
+    {
+      "q": "When was the star-struck emoji added?",
+      "a": "It was introduced in 2017 as part of Emoji 5.0. It gave people a way to show excitement that was distinct from the love implied by heart eyes."
+    }
   ],
-  "related": ["smiling-face-with-heart-eyes", "glowing-star", "sparkles", "partying-face", "exploding-head", "grinning-face-with-big-eyes"]
+  "related": [
+    "smiling-face-with-heart-eyes",
+    "glowing-star",
+    "sparkles",
+    "partying-face",
+    "exploding-head",
+    "grinning-face-with-big-eyes"
+  ]
 }

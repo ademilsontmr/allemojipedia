@@ -3,6 +3,7 @@ title: "Heart Emoji Colors: What Every Heart Means and Who Gets It"
 description: "What each heart emoji color means, from red and pink to black, white and grey, plus the heart variants like 💕 and ❤️‍🔥 and who it is safe to send each one to."
 excerpt: "Red is romance, yellow is friendship, black is dry humor or grief. A color-by-color guide to every heart emoji and the right person to send each one to."
 pubDate: 2026-11-19
+updatedDate: 2026-12-19
 category: "Meanings"
 heroEmoji: "💜"
 keyTakeaways:
@@ -32,8 +33,6 @@ keywords:
 ---
 
 The red heart means love, most often romantic love, and it is the only heart color with a meaning nearly everyone agrees on. Every other color is a way of adjusting that message: warmer or cooler, friendlier, sadder, more ironic, or matched to a team, a cause or a photo. The color tells the reader how much romance to assume.
-
-Below is what each color and each heart variant signals, how the meaning shifts with the person you are sending it to, and the special cases where an app or a fandom has given a heart its own definition.
 
 ## Heart colors at a glance
 
@@ -93,7 +92,7 @@ One app-specific meaning is worth knowing. On Snapchat, a yellow heart next to a
 
 **Green.** The [green heart](/emojis/green-heart/) is tied to the natural world: plants, hiking, healthy food, environmental causes, St. Patrick's Day. It can also hint at envy, borrowing the "green with jealousy" idiom, but that use is occasional and usually a joke.
 
-**Blue.** The [blue heart](/emojis/blue-heart/) signals trust, loyalty and calm support. It is the least romantic of the saturated colors, which is why brands use it freely and why friends, especially male friends, often choose it over red. It is also common for water, sky and autism awareness posts.
+**Blue.** The [blue heart](/emojis/blue-heart/) signals trust, loyalty and calm support. It is the least romantic of the saturated colors, which is why brands use it freely and why it is a common pick between friends who want warmth without romance. It is also common for water, sky and ocean posts. Some autism awareness campaigns use blue, but many autistic people dispute that branding and prefer other symbols, so do not assume a blue heart refers to autism.
 
 **Light blue.** The light blue heart, added alongside pink and grey, is softer still. It shows up with winter scenes, baby announcements, and pastel feeds.
 

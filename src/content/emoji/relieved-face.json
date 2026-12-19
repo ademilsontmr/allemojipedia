@@ -1,5 +1,6 @@
 {
   "slug": "relieved-face",
+  "updated": "2026-12-19",
   "title": "Relieved Face Emoji 😌 Meaning: Calm, Content or Smug",
   "description": "The relieved face emoji 😌 looks peaceful: relief, calm and quiet contentment. Online it also means serene smugness or pretending to be unbothered.",
   "summary": "😌 has closed eyes and a small, gentle smile. It means relief, calm or contentment: the feeling after a worry lifts or when everything is in order. It is also widely used for smug satisfaction and for ironically acting serene and unbothered.",
@@ -19,8 +20,8 @@
       "body": "Wellness, skincare and cozy-evening content uses it sincerely. Elsewhere it is mostly the smug or ironic version, captioning humble brags, “delulu” optimism and unapologetic choices. A caption that sounds unhinged followed by 😌 is a joke about being calmly at ease with nonsense."
     },
     {
-      "label": "From a crush",
-      "body": "It usually signals comfort. “Tonight was really nice 😌” means they came away happy and relaxed. In banter it can be smug, enjoying a win in your teasing. It is warm but mild, so do not expect it to carry romantic weight without other signs."
+      "label": "In sports",
+      "body": "After a nervy win, a saved penalty or a lead held through the final minutes, fans post 😌 to mark the moment their heart rate finally comes down. It also works smugly, when a bold prediction comes true or a rival stumbles. The calm face says the stress is over and the sender is now enjoying the quiet."
     },
     {
       "label": "At work",
@@ -28,23 +29,62 @@
     }
   ],
   "examples": [
-    { "text": "Last exam done. Summer starts now 😌", "meaning": "Relief and contentment after pressure ends." },
-    { "text": "Rain outside, tea, blanket, book 😌", "meaning": "Peaceful and cozy." },
-    { "text": "Turns out I was right all along 😌", "meaning": "Calm, satisfied gloating." },
-    { "text": "Spent my rent money on concert tickets 😌", "meaning": "Ironic serenity about a questionable decision." },
-    { "text": "Doctor says everything looks normal 😌", "meaning": "Real relief after a worry." },
-    { "text": "Muted the group chat. Bliss 😌", "meaning": "Enjoying quiet after removing an irritation." }
+    {
+      "text": "Last exam done. Summer starts now 😌",
+      "meaning": "Relief and contentment after pressure ends."
+    },
+    {
+      "text": "Rain outside, tea, blanket, book 😌",
+      "meaning": "Peaceful and cozy."
+    },
+    {
+      "text": "Turns out I was right all along 😌",
+      "meaning": "Calm, satisfied gloating."
+    },
+    {
+      "text": "Spent my rent money on concert tickets 😌",
+      "meaning": "Ironic serenity about a questionable decision."
+    },
+    {
+      "text": "Doctor says everything looks normal 😌",
+      "meaning": "Real relief after a worry."
+    },
+    {
+      "text": "Muted the group chat. Bliss 😌",
+      "meaning": "Enjoying quiet after removing an irritation."
+    }
   ],
   "combos": [
-    { "combo": "😌✨", "meaning": "Thriving and at peace, often with a touch of irony or self-congratulation." },
-    { "combo": "😌🙏", "meaning": "Grateful relief; thankful that things worked out." },
-    { "combo": "😌💅", "meaning": "Smug and unbothered after a petty win or a bold choice." },
-    { "combo": "😌🛁", "meaning": "Relaxing, self-care time." }
+    {
+      "combo": "😌✨",
+      "meaning": "Thriving and at peace, often with a touch of irony or self-congratulation."
+    },
+    {
+      "combo": "😌🙏",
+      "meaning": "Grateful relief; thankful that things worked out."
+    },
+    {
+      "combo": "😌💅",
+      "meaning": "Smug and unbothered after a petty win or a bold choice."
+    },
+    {
+      "combo": "😌🛁",
+      "meaning": "Relaxing, self-care time."
+    }
   ],
   "confusedWith": [
-    { "slug": "pensive-face", "difference": "😔 has the same closed, downturned eyes but a frowning mouth, and it means sad or regretful. 😌 smiles. At small sizes they look alike, and mixing them up turns “I'm at peace” into “I'm down,” or the reverse." },
-    { "slug": "smiling-face-with-smiling-eyes", "difference": "😊 smiles with rosy cheeks and upturned eyes, showing warm happiness directed at someone. 😌 is inward and tranquil, with eyes resting. 😊 says “I'm glad”; 😌 says “I'm at ease.”" },
-    { "slug": "face-exhaling", "difference": "😮‍💨 shows the sigh as it happens, with effort or stress still visible. 😌 is what comes after the sigh. Use the exhale for “phew, that was close” and the relieved face for “all is well now.”" }
+    {
+      "slug": "pensive-face",
+      "difference": "😔 has the same closed, downturned eyes but a frowning mouth, and it means sad or regretful. 😌 smiles. At small sizes they look alike, and mixing them up turns “I'm at peace” into “I'm down,” or the reverse."
+    },
+    {
+      "slug": "smiling-face-with-smiling-eyes",
+      "difference": "😊 smiles with rosy cheeks and upturned eyes, showing warm happiness directed at someone. 😌 is inward and tranquil, with eyes resting. 😊 says “I'm glad”; 😌 says “I'm at ease.”"
+    },
+    {
+      "slug": "face-exhaling",
+      "difference": "😮‍💨 shows the sigh as it happens, with effort or stress still visible. 😌 is what comes after the sigh. Use the exhale for “phew, that was close” and the relieved face for “all is well now.”"
+    }
   ],
   "avoid": [
     "Do not send it after someone else's failure or bad news, because the contented smile looks like gloating.",
@@ -53,11 +93,33 @@
   ],
   "design": "A yellow face with eyes closed in soft downward curves, relaxed eyebrows and a small closed-mouth smile. Many versions tilt the brows slightly outward, giving a look of release. Designs are consistent across platforms. Its eyes are nearly identical to those of the pensive face, and the mouth is what tells the two apart.",
   "faqs": [
-    { "q": "Is 😌 happy or sad?", "a": "Happy, in a quiet way. It shows relief, calm or satisfaction. People sometimes mistake it for sadness because the eyes are closed and angled down, but the mouth is smiling. The sad look-alike is 😔." },
-    { "q": "What does 😌 mean from a girl or a guy?", "a": "They feel content, relieved or a little pleased with themselves. After spending time together, it suggests they enjoyed it. After a teasing exchange, it is a smug “I win.” It is positive either way." },
-    { "q": "Why do people use 😌 sarcastically?", "a": "The calm face is funny next to a statement that is anything but calm. Writing something reckless or petty and adding 😌 makes it sound like a wise, serene choice. It is a popular form of deadpan humor online." },
-    { "q": "How is 😌 different from 😊?", "a": "😊 is warm and outward: happy, grateful, a bit shy. 😌 is settled and inward: relieved, peaceful or self-satisfied. Thank someone with 😊; describe finishing a hard week with 😌." },
-    { "q": "Does 😌 mean someone is smug?", "a": "Sometimes. After a boast, a correct prediction or a comeback, it is a satisfied little smile and reads as smug on purpose. After stress or good news, it is simple relief. The sentence it follows makes the difference." }
+    {
+      "q": "Is 😌 happy or sad?",
+      "a": "Happy, in a quiet way. It shows relief, calm or satisfaction. People sometimes mistake it for sadness because the eyes are closed and angled down, but the mouth is smiling. The sad look-alike is 😔."
+    },
+    {
+      "q": "What does 😌 mean at bedtime?",
+      "a": "Sent with “goodnight” or a photo of a freshly made bed, it means the day is done and the sender is settling in, comfortable and content. Friends and partners use it as a peaceful sign-off. There is no sarcasm here; the closed-eye smile simply looks like someone drifting off happy."
+    },
+    {
+      "q": "Why do people use 😌 sarcastically?",
+      "a": "The calm face is funny next to a statement that is anything but calm. Writing something reckless or petty and adding 😌 makes it sound like a wise, serene choice. It is a popular form of deadpan humor online."
+    },
+    {
+      "q": "How is 😌 different from 😊?",
+      "a": "😊 is warm and outward: happy, grateful, a bit shy. 😌 is settled and inward: relieved, peaceful or self-satisfied. Thank someone with 😊; describe finishing a hard week with 😌."
+    },
+    {
+      "q": "Does 😌 mean someone is smug?",
+      "a": "Sometimes. After a boast, a correct prediction or a comeback, it is a satisfied little smile and reads as smug on purpose. After stress or good news, it is simple relief. The sentence it follows makes the difference."
+    }
   ],
-  "related": ["face-exhaling", "pensive-face", "smiling-face-with-smiling-eyes", "sparkles", "nail-polish", "sad-but-relieved-face"]
+  "related": [
+    "face-exhaling",
+    "pensive-face",
+    "smiling-face-with-smiling-eyes",
+    "sparkles",
+    "nail-polish",
+    "sad-but-relieved-face"
+  ]
 }

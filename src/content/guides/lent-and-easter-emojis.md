@@ -3,6 +3,7 @@ title: "Lent and Easter Emojis: Ash Wednesday to Easter Sunday"
 description: "Emojis for Lent, Holy Week and Easter 2027: Ash Wednesday, purple for Lent, Palm Sunday, Good Friday, He is risen captions, and the Easter season to Pentecost."
 excerpt: "Which emojis fit each day from Ash Wednesday (February 10, 2027) to Easter Sunday (March 28) and Pentecost, with respectful captions and what not to post."
 pubDate: 2026-11-19
+updatedDate: 2026-12-19
 category: "Holidays"
 heroEmoji: "✝️"
 keyTakeaways:
@@ -214,9 +215,9 @@ The season closes with Pentecost (May 16, 2027), which commemorates the Holy Spi
 
 "Come, Holy Spirit 🕊️🔥" is the classic caption, and it suits confirmations too, many of which are scheduled in the Easter season. Remember that 🔥 alone means "amazing" in everyday slang, so the dove beside it keeps the meaning clear.
 
-## Quick rule of thumb for each day
+## A day-by-day checklist before you post
 
-Use this as a checklist before you post:
+One line per day of the season:
 
 1. **Ash Wednesday:** ✝️ plus a purple or grey heart. No food jokes.
 2. **Lent:** 💜 🙏 and a sign for what you gave up. Hold the Alleluia.

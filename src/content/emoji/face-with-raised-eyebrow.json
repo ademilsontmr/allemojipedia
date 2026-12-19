@@ -1,5 +1,6 @@
 {
   "slug": "face-with-raised-eyebrow",
+  "updated": "2026-12-19",
   "title": "Raised Eyebrow Emoji 🤨 Meaning: Sus, Doubt, Side-Eye",
   "description": "The raised eyebrow emoji 🤨 is the “excuse me, what?” face: suspicion, disbelief or silent judgment. See how it's used in texts and memes like 🤨📸, and how to reply.",
   "summary": "🤨 has one eyebrow cocked high above a flat mouth. It means suspicion, disbelief or disapproval: “that sounds off,” “are you serious?” or “why would you say that?” Online it is the standard reaction to anything strange, suggestive or sus.",
@@ -19,8 +20,8 @@
       "body": "It marks content as sus or as having an unintended double meaning. Comment sections use 🤨📸 as a running joke whenever a creator says something that could be taken the wrong way. In gaming chats it accuses a player of acting shady, lying about their role or getting improbably lucky."
     },
     {
-      "label": "From a crush",
-      "body": "🤨 is not romantic, but it shows up in flirty banter as mock suspicion: “you ‘just happened’ to be at my gym? 🤨.” That is teasing, and it invites a clever comeback. If it follows something you said sincerely, though, they may really be puzzled or put off, so explain what you meant."
+      "label": "In memes",
+      "body": "🤨 is the typed stand-in for raised-eyebrow reaction images, most famously Dwayne Johnson's, which became a “sus” meme on TikTok paired with a dramatic sound effect. Sending the emoji summons that same beat of exaggerated suspicion after an odd comment or an accidental double meaning. It works as a punchline, and nobody expects a serious reply to it."
     },
     {
       "label": "At work",
@@ -28,23 +29,62 @@
     }
   ],
   "examples": [
-    { "text": "You “forgot” your wallet again? 🤨", "meaning": "Doubting an excuse that has been used too many times." },
-    { "text": "Why do you know so much about how to disappear 🤨", "meaning": "Joking that a friend's knowledge is suspicious." },
-    { "text": "🤨📸", "meaning": "“Caught in 4K”; reacting to a message that sounds questionable out of context." },
-    { "text": "He said he's “not really a dog person” 🤨", "meaning": "Disapproving of someone's opinion or seeing it as a red flag." },
-    { "text": "Free cruise, just need your card details 🤨", "meaning": "Recognizing an offer as a probable scam." },
-    { "text": "You got up at 5am to go running? Voluntarily? 🤨", "meaning": "Playful disbelief at behavior the sender finds unthinkable." }
+    {
+      "text": "You “forgot” your wallet again? 🤨",
+      "meaning": "Doubting an excuse that has been used too many times."
+    },
+    {
+      "text": "Why do you know so much about how to disappear 🤨",
+      "meaning": "Joking that a friend's knowledge is suspicious."
+    },
+    {
+      "text": "🤨📸",
+      "meaning": "“Caught in 4K”; reacting to a message that sounds questionable out of context."
+    },
+    {
+      "text": "He said he's “not really a dog person” 🤨",
+      "meaning": "Disapproving of someone's opinion or seeing it as a red flag."
+    },
+    {
+      "text": "Free cruise, just need your card details 🤨",
+      "meaning": "Recognizing an offer as a probable scam."
+    },
+    {
+      "text": "You got up at 5am to go running? Voluntarily? 🤨",
+      "meaning": "Playful disbelief at behavior the sender finds unthinkable."
+    }
   ],
   "combos": [
-    { "combo": "🤨📸", "meaning": "Caught in 4K: something suspicious or embarrassing was said and has been noted." },
-    { "combo": "🤨❓", "meaning": "Open confusion and doubt, asking the other person to explain themselves." },
-    { "combo": "🤨🚩", "meaning": "The sender has spotted a red flag in someone's behavior." },
-    { "combo": "🤨🤔", "meaning": "Suspicious and still trying to work out what is really going on." }
+    {
+      "combo": "🤨📸",
+      "meaning": "Caught in 4K: something suspicious or embarrassing was said and has been noted."
+    },
+    {
+      "combo": "🤨❓",
+      "meaning": "Open confusion and doubt, asking the other person to explain themselves."
+    },
+    {
+      "combo": "🤨🚩",
+      "meaning": "The sender has spotted a red flag in someone's behavior."
+    },
+    {
+      "combo": "🤨🤔",
+      "meaning": "Suspicious and still trying to work out what is really going on."
+    }
   ],
   "confusedWith": [
-    { "slug": "thinking-face", "difference": "🤔 props a hand on its chin and leaves room for real consideration. 🤨 has no hand and no hesitation; it is straightforward doubt or disapproval. 🤔 says “hmm, let me think,” while 🤨 says “I don't buy it.”" },
-    { "slug": "face-with-monocle", "difference": "🧐 inspects something closely and often reads as curious or mock-scholarly. 🤨 is not investigating, it is reacting. One leans in for a better look; the other pulls back in suspicion." },
-    { "slug": "unamused-face", "difference": "😒 looks away with a frown and expresses annoyance or boredom. 🤨 looks straight at you and questions what you said. 😒 is “I'm irritated”; 🤨 is “explain yourself.”" }
+    {
+      "slug": "thinking-face",
+      "difference": "🤔 props a hand on its chin and leaves room for real consideration. 🤨 has no hand and no hesitation; it is straightforward doubt or disapproval. 🤔 says “hmm, let me think,” while 🤨 says “I don't buy it.”"
+    },
+    {
+      "slug": "face-with-monocle",
+      "difference": "🧐 inspects something closely and often reads as curious or mock-scholarly. 🤨 is not investigating, it is reacting. One leans in for a better look; the other pulls back in suspicion."
+    },
+    {
+      "slug": "unamused-face",
+      "difference": "😒 looks away with a frown and expresses annoyance or boredom. 🤨 looks straight at you and questions what you said. 😒 is “I'm irritated”; 🤨 is “explain yourself.”"
+    }
   ],
   "avoid": [
     "Do not send it when someone shares something personal about their identity, health or feelings, since it reads as judgment.",
@@ -53,11 +93,33 @@
   ],
   "design": "A yellow face with one eyebrow arched high, the other lowered or level, wide eyes looking straight ahead, and a short, flat or slightly frowning mouth. Its formal Unicode name is simply a face with one eyebrow raised. Vendors disagree on which brow goes up and how stern the mouth looks, yet the skeptical expression comes through on every platform.",
   "faqs": [
-    { "q": "What does 🤨📸 mean?", "a": "It is shorthand for “caught in 4K.” The raised eyebrow notices something suspicious, embarrassing or suggestive, and the camera flash pretends to capture proof. It is almost always a joke, used when a message sounds wrong out of context." },
-    { "q": "Is 🤨 rude?", "a": "It is blunt. Between friends it is teasing. Sent to someone who was being sincere, it can feel like being judged or called a liar. Because it gives no reason for the doubt, add words when you do not want to seem dismissive." },
-    { "q": "What does 🤨 mean from a girl or a guy?", "a": "They are questioning something: your story, your phrasing or your choices. In banter it is mock suspicion and a prompt to keep joking. If the conversation was serious, they may have misread you or disagree, and a short clarification helps." },
-    { "q": "Is 🤨 the same as “sus”?", "a": "Very nearly. “Sus” means suspicious or shady, and 🤨 is the face people attach to it. The emoji is broader, covering disbelief and disapproval as well, but when someone replies 🤨 to odd behavior, “that's sus” is what they mean." },
-    { "q": "When was the raised eyebrow emoji added?", "a": "🤨 joined the emoji set in 2017, alongside 🤫, 🤭, 🤪 and 🧐. Before then, people typically used 😒 or 🤔 to express doubt." }
+    {
+      "q": "What does 🤨📸 mean?",
+      "a": "It is shorthand for “caught in 4K.” The raised eyebrow notices something suspicious, embarrassing or suggestive, and the camera flash pretends to capture proof. It is almost always a joke, used when a message sounds wrong out of context."
+    },
+    {
+      "q": "Is 🤨 rude?",
+      "a": "It is blunt. Between friends it is teasing. Sent to someone who was being sincere, it can feel like being judged or called a liar. Because it gives no reason for the doubt, add words when you do not want to seem dismissive."
+    },
+    {
+      "q": "How should I reply to 🤨?",
+      "a": "Clarify or play along. If you said something that sounds odd out of context, a quick explanation or a joke admitting how it sounded works. If you made a doubtful claim, back it up. If the conversation was serious and the 🤨 feels dismissive, it is fair to ask what they disagree with."
+    },
+    {
+      "q": "Is 🤨 the same as “sus”?",
+      "a": "Very nearly. “Sus” means suspicious or shady, and 🤨 is the face people attach to it. The emoji is broader, covering disbelief and disapproval as well, but when someone replies 🤨 to odd behavior, “that's sus” is what they mean."
+    },
+    {
+      "q": "When was the raised eyebrow emoji added?",
+      "a": "🤨 joined the emoji set in 2017, alongside 🤫, 🤭, 🤪 and 🧐. Before then, people typically used 😒 or 🤔 to express doubt."
+    }
   ],
-  "related": ["thinking-face", "face-with-monocle", "unamused-face", "face-with-rolling-eyes", "eyes", "neutral-face"]
+  "related": [
+    "thinking-face",
+    "face-with-monocle",
+    "unamused-face",
+    "face-with-rolling-eyes",
+    "eyes",
+    "neutral-face"
+  ]
 }

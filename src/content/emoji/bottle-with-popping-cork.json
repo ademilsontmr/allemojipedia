@@ -23,23 +23,62 @@
     }
   ],
   "examples": [
-    { "text": "WE WON THE LEAGUE 🍾🍾🍾", "meaning": "Ecstatic celebration of a championship." },
-    { "text": "Signed the lease on the new studio today 🍾", "meaning": "Announcing a business or personal milestone." },
-    { "text": "10... 9... 8... 🍾🎆", "meaning": "Counting down to midnight on New Year's Eve." },
-    { "text": "If I pass the bar exam, we're popping 🍾", "meaning": "Promising a celebration if a hoped-for result comes through." },
-    { "text": "Inbox zero for the first time since 2019 🍾", "meaning": "Humorously celebrating a small accomplishment." },
-    { "text": "Bride squad is ready 🍾👰", "meaning": "A bachelorette party getting started." }
+    {
+      "text": "WE WON THE LEAGUE 🍾🍾🍾",
+      "meaning": "Ecstatic celebration of a championship."
+    },
+    {
+      "text": "Signed the lease on the new studio today 🍾",
+      "meaning": "Announcing a business or personal milestone."
+    },
+    {
+      "text": "10... 9... 8... 🍾🎆",
+      "meaning": "Counting down to midnight on New Year's Eve."
+    },
+    {
+      "text": "If I pass the bar exam, we're popping 🍾",
+      "meaning": "Promising a celebration if a hoped-for result comes through."
+    },
+    {
+      "text": "Inbox zero for the first time since 2019 🍾",
+      "meaning": "Humorously celebrating a small accomplishment."
+    },
+    {
+      "text": "Bride squad is ready 🍾👰",
+      "meaning": "A bachelorette party getting started."
+    }
   ],
   "combos": [
-    { "combo": "🍾🥂", "meaning": "Opening champagne and toasting; a full celebration." },
-    { "combo": "🍾🎉", "meaning": "A party or exciting news." },
-    { "combo": "🍾🏆", "meaning": "Celebrating a title or major win." },
-    { "combo": "🍾🎆", "meaning": "New Year's Eve." }
+    {
+      "combo": "🍾🥂",
+      "meaning": "Opening champagne and toasting; a full celebration."
+    },
+    {
+      "combo": "🍾🎉",
+      "meaning": "A party or exciting news."
+    },
+    {
+      "combo": "🍾🏆",
+      "meaning": "Celebrating a title or major win."
+    },
+    {
+      "combo": "🍾🎆",
+      "meaning": "New Year's Eve."
+    }
   ],
   "confusedWith": [
-    { "slug": "clinking-glasses", "difference": "🥂 is the graceful toast, suitable for formal congratulations. 🍾 is the noisy opening of the bottle and conveys more energy and excitement. Many messages use both in sequence." },
-    { "slug": "party-popper", "difference": "🎉 is the all-purpose celebration emoji with no alcohol involved. 🍾 implies a bigger, more adult occasion and a real drink being poured." },
-    { "slug": "sake", "difference": "🍶 is a Japanese sake flask and cup. It is a bottle of alcohol too, but it signals Japanese dining and quiet drinking, not Western-style celebration." }
+    {
+      "slug": "clinking-glasses",
+      "difference": "🥂 is the graceful toast, suitable for formal congratulations. 🍾 is the noisy opening of the bottle and conveys more energy and excitement. Many messages use both in sequence."
+    },
+    {
+      "slug": "party-popper",
+      "difference": "🎉 is the all-purpose celebration emoji with no alcohol involved. 🍾 implies a bigger, more adult occasion and a real drink being poured."
+    },
+    {
+      "slug": "sake",
+      "difference": "🍶 is a Japanese sake flask and cup. It is a bottle of alcohol too, but it signals Japanese dining and quiet drinking, not Western-style celebration."
+    }
   ],
   "avoid": [
     "Avoid celebrating with it in front of people affected badly by the same news, such as colleagues who lost out.",
@@ -48,11 +87,34 @@
   ],
   "design": "A dark green champagne bottle with gold foil at the neck is shown tilted, its cork shooting out with a spray of foam or bubbles. Labels differ in color and shape among vendors, and some add motion lines or sparkles. The flying cork is depicted on all major platforms and is the defining element.",
   "faqs": [
-    { "q": "What does 🍾 mean from a guy or girl?", "a": "They are celebrating or think you should be. It typically follows good news or precedes a night out. In a sexually explicit conversation it could be innuendo, but in normal use it only means a party or a win." },
-    { "q": "🍾 or 🥂: how are they different?", "a": "The bottle is the pop; the glasses are the toast. 🍾 shows excitement and the start of festivities, while 🥂 expresses congratulations and good wishes. For a restrained or professional message, the glasses are the gentler option." },
-    { "q": "Does 🍾 have a sexual meaning?", "a": "Occasionally. The erupting bottle can represent ejaculation in explicit exchanges, usually together with other suggestive emojis. This is uncommon. Without that context, people will read it as plain celebration." },
-    { "q": "Is 🍾 only for champagne?", "a": "The design is a champagne-style bottle, but people use it for any sparkling wine and for celebration in general. It often appears where no bottle exists at all, as a way of saying “this deserves a party.”" },
-    { "q": "When was the champagne emoji added?", "a": "It was released in 2015 with Emoji 1.0, giving people a dedicated celebration bottle one year before the clinking champagne glasses arrived." }
+    {
+      "q": "What does “pop bottles” 🍾 mean?",
+      "a": "It means celebrating big, the way people open or spray champagne after a win or at a club. The phrase comes from nightlife slang for ordering bottles at a party. In texts, “we're popping bottles tonight 🍾” usually just means a celebration is planned, whether or not real champagne is involved."
+    },
+    {
+      "q": "🍾 or 🥂: how are they different?",
+      "a": "The bottle is the pop; the glasses are the toast. 🍾 shows excitement and the start of festivities, while 🥂 expresses congratulations and good wishes. For a restrained or professional message, the glasses are the gentler option."
+    },
+    {
+      "q": "Does 🍾 have a sexual meaning?",
+      "a": "Occasionally. The erupting bottle can represent ejaculation in explicit exchanges, usually together with other suggestive emojis. This is uncommon. Without that context, people will read it as plain celebration."
+    },
+    {
+      "q": "Is 🍾 only for champagne?",
+      "a": "The design is a champagne-style bottle, but people use it for any sparkling wine and for celebration in general. It often appears where no bottle exists at all, as a way of saying “this deserves a party.”"
+    },
+    {
+      "q": "When was the champagne emoji added?",
+      "a": "It was released in 2015 with Emoji 1.0, giving people a dedicated celebration bottle one year before the clinking champagne glasses arrived."
+    }
   ],
-  "related": ["clinking-glasses", "party-popper", "clinking-beer-mugs", "wine-glass", "trophy", "fireworks"]
+  "related": [
+    "clinking-glasses",
+    "party-popper",
+    "clinking-beer-mugs",
+    "wine-glass",
+    "trophy",
+    "fireworks"
+  ],
+  "updated": "2026-12-19"
 }

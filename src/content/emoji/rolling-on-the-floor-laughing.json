@@ -12,11 +12,11 @@
   "contexts": [
     {
       "label": "In texting",
-      "body": "Reserved for the funniest messages, or used freely by people who laugh with their whole keyboard. In family group chats it is often the most-sent reaction. If a friend who normally sends skulls sends you 🤣, they may be imitating that family-chat style for comic effect."
+      "body": "Reserved for the funniest messages, or used freely by people who laugh with their whole keyboard. It is a favorite reaction in family group chats. If a friend who normally sends skulls sends you 🤣, they may be imitating that family-chat style for comic effect."
     },
     {
       "label": "On Facebook and WhatsApp",
-      "body": "This is its home turf. It fills comment threads under memes, jokes forwarded between relatives, and funny videos. WhatsApp users in many countries lean on it heavily, and it is one of the reactions people reach for first. It reads as warm and wholehearted in these spaces."
+      "body": "This is its home turf. It fills comment threads under memes, jokes forwarded between relatives, and funny videos. WhatsApp users in many countries lean on it heavily, often several at a time. It reads as warm and wholehearted in these spaces."
     },
     {
       "label": "On TikTok and X",
@@ -24,36 +24,98 @@
     }
   ],
   "examples": [
-    { "text": "He walked straight into the glass door 🤣🤣🤣", "meaning": "The sender found it uncontrollably funny." },
-    { "text": "I can't breathe, send help 🤣", "meaning": "Exaggerating how hard they are laughing." },
-    { "text": "So I showed up a full week early to the wedding 🤣", "meaning": "Telling a story against themselves and inviting laughter." },
-    { "text": "You really think that's going to work? 🤣", "meaning": "Mocking the idea as ridiculous." },
-    { "text": "Grandma's reaction to the filter 🤣", "meaning": "Sharing a funny family moment with affection." },
-    { "text": "Dead 🤣", "meaning": "Slang for “that killed me,” meaning it was extremely funny." }
+    {
+      "text": "He walked straight into the glass door 🤣🤣🤣",
+      "meaning": "The sender found it uncontrollably funny."
+    },
+    {
+      "text": "I can't breathe, send help 🤣",
+      "meaning": "Exaggerating how hard they are laughing."
+    },
+    {
+      "text": "So I showed up a full week early to the wedding 🤣",
+      "meaning": "Telling a story against themselves and inviting laughter."
+    },
+    {
+      "text": "You really think that's going to work? 🤣",
+      "meaning": "Mocking the idea as ridiculous."
+    },
+    {
+      "text": "Grandma's reaction to the filter 🤣",
+      "meaning": "Sharing a funny family moment with affection."
+    },
+    {
+      "text": "Dead 🤣",
+      "meaning": "Slang for “that killed me,” meaning it was extremely funny."
+    }
   ],
   "combos": [
-    { "combo": "🤣😂", "meaning": "Every laughing face at once; the joke fully landed." },
-    { "combo": "🤣💀", "meaning": "Laughed so hard they “died,” mixing older and newer laugh styles." },
-    { "combo": "🤣👌", "meaning": "Spot-on joke; approval of well-crafted humor." },
-    { "combo": "🤣🤦", "meaning": "Funny and ridiculous in equal parts, often about someone's blunder." }
+    {
+      "combo": "🤣😂",
+      "meaning": "Every laughing face at once; the joke fully landed."
+    },
+    {
+      "combo": "🤣💀",
+      "meaning": "Laughed so hard they “died,” mixing older and newer laugh styles."
+    },
+    {
+      "combo": "🤣👌",
+      "meaning": "Spot-on joke; approval of well-crafted humor."
+    },
+    {
+      "combo": "🤣🤦",
+      "meaning": "Funny and ridiculous in equal parts, often about someone's blunder."
+    }
   ],
   "confusedWith": [
-    { "slug": "face-with-tears-of-joy", "difference": "😂 is upright with tears at the corners of smiling eyes. 🤣 is tilted, with a wider mouth and larger tears, and signals a bigger laugh. In practice many people use them interchangeably, with 🤣 as the louder option." },
-    { "slug": "loudly-crying-face", "difference": "😭 shows streams of tears and an open, wailing mouth. It officially means sobbing, though younger users also send it for laughter or being overwhelmed. 🤣 only ever means laughing; it is never read as sad." },
-    { "slug": "grinning-squinting-face", "difference": "😆 laughs with scrunched eyes and no tears, and it stays level. It is a hearty chuckle. 🤣 adds tears and a tilt to show the sender has lost composure completely." }
+    {
+      "slug": "face-with-tears-of-joy",
+      "difference": "😂 is upright with tears at the corners of smiling eyes. 🤣 is tilted, with a wider mouth and larger tears, and signals a bigger laugh. In practice many people use them interchangeably, with 🤣 as the louder option."
+    },
+    {
+      "slug": "loudly-crying-face",
+      "difference": "😭 shows streams of tears and an open, wailing mouth. It officially means sobbing, though younger users also send it for laughter or being overwhelmed. 🤣 only ever means laughing; it is never read as sad."
+    },
+    {
+      "slug": "grinning-squinting-face",
+      "difference": "😆 laughs with scrunched eyes and no tears, and it stays level. It is a hearty chuckle. 🤣 adds tears and a tilt to show the sender has lost composure completely."
+    }
   ],
   "avoid": [
     "Don't reply with it to a sincere statement or complaint unless you intend to mock it.",
     "Avoid it in professional messages beyond casual banter with close colleagues, since it is loud and informal.",
     "Skip it when a friend shares an embarrassing story they have not yet started laughing about themselves."
   ],
-  "design": "A yellow face rotated to one side, usually about 45 degrees, with eyes squeezed shut, a huge open grin, and a tear springing from each eye. The rotation suggests rolling. Tilt direction and angle vary a little between platforms, and tears range from small drops to bold splashes. The concept is the same on Apple, Google, Samsung, and Microsoft.",
+  "design": "A yellow face rotated to one side, usually about 45 degrees, with eyes squeezed shut, a huge open grin, and a tear springing from each eye. The rotation suggests rolling. Tilt direction and angle vary a little between platforms, and tears range from small drops to bold splashes. Every major platform keeps the same tilted concept.",
   "faqs": [
-    { "q": "What does ROFL stand for?", "a": "“Rolling on the floor laughing.” It is an old internet abbreviation for finding something extremely funny, a step up from LOL. The 🤣 emoji was created to depict it and carries the abbreviation in its official name." },
-    { "q": "Is 🤣 out of style?", "a": "With some people. Teens and young adults often consider it dated or overdone and use 💀 or 😭 for laughter. It remains hugely popular overall, particularly among people over thirty and on WhatsApp and Facebook." },
-    { "q": "What does 🤣 mean from a guy or a girl?", "a": "They found something very funny. It is not flirtatious in itself, though laughing a lot at your jokes can be a sign someone enjoys your company. Aimed at something you said seriously, it means they are not taking it seriously." },
-    { "q": "Is 🤣 rude?", "a": "It can be. Laughing with someone is friendly; laughing at them is not, and 🤣 is forceful enough that the difference is felt. As a reply to a joke it is a compliment. As a reply to an argument or a hardship it is a put-down." },
-    { "q": "When did 🤣 come out?", "a": "It was added in 2016 as part of Emoji 3.0, several years after 😂. That later arrival is why it was designed to look distinct, with the sideways tilt marking it as the more extreme laugh." }
+    {
+      "q": "What does ROFL stand for?",
+      "a": "“Rolling on the floor laughing.” It is an old internet abbreviation for finding something extremely funny, a step up from LOL. The 🤣 emoji was created to depict it; its official name spells out the full phrase rather than the abbreviation."
+    },
+    {
+      "q": "Is 🤣 out of style?",
+      "a": "With some people. Teens and young adults often consider it dated or overdone and use 💀 or 😭 for laughter. It remains common among adults over thirty and on WhatsApp and Facebook."
+    },
+    {
+      "q": "What does 🤣🤣🤣 mean?",
+      "a": "Several in a row mean something was genuinely hilarious, the text version of crying with laughter. It is common in family chats and on Facebook. Among younger users a long string can read as exaggerated or ironic, especially under a post that was not that funny, so the sender's habits matter."
+    },
+    {
+      "q": "Is 🤣 rude?",
+      "a": "It can be. Laughing with someone is friendly; laughing at them is not, and 🤣 is forceful enough that the difference is felt. As a reply to a joke it is a compliment. As a reply to an argument or a hardship it is a put-down."
+    },
+    {
+      "q": "When did 🤣 come out?",
+      "a": "It was added in 2016 as part of Emoji 3.0, several years after 😂. That later arrival is why it was designed to look distinct, with the sideways tilt marking it as the more extreme laugh."
+    }
   ],
-  "related": ["face-with-tears-of-joy", "grinning-squinting-face", "skull", "loudly-crying-face", "cat-with-tears-of-joy", "grinning-face-with-sweat"]
+  "related": [
+    "face-with-tears-of-joy",
+    "grinning-squinting-face",
+    "skull",
+    "loudly-crying-face",
+    "cat-with-tears-of-joy",
+    "grinning-face-with-sweat"
+  ],
+  "updated": "2026-12-19"
 }

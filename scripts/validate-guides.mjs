@@ -3,6 +3,7 @@ import { readFileSync, existsSync } from "node:fs";
 const curated = new Set(JSON.parse(readFileSync("src/data/curated.json", "utf8")));
 const allChars = new Set(JSON.parse(readFileSync("src/data/emojis.json", "utf8")).flatMap((e) => [e.emoji, ...e.skins.map((x) => x.emoji)]).map((c) => c.replace(/\uFE0F/g, "")));
 const guides = [...readFileSync("docs/guide-list.md", "utf8").matchAll(/^\| ([a-z0-9-]+) \|/gm)].map((m) => m[1]).filter((s) => s !== "slug");
+const blogPosts = (await import("node:fs")).readdirSync("src/content/blog").filter((f) => f.endsWith(".md")).map((f) => f.replace(/\.md$/, ""));
 const CATS = ["smileys-and-emotion", "people-and-body", "animals-and-nature", "food-and-drink", "travel-and-places", "activities", "objects", "symbols", "flags"];
 const want = process.argv.slice(2).length ? process.argv.slice(2) : guides;
 let errors = 0, done = 0;
@@ -32,7 +33,7 @@ for (const slug of want) {
     let x;
     if ((x = l.match(/^\/emojis\/([^/]+)\/$/))) { if (!curated.has(x[1])) err(slug, `emoji link not curated: ${l}`); }
     else if ((x = l.match(/^\/categories\/([^/]+)\/$/))) { if (!CATS.includes(x[1])) err(slug, `bad category link: ${l}`); }
-    else if ((x = l.match(/^\/blog\/([^/]+)\/$/))) { if (!guides.includes(x[1])) err(slug, `bad guide link: ${l}`); }
+    else if ((x = l.match(/^\/blog\/([^/]+)\/$/))) { if (!guides.includes(x[1]) && !blogPosts.includes(x[1])) err(slug, `bad guide link: ${l}`); }
     else if (!["/flag-emoji-quiz/", "/categories/", "/blog/", "/emojis/", "/"].includes(l)) err(slug, `unknown internal link: ${l}`);
   }
   for (const r of (fm.match(/^related:\s*\[(.*)\]/m) || ["", ""])[1].split(",").map((s) => s.trim().replace(/"/g, "")).filter(Boolean)) if (!guides.includes(r) || r === slug) err(slug, `bad related: ${r}`);

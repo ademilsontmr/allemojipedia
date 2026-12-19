@@ -1,5 +1,6 @@
 {
   "slug": "ok-hand",
+  "updated": "2026-12-19",
   "title": "OK Hand Emoji 👌 Meaning: Perfect, Agreed, or Offensive?",
   "description": "👌 usually means OK, perfect or spot on. It is also rude in some countries and has been misused as a hate symbol. What the OK hand emoji means, and when to skip it.",
   "summary": "The 👌 OK hand emoji means that something is fine, good or exactly right. It confirms agreement, praises quality in a “chef's kiss” way, and marks precision. It also has less innocent readings: an insult in some countries, a sexual gesture in certain combinations, and, in rare contexts, an extremist signal.",
@@ -24,23 +25,62 @@
     }
   ],
   "examples": [
-    { "text": "Pick you up at 6? 👌", "meaning": "Confirming that the plan suits the sender." },
-    { "text": "This lasagna 👌👌", "meaning": "High praise: the food is excellent." },
-    { "text": "Parallel parked first try 👌", "meaning": "Pride in doing something precisely right." },
-    { "text": "Laptop died mid-presentation. Great day 👌", "meaning": "Sarcasm about something that went badly." },
-    { "text": "Just a tiny bit more salt 👌 and it's done", "meaning": "Indicating a small, precise amount, like a pinch." },
-    { "text": "Fit is 👌 tonight", "meaning": "Complimenting an outfit as perfectly put together." }
+    {
+      "text": "Pick you up at 6? 👌",
+      "meaning": "Confirming that the plan suits the sender."
+    },
+    {
+      "text": "This lasagna 👌👌",
+      "meaning": "High praise: the food is excellent."
+    },
+    {
+      "text": "Parallel parked first try 👌",
+      "meaning": "Pride in doing something precisely right."
+    },
+    {
+      "text": "Laptop died mid-presentation. Great day 👌",
+      "meaning": "Sarcasm about something that went badly."
+    },
+    {
+      "text": "Just a tiny bit more salt 👌 and it's done",
+      "meaning": "Indicating a small, precise amount, like a pinch."
+    },
+    {
+      "text": "Fit is 👌 tonight",
+      "meaning": "Complimenting an outfit as perfectly put together."
+    }
   ],
   "combos": [
-    { "combo": "👌😋", "meaning": "Delicious; a chef's-kiss verdict on a meal." },
-    { "combo": "👌✨", "meaning": "Flawless, polished, exactly how it should be." },
-    { "combo": "👉👌", "meaning": "A crude visual shorthand for sex, used in jokes and innuendo." },
-    { "combo": "👌💯", "meaning": "Completely perfect; full marks." }
+    {
+      "combo": "👌😋",
+      "meaning": "Delicious; a chef's-kiss verdict on a meal."
+    },
+    {
+      "combo": "👌✨",
+      "meaning": "Flawless, polished, exactly how it should be."
+    },
+    {
+      "combo": "👉👌",
+      "meaning": "A crude visual shorthand for sex, used in jokes and innuendo."
+    },
+    {
+      "combo": "👌💯",
+      "meaning": "Completely perfect; full marks."
+    }
   ],
   "confusedWith": [
-    { "slug": "pinched-fingers", "difference": "🤌 bunches all fingertips together, the Italian “what do you want?” gesture, and is often used online as a chef's kiss. 👌 forms a ring with thumb and index finger and leaves three fingers raised. Both can praise, but they are different gestures." },
-    { "slug": "thumbs-up", "difference": "👍 acknowledges or approves in a general way. 👌 says something is precisely right or excellent and carries more enthusiasm. It also carries more cultural risk, so the thumb is the safer default with strangers." },
-    { "slug": "pinching-hand", "difference": "🤏 shows thumb and index finger nearly touching to indicate a small amount. 👌 closes them into a circle with the other fingers fanned out. One measures and the other approves." }
+    {
+      "slug": "pinched-fingers",
+      "difference": "🤌 bunches all fingertips together, the Italian “what do you want?” gesture, and is often used online as a chef's kiss. 👌 forms a ring with thumb and index finger and leaves three fingers raised. Both can praise, but they are different gestures."
+    },
+    {
+      "slug": "thumbs-up",
+      "difference": "👍 acknowledges or approves in a general way. 👌 says something is precisely right or excellent and carries more enthusiasm. It also carries more cultural risk, so the thumb is the safer default with strangers."
+    },
+    {
+      "slug": "pinching-hand",
+      "difference": "🤏 shows thumb and index finger nearly touching to indicate a small amount. 👌 closes them into a circle with the other fingers fanned out. One measures and the other approves."
+    }
   ],
   "avoid": [
     "Be careful sending it to people from Brazil, Turkey or other places where the gesture is traditionally vulgar.",
@@ -49,11 +89,33 @@
   ],
   "design": "A hand with the tips of the thumb and index finger touching to form a circle and the other three fingers extended upward. Major platforms show it from the palm side or slightly angled, and designs vary only in rotation and shading. It appears in yellow by default and supports skin tones.",
   "faqs": [
-    { "q": "Is the OK hand emoji offensive?", "a": "Usually not. In most conversations it means okay or perfect. It can offend in countries where the gesture is obscene, and in specific political contexts it has been used as a white supremacist signal. Context determines which reading applies." },
-    { "q": "What does 👌 mean from a guy or a girl?", "a": "Typically agreement or a compliment: your plan works, or something looks or tastes great. It is not flirtatious on its own. Combined with a pointing finger, it becomes sexual innuendo." },
-    { "q": "Why is the OK sign listed as a hate symbol?", "a": "A 2017 online hoax falsely claimed it meant “white power,” and some extremists later adopted it sincerely. The Anti-Defamation League listed it in 2019, noting that most uses are harmless and that context must be considered before drawing conclusions." },
-    { "q": "What does 👌 mean in Brazil?", "a": "The hand gesture is traditionally a rude insult there, comparable to the middle finger. Younger Brazilians know the international “okay” meaning from the internet, but it is still wise to pick a thumbs up, which is very widely used in Brazil." },
-    { "q": "How can I tell 👌 and 🤌 apart?", "a": "👌 makes a circle with thumb and forefinger and means okay or perfect. 🤌 pinches all five fingertips together, an Italian gesture of disbelief that social media repurposed for “chef's kiss.” They are separate emojis with separate origins." }
+    {
+      "q": "Is the OK hand emoji offensive?",
+      "a": "Usually not. In most conversations it means okay or perfect. It can offend in countries where the gesture is obscene, and in specific political contexts it has been used as a white supremacist signal. Context determines which reading applies."
+    },
+    {
+      "q": "Can 👌 be sarcastic?",
+      "a": "Yes. “Great, my flight got canceled 👌” uses the perfect sign for something plainly not perfect, and friends read it as dry irony. The giveaway is the mismatch between the cheerful gesture and the bad news. Without that contrast, the reader will take it as sincere approval."
+    },
+    {
+      "q": "Why is the OK sign listed as a hate symbol?",
+      "a": "A 2017 online hoax falsely claimed it meant “white power,” and some extremists later adopted it sincerely. The Anti-Defamation League listed it in 2019, noting that most uses are harmless and that context must be considered before drawing conclusions."
+    },
+    {
+      "q": "What does 👌 mean in Brazil?",
+      "a": "The hand gesture is traditionally a rude insult there, comparable to the middle finger. Younger Brazilians know the international “okay” meaning from the internet, but it is still wise to pick a thumbs up, which is very widely used in Brazil."
+    },
+    {
+      "q": "How can I tell 👌 and 🤌 apart?",
+      "a": "👌 makes a circle with thumb and forefinger and means okay or perfect. 🤌 pinches all five fingertips together, an Italian gesture of disbelief that social media repurposed for “chef's kiss.” They are separate emojis with separate origins."
+    }
   ],
-  "related": ["thumbs-up", "pinched-fingers", "pinching-hand", "hundred-points", "face-savoring-food", "check-mark-button"]
+  "related": [
+    "thumbs-up",
+    "pinched-fingers",
+    "pinching-hand",
+    "hundred-points",
+    "face-savoring-food",
+    "check-mark-button"
+  ]
 }

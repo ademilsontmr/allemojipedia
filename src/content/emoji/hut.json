@@ -1,5 +1,6 @@
 {
   "slug": "hut",
+  "updated": "2026-12-19",
   "title": "Hut Emoji 🛖 Meaning: Simple Shelter, Cabins and the Stable",
   "description": "🛖 shows a round hut with a thatched roof. People use it for rustic stays, beach bars, off-grid life, and as the stable in emoji nativity scenes. Here's how it reads.",
   "summary": "The 🛖 hut emoji shows a small round dwelling with a thatched roof. People use it for simple or rustic places to stay, beach shacks and island bungalows, off-grid living, traditional homes, and at Christmas as a stand-in for the stable in Bethlehem, since there is no stable emoji.",
@@ -24,84 +25,32 @@
     }
   ],
   "examples": [
-    {
-      "text": "Our bungalow for the week, no Wi-Fi and I'm thrilled 🛖🌴",
-      "meaning": "A rustic vacation stay with a welcome digital break."
-    },
-    {
-      "text": "⭐ 🛖 👶 🐂🫏 Merry Christmas from the Garcias",
-      "meaning": "An emoji nativity, with the hut as the stable in Bethlehem."
-    },
-    {
-      "text": "Moved into a 300-square-foot studio. My little hut 🛖",
-      "meaning": "Self-deprecating, affectionate humor about a small home."
-    },
-    {
-      "text": "Spent the night in a yurt on the steppe 🛖",
-      "meaning": "A traditional dwelling experienced while traveling in Central Asia."
-    },
-    {
-      "text": "Dreaming of a cabin with no email 🛖🌲",
-      "meaning": "A fantasy of simple, off-grid escape."
-    }
+    { "text": "Our bungalow for the week, no Wi-Fi and I'm thrilled 🛖🌴", "meaning": "A rustic vacation stay with a welcome digital break." },
+    { "text": "⭐ 🛖 👶 🐂🫏 Merry Christmas from the Garcias", "meaning": "An emoji nativity, with the hut as the stable in Bethlehem." },
+    { "text": "Moved into a 300-square-foot studio. My little hut 🛖", "meaning": "Self-deprecating, affectionate humor about a small home." },
+    { "text": "Spent the night in a yurt on the steppe 🛖", "meaning": "A traditional dwelling experienced while traveling in Central Asia." },
+    { "text": "Dreaming of a cabin with no email 🛖🌲", "meaning": "A fantasy of simple, off-grid escape." }
   ],
   "combos": [
-    {
-      "combo": "🛖🌴",
-      "meaning": "A beach shack or tropical bungalow."
-    },
-    {
-      "combo": "⭐🛖",
-      "meaning": "The star over the stable in Bethlehem."
-    },
-    {
-      "combo": "🛖🔥",
-      "meaning": "A cozy fire in a rustic shelter, or camp life."
-    },
-    {
-      "combo": "🛖🌲",
-      "meaning": "A cabin in the woods and off-grid escape."
-    }
+    { "combo": "🛖🌴", "meaning": "A beach shack or tropical bungalow." },
+    { "combo": "⭐🛖", "meaning": "The star over the stable in Bethlehem." },
+    { "combo": "🛖🔥", "meaning": "A cozy fire in a rustic shelter, or camp life." },
+    { "combo": "🛖🌲", "meaning": "A cabin in the woods and off-grid escape." }
   ],
   "confusedWith": [
-    {
-      "slug": "house",
-      "difference": "🏠 is a modern single-family house with a pitched roof and chimney, used for home in general. 🛖 is a simple traditional dwelling with a thatched roof, suggesting rustic or temporary living."
-    },
-    {
-      "slug": "tent",
-      "difference": "⛺ is a camping tent, temporary and portable. 🛖 is a built shelter, still simple but more permanent, which is why it suits a stable or a village home better."
-    }
+    { "slug": "house", "difference": "🏠 is a modern single-family house with a pitched roof and chimney, used for home in general. 🛖 is a simple traditional dwelling with a thatched roof, suggesting rustic or temporary living." },
+    { "slug": "tent", "difference": "⛺ is a camping tent, temporary and portable. 🛖 is a built shelter, still simple but more permanent, which is why it suits a stable or a village home better." }
   ],
   "avoid": [
-    "Do not use 🛖 to mock how people in other countries live; traditional homes are not a punchline.",
+    "Using 🛖 to mock how people in other countries live is insulting; traditional homes are not a punchline.",
     "Avoid using it for a luxury listing, since it signals simplicity rather than comfort."
   ],
   "design": "A small round building with brown walls of mud, wood, or woven material, a doorway, and a conical roof of straw thatch. The look is consistent across platforms, though the roof color and wall texture vary. It does not show a specific culture's dwelling, which keeps it usable for a yurt, a roundhouse, or a stable.",
   "faqs": [
-    {
-      "q": "Is there a stable or manger emoji?",
-      "a": "No. People building a nativity in emojis use 🛖 for the stable, sometimes 🏚️ for a rough shelter, and surround it with 👶, 🐂, 🫏, 🐑, and ⭐ to complete the scene."
-    },
-    {
-      "q": "What separates 🛖 from 🏠?",
-      "a": "🏠 is a standard modern house and means home in general. 🛖 is a thatched hut and points to simple, rustic, or traditional living, from beach shacks to yurts."
-    },
-    {
-      "q": "When was the hut emoji added?",
-      "a": "🛖 was added in Emoji 13.0 in 2020, so very old phones may show a blank box. It arrived in the same release as 🪨 rock and 🪵 wood."
-    },
-    {
-      "q": "Does 🛖 have a slang meaning?",
-      "a": "Not really. Its uses are literal: rustic places to stay, small homes, and traditional dwellings. Some people use it humorously for a tiny apartment or a messy room."
-    }
+    { "q": "Is there a stable or manger emoji?", "a": "No. People building a nativity in emojis use 🛖 for the stable, sometimes 🏚️ for a rough shelter, and surround it with 👶, 🐂, 🫏, 🐑, and ⭐ to complete the scene." },
+    { "q": "What separates 🛖 from 🏠?", "a": "🏠 is a standard modern house and means home in general. 🛖 is a thatched hut and points to simple, rustic, or traditional living, from beach shacks to yurts." },
+    { "q": "When was the hut emoji added?", "a": "🛖 was added in Emoji 13.0 in 2020, so very old phones may show a blank box. It arrived in the same release as 🪨 rock and 🪵 wood." },
+    { "q": "Does 🛖 have a slang meaning?", "a": "Not really. Its uses are literal: rustic places to stay, small homes, and traditional dwellings. Some people use it humorously for a tiny apartment or a messy room." }
   ],
-  "related": [
-    "house",
-    "tent",
-    "palm-tree",
-    "desert-island",
-    "camping",
-    "derelict-house"
-  ]
+  "related": ["house", "tent", "palm-tree", "desert-island", "camping", "derelict-house"]
 }

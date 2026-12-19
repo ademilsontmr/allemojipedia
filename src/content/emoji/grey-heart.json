@@ -1,5 +1,6 @@
 {
   "slug": "grey-heart",
+  "updated": "2026-12-19",
   "title": "Grey Heart Emoji 🩶 Meaning: Muted Love and Neutral Moods",
   "description": "The grey heart emoji 🩶 shows understated affection, a neutral mood, or a match for silver and monochrome looks. See what it means in texts and how it differs from 🖤.",
   "summary": "The 🩶 grey heart emoji means quiet, understated affection. It suits people who find bright hearts too loud, and it can also suggest a flat, tired or uncertain mood. Much of its use is visual: silver, concrete, rainy skies, grey pets and monochrome outfits.",
@@ -10,10 +11,22 @@
     "Some people use it gently in remembrance, as a softer alternative to black, though this is less established than 🖤 or 🤍 for condolences. It has no slang meaning and no fixed romantic code. Claims that a grey heart signals rejection or fading love describe one possible mood, not a rule. Most of the time the sender chose a color they liked."
   ],
   "contexts": [
-    { "label": "In texting", "body": "As a sign-off, 🩶 is calm and a little cool. Friends who avoid sentimentality use it for thanks and goodnights. If someone who normally sends colorful hearts switches to grey, they may be tired, low or keeping some distance, and a simple “you okay?” will tell you more than guessing." },
-    { "label": "In captions", "body": "Monochrome and “clean” aesthetics adopted it quickly. It sits under photos of city architecture, overcast beaches, grey sweatsuits, silver cars and brushed-metal gadgets, often in a row with 🖤 and 🤍. Pet accounts use it for grey cats, Weimaraners and rabbits. In all of these it is a color swatch in heart form." },
-    { "label": "From a crush", "body": "A grey heart is one of the hardest to read romantically because it says so little. It is friendly, and it may simply match their taste. It is not a typical flirting choice. If the person's words are warm, trust those. If everything about their messages feels as muted as the heart, interest may be limited." },
-    { "label": "For moods", "body": "On stories and in private accounts, 🩶 can stand for emotional flatness: burnout, a long winter, feeling stuck. It is honest without being alarming. People also use it for “grey area” situations, where they are unsure how they feel about a person or decision." }
+    {
+      "label": "In texting",
+      "body": "As a sign-off, 🩶 is calm and a little cool. Friends who avoid sentimentality use it for thanks and goodnights. If someone who normally sends colorful hearts switches to grey, they may be tired, low or keeping some distance, and a simple “you okay?” will tell you more than guessing."
+    },
+    {
+      "label": "In captions",
+      "body": "Monochrome and “clean” aesthetics adopted it quickly. It sits under photos of city architecture, overcast beaches, grey sweatsuits, silver cars and brushed-metal gadgets, often in a row with 🖤 and 🤍. Pet accounts use it for grey cats, Weimaraners and rabbits. In all of these it is a color swatch in heart form."
+    },
+    {
+      "label": "Between friends",
+      "body": "Among friends, 🩶 is an understated thank-you or goodnight from people who find red too intense and pink too sweet. It also shows up in support messages when someone wants to be kind without making a fuss. Paired with 🤍 or 🖤, it simply completes a monochrome set and says nothing beyond warm, quiet affection."
+    },
+    {
+      "label": "For moods",
+      "body": "On stories and in private accounts, 🩶 can stand for emotional flatness: burnout, a long winter, feeling stuck. It is honest without being alarming. People also use it for “grey area” situations, where they are unsure how they feel about a person or decision."
+    }
   ],
   "examples": [
     { "text": "Rainy Sunday, not leaving the couch 🩶", "meaning": "A subdued, cozy mood matched to the weather." },
@@ -37,12 +50,12 @@
   "avoid": [
     "Do not send it as your only response to exciting news; it can make you seem unenthusiastic.",
     "Avoid it for a first romantic gesture, where its neutrality may be read as indifference.",
-    "Remember that older devices cannot display it and will show a blank box."
+    "Be careful switching to 🩶 with someone used to your red hearts, because the change can read as cooling off."
   ],
-  "design": "A solid heart in a medium, neutral grey, the same shape as the other plain hearts. Some vendors give it a faint silvery gradient; others keep it flat like slate. It was introduced in Emoji 15.0 alongside the pink and light blue hearts, completing a black, grey and white trio. Systems that predate that release show a placeholder instead.",
+  "design": "A solid heart in a medium, neutral grey, the same shape as the other plain hearts. Some designs add a faint silvery gradient while others keep it flat like slate. It was introduced in Emoji 15.0 alongside the pink and light blue hearts, completing a black, grey and white trio. Systems that predate that release show a placeholder instead.",
   "faqs": [
-    { "q": "What does 🩶 mean from a girl?", "a": "Most likely that she likes the color or keeps a neutral aesthetic. It is a quiet form of affection. If she usually sends brighter hearts and has switched to grey, she might be feeling flat or signaling a little distance, so check in." },
-    { "q": "What does 🩶 mean from a guy?", "a": "Usually an understated “I appreciate you.” Men who find red or pink too sentimental sometimes settle on grey, black or blue. It does not carry a hidden meaning, and it is not a known code for rejection." },
+    { "q": "Why does 🩶 show up as a box?", "a": "The grey heart was added with Emoji 15.0 in 2022, so phones and apps that have not been updated since then lack the artwork. They show an empty box or a question mark instead. Updating the operating system usually fixes it, and the rest of the message arrives intact." },
+    { "q": "What does 🩶 mean in a bio?", "a": "Usually an aesthetic signal: the person likes neutral, muted colors or a calm, minimalist look. Some people also use it to hint at a low-key or reserved personality. It rarely means sadness in a bio, so read it as taste rather than mood unless the rest of the profile says otherwise." },
     { "q": "Is the grey heart sad?", "a": "It can be. Grey suggests gloom, tiredness or numbness, and some people use it that way. Just as often it is about silver, rainy weather or a monochrome outfit. The caption or conversation decides." },
     { "q": "How do 🩶 and 🖤 differ?", "a": "Black is bold: dark humor, alternative style, grief. Grey is subdued and noncommittal, a softer neutral. People who find the black heart too edgy but still want something without color often choose grey." },
     { "q": "Is it spelled grey heart or gray heart?", "a": "Both work. The emoji's official name uses the British spelling “grey,” while American keyboards also find it under “gray.” Searching either word in an emoji picker should bring it up." }

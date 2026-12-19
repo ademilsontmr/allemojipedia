@@ -1,5 +1,6 @@
 {
   "slug": "neutral-face",
+  "updated": "2026-12-19",
   "title": "Neutral Face Emoji 😐: What a Straight Face Really Means",
   "description": "The neutral face emoji 😐 is a blank stare: unimpressed, mildly annoyed, or deadpan. See what a straight-faced reply means, how it differs from 😑, and when to worry.",
   "summary": "😐 has open eyes and a straight line for a mouth. Despite the name, it is rarely neutral. People send it to show they are unimpressed, mildly irritated, or reacting to something awkward or dumb with a deadpan stare. It says “I have no words, and not in a good way.”",
@@ -15,8 +16,8 @@
       "body": "It answers messages the sender finds unfunny, annoying or awkward. After “I can't make it tonight,” a 😐 means they are let down. After a silly joke between friends, it is mock disapproval and part of the fun. If you cannot tell which, the relationship and the stakes of the message usually make it clear."
     },
     {
-      "label": "From a crush",
-      "body": "This is not a good sign taken alone. 😐 shows a lack of excitement, and in early dating it often means a joke missed or a comment bothered them. It may also simply be how they do deadpan. If their other messages stay warm, do not read much into it; if replies get shorter too, check in."
+      "label": "As a deadpan reaction",
+      "body": "Among friends, 😐 is often comic: the face you make at a terrible pun, an obvious spoiler or a friend announcing they slept through their alarm again. It says “I have no words” without real anger. The humor depends on shared history; with people who do not know your style, the same face reads as plain displeasure."
     },
     {
       "label": "At work",
@@ -55,7 +56,7 @@
     { "q": "Is 😐 a bad sign in a text?", "a": "Often a mild one. It usually means the person is unimpressed, disappointed or a bit annoyed and is not saying so directly. Between friends who joke with deadpan humor it can be harmless. If it follows something you cared about, ask what is up." },
     { "q": "😐 or 😑: how are they different?", "a": "Both have flat mouths. 😐 keeps its eyes open and gives a blank stare. 😑 closes its eyes too, adding weariness or exasperation. Think of 😐 as “really?” and 😑 as “I can't even deal with this.”" },
     { "q": "Does 😐 mean someone is mad at me?", "a": "Not necessarily mad. It points to low-level displeasure or awkwardness more than anger. People who are truly angry tend to send 😠 or 😤, or stop replying. A 😐 suggests they are bothered but still in the conversation." },
-    { "q": "What does 😐 mean from a girl or guy?", "a": "There is no difference by gender. They are either unimpressed by what you said, joking in a deadpan way, or flatly unhappy about a situation. Look at whether it responds to your message or describes their day." }
+    { "q": "How should I reply to 😐?", "a": "Respond to what likely caused it. If it followed your joke, a light “ok, that one didn’t land” keeps things easy. If it followed news or a request, ask directly whether something is wrong. Sending 😐 straight back can seem like mockery unless the two of you share a deadpan habit." }
   ],
   "related": ["expressionless-face", "face-without-mouth", "unamused-face", "slightly-smiling-face", "face-with-rolling-eyes", "face-with-diagonal-mouth"]
 }

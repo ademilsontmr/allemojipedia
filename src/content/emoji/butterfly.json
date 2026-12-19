@@ -83,13 +83,13 @@
   "avoid": [
     "Do not joke with it under a memorial post, where it likely represents someone who died.",
     "Avoid using it to announce changes that are really bad news, such as layoffs, since it frames everything as a positive rebirth.",
-    "Skip it in technical writing about insects, where the stylized blue wings represent no particular species accurately."
+    "Don't read a 🦋 beside a username as a romantic signal; most of the time it is simply part of the person's aesthetic."
   ],
-  "design": "Apple’s butterfly is the best known: bright blue wings edged in black, resembling a morpho, seen from above with wings spread. Google and Samsung also use blue as the main color. Microsoft’s and some older designs have leaned more toward orange, like a monarch. All show a single symmetrical butterfly with open wings. The blue versions are why the emoji is so strongly tied to cool-toned, dreamy aesthetics.",
+  "design": "A single butterfly seen from above with both pairs of wings spread symmetrically. Most major designs color the wings bright blue with dark edges, suggesting a tropical species rather than a garden variety, and some add small spots or vein lines. Those cool blue wings are a large part of why the emoji fits dreamy, soft-focus aesthetics so well.",
   "faqs": [
     {
-      "q": "What does 🦋 mean from a girl?",
-      "a": "Often that she feels she is growing or starting a new phase, or that something gave her butterflies. In a reply to you it can be a soft sign of attraction. Plenty of people also use it purely because it looks pretty next to a photo."
+      "q": "What does “butterflies in my stomach” 🦋 mean?",
+      "a": "It describes the fluttery, nervous excitement of a crush, a first date or a big performance. Writing “🦋🦋” or “I got butterflies” is shorthand for that feeling. When it is aimed at you, it usually means you make the sender nervous in a good way."
     },
     {
       "q": "What does the butterfly emoji mean on Snapchat or in a bio?",
@@ -108,5 +108,13 @@
       "a": "It arrived in 2016. Before that there was no butterfly on emoji keyboards, only the caterpillar-like bug, which is one reason the two are often shown together as a before-and-after pair."
     }
   ],
-  "related": ["bug", "sparkles", "dove", "cherry-blossom", "transgender-flag", "blue-heart"]
+  "related": [
+    "bug",
+    "sparkles",
+    "dove",
+    "cherry-blossom",
+    "transgender-flag",
+    "blue-heart"
+  ],
+  "updated": "2026-12-19"
 }

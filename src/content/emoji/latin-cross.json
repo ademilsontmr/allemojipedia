@@ -1,5 +1,6 @@
 {
   "slug": "latin-cross",
+  "updated": "2026-12-19",
   "title": "Latin Cross Emoji ✝️ Meaning: Christian Faith in Messages",
   "description": "The ✝️ Latin cross emoji is the main symbol of Christianity. See how it is used for faith, prayer, holidays, and condolences, and how it differs from ☦️.",
   "summary": "The ✝️ Latin cross emoji depicts a cross with a longer lower arm, the principal symbol of Christianity. People use it to express Christian faith, mark religious holidays and events, offer prayers, and honor someone who has died.",
@@ -24,90 +25,36 @@
     }
   ],
   "examples": [
-    {
-      "text": "Happy Easter! He is risen ✝️🌅",
-      "meaning": "An Easter greeting celebrating the resurrection."
-    },
-    {
-      "text": "Praying for your dad's surgery tomorrow 🙏✝️",
-      "meaning": "The sender is offering Christian prayer and support."
-    },
-    {
-      "text": "Rest in peace, Grandma. Until we meet again ✝️",
-      "meaning": "A memorial message expressing faith in an afterlife."
-    },
-    {
-      "text": "Baptized this morning ✝️💧",
-      "meaning": "An announcement of a religious milestone."
-    },
-    {
-      "text": "Philippians 4:13 ✝️",
-      "meaning": "A Bible verse reference shared as a statement of faith."
-    },
-    {
-      "text": "Sunday service at 10, all welcome ✝️",
-      "meaning": "A church invitation."
-    }
+    { "text": "Happy Easter! He is risen ✝️🌅", "meaning": "An Easter greeting celebrating the resurrection." },
+    { "text": "Praying for your dad's surgery tomorrow 🙏✝️", "meaning": "The sender is offering Christian prayer and support." },
+    { "text": "Rest in peace, Grandma. Until we meet again ✝️", "meaning": "A memorial message expressing faith in an afterlife." },
+    { "text": "Baptized this morning ✝️💧", "meaning": "An announcement of a religious milestone." },
+    { "text": "Philippians 4:13 ✝️", "meaning": "A Bible verse reference shared as a statement of faith." },
+    { "text": "Sunday service at 10, all welcome ✝️", "meaning": "A church invitation." }
   ],
   "combos": [
-    {
-      "combo": "🙏✝️",
-      "meaning": "Christian prayer; asking for or offering prayers."
-    },
-    {
-      "combo": "✝️❤️",
-      "meaning": "Love of God or faith-based love and gratitude."
-    },
-    {
-      "combo": "✝️🕊️",
-      "meaning": "Peace in faith, the Holy Spirit, or a Christian memorial."
-    },
-    {
-      "combo": "✝️📖",
-      "meaning": "Bible study or scripture."
-    }
+    { "combo": "🙏✝️", "meaning": "Christian prayer; asking for or offering prayers." },
+    { "combo": "✝️❤️", "meaning": "Love of God or faith-based love and gratitude." },
+    { "combo": "✝️🕊️", "meaning": "Peace in faith, the Holy Spirit, or a Christian memorial." },
+    { "combo": "✝️📖", "meaning": "Bible study or scripture." }
   ],
   "confusedWith": [
-    {
-      "slug": "orthodox-cross",
-      "difference": "☦️ has three horizontal bars, with the lowest one slanted. It is the cross used by Eastern Orthodox churches, particularly in the Russian tradition. ✝️ has a single crossbar and is associated mainly with Catholic and Protestant Christianity."
-    },
-    {
-      "slug": "cross-mark",
-      "difference": "❌ is a red diagonal X meaning no, wrong, or cancelled. Despite the word \"cross\" in both names, they are unrelated. The Latin cross is upright and carries religious meaning."
-    },
-    {
-      "slug": "medical-symbol",
-      "difference": "⚕️ is a staff with a snake, the emblem of medicine. People looking for a first-aid or hospital cross sometimes pick ✝️ by mistake, but the Latin cross is religious, not medical."
-    }
+    { "slug": "orthodox-cross", "difference": "☦️ has three horizontal bars, with the lowest one slanted. It is the cross used by Eastern Orthodox churches, particularly in the Russian tradition. ✝️ has a single crossbar and is associated mainly with Catholic and Protestant Christianity." },
+    { "slug": "cross-mark", "difference": "❌ is a red diagonal X meaning no, wrong, or cancelled. Despite the word \"cross\" in both names, they are unrelated. The Latin cross is upright and carries religious meaning." },
+    { "slug": "medical-symbol", "difference": "⚕️ is a staff with a snake, the emblem of medicine. People looking for a first-aid or hospital cross sometimes pick ✝️ by mistake, but the Latin cross is religious, not medical." }
   ],
   "avoid": [
-    "Do not use ✝️ as a plus sign, a first-aid symbol, or a decorative bullet in neutral or professional documents.",
+    "As a plus sign, first-aid symbol or decorative bullet, ✝️ sends an unintended religious message.",
     "Avoid sending it in condolences to people who are not Christian, where it can feel presumptuous.",
     "Do not use it mockingly in arguments about religion; many people hold the symbol sacred."
   ],
   "design": "An upright cross whose lower arm is longer than the other three. On most major platforms it is drawn in white on a purple square, the tile style shared with other religious symbols. The base character is a text dingbat, so in some fonts and apps it appears as a plain black cross without the tile.",
   "faqs": [
-    {
-      "q": "What does ✝️ mean in someone's bio?",
-      "a": "That they are Christian and want it known. It may accompany a verse, a church name, or words like \"saved\" or \"blessed.\" It is a statement of identity, similar to how others display symbols of their own religions."
-    },
-    {
-      "q": "What does ✝️ mean after someone's name or a date?",
-      "a": "Typically that the person has died. In many European traditions a small cross marks a death date, as on gravestones and in obituaries. Online it carries the same sense, often with a wish for peaceful rest."
-    },
-    {
-      "q": "What separates ✝️ from ☦️?",
-      "a": "✝️ is the Latin cross with one horizontal bar, used across Western Christianity. ☦️ is the Orthodox cross with three bars. Both are Christian; they belong to different branches of the faith."
-    },
-    {
-      "q": "Is it disrespectful to use ✝️ if I am not Christian?",
-      "a": "Using it respectfully, for example in condolences to a Christian family, is fine. Using it as a joke, an insult, or a random decoration may offend believers. When unsure, choose a neutral emoji."
-    },
-    {
-      "q": "When did the cross become an emoji?",
-      "a": "The character is an old Unicode text symbol. It was given emoji presentation in 2014 and is listed under Emoji 0.7, which is why it is supported on virtually all current devices."
-    }
+    { "q": "What does ✝️ mean in someone's bio?", "a": "That they are Christian and want it known. It may accompany a verse, a church name, or words like \"saved\" or \"blessed.\" It is a statement of identity, similar to how others display symbols of their own religions." },
+    { "q": "What does ✝️ mean after someone's name or a date?", "a": "Typically that the person has died. In many European traditions a small cross marks a death date, as on gravestones and in obituaries. Online it carries the same sense, often with a wish for peaceful rest." },
+    { "q": "What separates ✝️ from ☦️?", "a": "✝️ is the Latin cross with one horizontal bar, used across Western Christianity. ☦️ is the Orthodox cross with three bars. Both are Christian; they belong to different branches of the faith." },
+    { "q": "Is it disrespectful to use ✝️ if I am not Christian?", "a": "Using it respectfully, for example in condolences to a Christian family, is fine. Using it as a joke, an insult, or a random decoration may offend believers. When unsure, choose a neutral emoji." },
+    { "q": "When did the cross become an emoji?", "a": "The character is an old Unicode text symbol. It was given emoji presentation in 2014 and is listed under Emoji 0.7, which is why it is supported on virtually all current devices." }
   ],
   "related": ["folded-hands", "dove", "candle", "smiling-face-with-halo", "red-heart", "headstone"]
 }

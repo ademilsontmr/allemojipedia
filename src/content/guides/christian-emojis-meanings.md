@@ -3,6 +3,7 @@ title: "Christian Emojis: Cross, Dove, Candle, and Feast Days"
 description: "A plain guide to the emojis Christians use for faith, prayer, and the church year, from the cross and dove to Advent, Lent, Easter, Pentecost, and saints' days."
 excerpt: "The emojis used for Christian faith and worship, what each symbol stands for, and which ones fit Advent, Lent, Easter, Pentecost, and saints' days."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Culture"
 heroEmoji: "✝️"
 keyTakeaways:
@@ -15,7 +16,7 @@ faqs:
   - q: "What does the ✝️ emoji mean?"
     a: "It is the Latin cross, the most widely recognized symbol of Christianity, recalling the crucifixion of Jesus. In messages and bios it signals Christian faith, a church event, a prayer, or a religious holiday such as Easter. On Apple devices it appears as a white cross on a purple square. It is a statement of belief, not a decorative plus sign."
   - q: "Is 🙏 praying hands or a high five?"
-    a: "It is officially named folded hands and shows one person's palms pressed together. In Japan, where the emoji originated, the gesture expresses please and thank you. In most English-speaking contexts it is used for prayer, gratitude, or a request. The high-five reading is a long-running internet myth; both thumbs sit on the same side, as they do on one person's hands."
+    a: "It is officially named folded hands and shows one person's palms pressed together. In Japan, where the emoji originated, the gesture expresses please and thank you. In most English-speaking contexts it is used for prayer, gratitude, or a request. The high-five reading is a myth, explained in our hand gesture guide."
   - q: "Is there a rosary emoji?"
     a: "The closest is 📿, officially named prayer beads. It was designed as a general symbol and is also used for Islamic, Buddhist, and Hindu prayer beads, but Catholics commonly use it for the rosary, often with a rose or a blue heart for Mary. Some platforms draw it with a cross or tassel, others as plain beads."
   - q: "What emojis are used for Easter?"
@@ -33,8 +34,6 @@ keywords:
 ---
 
 The emojis most used for Christian faith are the Latin cross ✝️, folded hands 🙏, the dove 🕊️, the candle 🕯️, the church ⛪, and the open book 📖 standing in for the Bible. Only the crosses and the church are specifically Christian in design; the others are general symbols that carry Christian meaning because of scripture and long tradition. Which ones people reach for changes with the church year: candles in Advent, the cross in Holy Week, a sunrise at Easter, fire and the dove at Pentecost.
-
-This guide explains each symbol, then goes through the seasons and feasts and the emojis associated with them. Practices differ between Catholic, Orthodox, and Protestant churches, and the text notes where they do.
 
 ## The core symbols at a glance
 
@@ -123,9 +122,7 @@ Western churches that follow a liturgical calendar assign a color to each season
 
 ### Advent
 
-In Western Christianity, Advent begins on the fourth Sunday before Christmas and is a season of preparation and expectation. Its best-known custom is the Advent wreath: four candles, one more lit each Sunday. In the common arrangement three are purple and one is rose, the rose candle belonging to the third Sunday, called Gaudete Sunday, when the tone turns to joy. Some wreaths add a white candle in the center for Christmas.
-
-There is no wreath emoji, so people count the weeks in candles: 🕯️ for the first Sunday, 🕯️🕯️ for the second, and so on. A [purple heart](/emojis/purple-heart/) matches the season's color, and a [pink heart](/emojis/pink-heart/) is sometimes used for Gaudete. An example: "Third Sunday of Advent 🕯️🕯️🕯️ Rejoice!"
+Advent, the four Sundays of preparation before Christmas, has no wreath emoji, so people count the weeks in candles 🕯️🕯️🕯️ beside a [purple heart](/emojis/purple-heart/) for the season's color. The wreath, the rose candle of Gaudete Sunday and captions for each week are in our [Advent emojis guide](/blog/advent-emojis/).
 
 ### Christmas and Epiphany
 

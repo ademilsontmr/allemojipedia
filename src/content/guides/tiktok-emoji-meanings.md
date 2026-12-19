@@ -3,6 +3,7 @@ title: "TikTok Emoji Meanings: Comment Slang and Hidden Emoji Codes"
 description: "What emojis mean in TikTok comments, from the skull and moai to algospeak like corn, plus how TikTok's hidden bracket emoji codes work and the full code list."
 excerpt: "Decode TikTok comment-section emoji slang and learn how the app's hidden [bracket] emoji codes work, with a list of the codes to try."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Platforms"
 heroEmoji: "🎵"
 keyTakeaways:
@@ -33,8 +34,6 @@ keywords:
 
 On TikTok, emojis in the comments are mostly jokes, reactions, and coded slang, and many do not mean what they show. The skull and the crying face mean laughter, the moai means a deadpan stare, corn stands in for a word people avoid typing, and a blue baseball cap means "that's a lie." TikTok also has a set of hidden emojis of its own that appear when you type a code such as `[smile]` in square brackets.
 
-This guide covers both: the comment-section vocabulary first, then the bracket codes and how to use them.
-
 ## Why TikTok's comment section has its own dialect
 
 On most apps, comments respond to a post. On TikTok, comments are part of the entertainment. People open them to find the funniest reply, and the top comments, ranked largely by likes, often get as much attention as the video. That rewards short, sharp reactions, and emojis are the shortest available.
@@ -53,7 +52,7 @@ These are the ones you will meet on almost any popular video.
 
 **💀 [Skull](/emojis/skull/).** "I'm dead": this is hilarious. The default TikTok laugh. Also used for secondhand embarrassment.
 
-**😭 [Loudly crying face](/emojis/loudly-crying-face/).** Laughing so hard you are crying, or being overwhelmed by something cute, relatable, or absurd. Actual sadness is the least common meaning. The combination 😭🙏 is an exaggerated "please," as in begging someone to stop because it is too funny.
+**😭 [Loudly crying face](/emojis/loudly-crying-face/).** Usually laughter or being overwhelmed, rarely sadness; why, and what 😭🙏 means, is in [laughing and crying emojis](/blog/laughing-and-crying-emojis/).
 
 **😂 [Face with tears of joy](/emojis/face-with-tears-of-joy/).** Still laughter, but many younger users see it as dated. Its presence often says more about the commenter's age than about the video. [Laughing and crying emojis](/blog/laughing-and-crying-emojis/) traces that shift.
 

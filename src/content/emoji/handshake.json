@@ -24,23 +24,62 @@
     }
   ],
   "examples": [
-    { "text": "You drive there, I drive back 🤝", "meaning": "Proposing or confirming a fair arrangement between two people." },
-    { "text": "Me 🤝 my sister: forgetting mom's birthday", "meaning": "The meme format: two parties united by one shared failing." },
-    { "text": "Great meeting you today. Looking forward to working together 🤝", "meaning": "A professional sign-off that marks the start of a collaboration." },
-    { "text": "You also cry at dog commercials? 🤝", "meaning": "Recognizing a shared trait; a friendly “same here.”" },
-    { "text": "Good game, you guys earned that one 🤝", "meaning": "Sportsmanlike respect for an opponent after a contest." },
-    { "text": "Ok I'm sorry too. We good? 🤝", "meaning": "Offering a truce after an argument." }
+    {
+      "text": "You drive there, I drive back 🤝",
+      "meaning": "Proposing or confirming a fair arrangement between two people."
+    },
+    {
+      "text": "Me 🤝 my sister: forgetting mom's birthday",
+      "meaning": "The meme format: two parties united by one shared failing."
+    },
+    {
+      "text": "Great meeting you today. Looking forward to working together 🤝",
+      "meaning": "A professional sign-off that marks the start of a collaboration."
+    },
+    {
+      "text": "You also cry at dog commercials? 🤝",
+      "meaning": "Recognizing a shared trait; a friendly “same here.”"
+    },
+    {
+      "text": "Good game, you guys earned that one 🤝",
+      "meaning": "Sportsmanlike respect for an opponent after a contest."
+    },
+    {
+      "text": "Ok I'm sorry too. We good? 🤝",
+      "meaning": "Offering a truce after an argument."
+    }
   ],
   "combos": [
-    { "combo": "🤝💼", "meaning": "A business deal, partnership or successful negotiation." },
-    { "combo": "🫡🤝", "meaning": "Respect and agreement together: understood, and count me in." },
-    { "combo": "🤝💰", "meaning": "A deal involving money, such as a sale, a bet or a payment arrangement." },
-    { "combo": "🤝❤️", "meaning": "Solidarity with warmth; support between people going through the same thing." }
+    {
+      "combo": "🤝💼",
+      "meaning": "A business deal, partnership or successful negotiation."
+    },
+    {
+      "combo": "🫡🤝",
+      "meaning": "Respect and agreement together: understood, and count me in."
+    },
+    {
+      "combo": "🤝💰",
+      "meaning": "A deal involving money, such as a sale, a bet or a payment arrangement."
+    },
+    {
+      "combo": "🤝❤️",
+      "meaning": "Solidarity with warmth; support between people going through the same thing."
+    }
   ],
   "confusedWith": [
-    { "slug": "folded-hands", "difference": "🙏 is one person's palms pressed together to thank, pray or plead. 🤝 is two people's hands clasped in agreement. Use folded hands to ask for or appreciate a favor, and the handshake once something is mutually settled." },
-    { "slug": "thumbs-up", "difference": "👍 is one person's approval and can be passive. 🤝 implies both sides are committing. Answering “deal?” with a thumb works, but the handshake carries the sense of a pact." },
-    { "slug": "oncoming-fist", "difference": "👊 is a fist bump, a casual greeting or show of support between friends. 🤝 is more formal and specifically about agreement, respect or a completed deal." }
+    {
+      "slug": "folded-hands",
+      "difference": "🙏 is one person's palms pressed together to thank, pray or plead. 🤝 is two people's hands clasped in agreement. Use folded hands to ask for or appreciate a favor, and the handshake once something is mutually settled."
+    },
+    {
+      "slug": "thumbs-up",
+      "difference": "👍 is one person's approval and can be passive. 🤝 implies both sides are committing. Answering “deal?” with a thumb works, but the handshake carries the sense of a pact."
+    },
+    {
+      "slug": "oncoming-fist",
+      "difference": "👊 is a fist bump, a casual greeting or show of support between friends. 🤝 is more formal and specifically about agreement, respect or a completed deal."
+    }
   ],
   "avoid": [
     "Do not send it to confirm something you are not ready to commit to, since it reads as a done deal.",
@@ -49,11 +88,34 @@
   ],
   "design": "Two right hands clasped in a handshake, shown from the side. The emoji joined the standard in 2016, and for several years it was yellow only, because the skin tone system could not handle two hands at once. Support for skin tones, including a different tone for each hand, came with a later emoji update. Major platforms draw the clasp almost identically.",
   "faqs": [
-    { "q": "What does 🤝 mean in slang?", "a": "It means “deal,” “respect” or “same.” People send it to accept an arrangement, to acknowledge a shared opinion, or to show solidarity. In memes it links two groups that unexpectedly have something in common." },
-    { "q": "What does 🤝 mean from a guy?", "a": "Usually respect or agreement, the text version of a firm handshake or a nod. Between male friends it often replaces more emotional emojis as a way to say “I've got you” or “we're good.” It is not typically flirtatious." },
-    { "q": "How does the handshake meme work?", "a": "Write one group, the 🤝 emoji, then a second group, and add what they share. For example, “night owls 🤝 early birds: being tired at 3 p.m.” The humor comes from an unexpected common ground between opposites." },
-    { "q": "Can the handshake emoji have different skin tones?", "a": "Yes. It launched in 2016 without skin tone options, which were added in a later update. Current keyboards let you choose one tone for both hands or mix two different tones." },
-    { "q": "Is 🤝 appropriate for professional emails?", "a": "In most modern workplaces, yes, particularly for confirming agreements or welcoming a partner. In very formal correspondence, such as legal or first-contact messages, words alone remain the safer choice." }
+    {
+      "q": "What does 🤝 mean in slang?",
+      "a": "It means “deal,” “respect” or “same.” People send it to accept an arrangement, to acknowledge a shared opinion, or to show solidarity. In memes it links two groups that unexpectedly have something in common."
+    },
+    {
+      "q": "What does 🤝 mean after an argument?",
+      "a": "It is a peace offering. Sending 🤝 after a disagreement says “we're good” or “let's call it even,” the way people shake hands once a dispute is settled. If the other person sends it back, the matter is closed. Sent too soon, while feelings are still raw, it can look like you are skipping the apology."
+    },
+    {
+      "q": "How does the handshake meme work?",
+      "a": "Write one group, the 🤝 emoji, then a second group, and add what they share. For example, “night owls 🤝 early birds: being tired at 3 p.m.” The humor comes from an unexpected common ground between opposites."
+    },
+    {
+      "q": "Can the handshake emoji have different skin tones?",
+      "a": "Yes. It launched in 2016 without skin tone options, which were added in a later update. Current keyboards let you choose one tone for both hands or mix two different tones."
+    },
+    {
+      "q": "Is 🤝 appropriate for professional emails?",
+      "a": "In most modern workplaces, yes, particularly for confirming agreements or welcoming a partner. In very formal correspondence, such as legal or first-contact messages, words alone remain the safer choice."
+    }
   ],
-  "related": ["thumbs-up", "oncoming-fist", "folded-hands", "saluting-face", "flexed-biceps", "money-bag"]
+  "related": [
+    "thumbs-up",
+    "oncoming-fist",
+    "folded-hands",
+    "saluting-face",
+    "flexed-biceps",
+    "money-bag"
+  ],
+  "updated": "2026-12-19"
 }

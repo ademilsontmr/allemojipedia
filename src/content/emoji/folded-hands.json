@@ -7,7 +7,7 @@
     "Three meanings dominate. The first is gratitude: “thank you so much 🙏” is warmer and humbler than the words alone. The second is pleading or hoping, as in “please let this bus come 🙏.” The third is prayer in the religious sense, used when someone is sick, grieving or facing something hard. Which one applies is almost always clear from the sentence around it.",
     "The emoji comes from Japanese phone carriers' original sets, and in Japan pressed palms are an everyday gesture for “please,” “thank you” and “sorry,” including the moment before a meal. That origin explains why the Unicode name is the neutral “folded hands” rather than “praying hands.” Western users mapped it onto Christian prayer, while many South Asian users read it as namaste, the palms-together greeting.",
     "The high-five theory resurfaces online every few years. It is a misreading: the thumbs sit on the same side, the sleeves on most designs match, and the emoji's documented purpose is the gesture of thanks or prayer. That said, enough people have used it for a celebratory hand slap that the recipient may understand it that way in the right context.",
-    "Tone has broadened with use. In wellness and yoga circles it signals calm or respect. In casual slang it expresses reverence for something excellent (“that album 🙏”). Athletes and musicians post it after wins or injuries as shorthand for feeling blessed or asking for support. It is also one of the most used emojis in condolence messages worldwide."
+    "Tone has broadened with use. In wellness and yoga circles it signals calm or respect. In casual slang it expresses reverence for something excellent (“that album 🙏”). Athletes and musicians post it after wins or injuries as shorthand for feeling blessed or asking for support. It is also a fixture of condolence messages."
   ],
   "contexts": [
     {
@@ -28,36 +28,98 @@
     }
   ],
   "examples": [
-    { "text": "Thank you for covering my shift 🙏", "meaning": "Sincere gratitude with a note of humility." },
-    { "text": "Please please let me borrow the car tonight 🙏🙏", "meaning": "Playful begging; the sender really wants a yes." },
-    { "text": "Surgery is tomorrow morning. Keep her in your thoughts 🙏", "meaning": "A request for prayers or good wishes during a serious moment." },
-    { "text": "Interview went well I think 🙏", "meaning": "Hoping for a good outcome that is now out of the sender's hands." },
-    { "text": "That guitar solo 🙏", "meaning": "Reverence: the sender is bowing down to how good it was." },
-    { "text": "Namaste 🙏 see you all in class Thursday", "meaning": "A respectful greeting or sign-off, common in yoga and South Asian contexts." }
+    {
+      "text": "Thank you for covering my shift 🙏",
+      "meaning": "Sincere gratitude with a note of humility."
+    },
+    {
+      "text": "Please please let me borrow the car tonight 🙏🙏",
+      "meaning": "Playful begging; the sender really wants a yes."
+    },
+    {
+      "text": "Surgery is tomorrow morning. Keep her in your thoughts 🙏",
+      "meaning": "A request for prayers or good wishes during a serious moment."
+    },
+    {
+      "text": "Interview went well I think 🙏",
+      "meaning": "Hoping for a good outcome that is now out of the sender's hands."
+    },
+    {
+      "text": "That guitar solo 🙏",
+      "meaning": "Reverence: the sender is bowing down to how good it was."
+    },
+    {
+      "text": "Namaste 🙏 see you all in class Thursday",
+      "meaning": "A respectful greeting or sign-off, common in yoga and South Asian contexts."
+    }
   ],
   "combos": [
-    { "combo": "🙏❤️", "meaning": "Heartfelt thanks or loving support, common in condolence and get-well messages." },
-    { "combo": "🙏✨", "meaning": "Manifesting or wishing for something good; hopeful rather than solemn." },
-    { "combo": "🙏😭", "meaning": "Overwhelmed gratitude, or desperate pleading, depending on the sentence." },
-    { "combo": "🤞🙏", "meaning": "Hoping and praying at once, used while waiting on results or news." }
+    {
+      "combo": "🙏❤️",
+      "meaning": "Heartfelt thanks or loving support, common in condolence and get-well messages."
+    },
+    {
+      "combo": "🙏✨",
+      "meaning": "Manifesting or wishing for something good; hopeful rather than solemn."
+    },
+    {
+      "combo": "🙏😭",
+      "meaning": "Overwhelmed gratitude, or desperate pleading, depending on the sentence."
+    },
+    {
+      "combo": "🤞🙏",
+      "meaning": "Hoping and praying at once, used while waiting on results or news."
+    }
   ],
   "confusedWith": [
-    { "slug": "palms-up-together", "difference": "🤲 shows open, cupped palms facing up, the posture of Islamic dua and of receiving or offering something. 🙏 presses the palms together, which reads as Christian prayer, namaste or thanks. Both can mean prayer, but in different traditions." },
-    { "slug": "raising-hands", "difference": "🙌 lifts both hands in celebration or praise: hooray, hallelujah, yes! 🙏 is quieter, expressing thanks, hope or a request. If a high five is what you mean, 🙌 or ✋ fits better than folded hands." },
-    { "slug": "person-bowing", "difference": "🙇 shows a whole person bowing deeply, used for strong apology, begging or deference in the Japanese sense. 🙏 is only the hands and leans toward thanks and prayer more than apology." }
+    {
+      "slug": "palms-up-together",
+      "difference": "🤲 shows open, cupped palms facing up, the posture of Islamic dua and of receiving or offering something. 🙏 presses the palms together, which reads as Christian prayer, namaste or thanks. Both can mean prayer, but in different traditions."
+    },
+    {
+      "slug": "raising-hands",
+      "difference": "🙌 lifts both hands in celebration or praise: hooray, hallelujah, yes! 🙏 is quieter, expressing thanks, hope or a request. If a high five is what you mean, 🙌 or ✋ fits better than folded hands."
+    },
+    {
+      "slug": "person-bowing",
+      "difference": "🙇 shows a whole person bowing deeply, used for strong apology, begging or deference in the Japanese sense. 🙏 is only the hands and leans toward thanks and prayer more than apology."
+    }
   ],
   "avoid": [
     "Do not use it as a breezy “thanks” right after someone shares something tragic unless you mean prayers or sympathy, since the tone can blur.",
     "Avoid assuming it reads as a high five; most recipients will see prayer or gratitude.",
     "Hold back in formal messages to people who may not welcome religious overtones."
   ],
-  "design": "Two hands pressed flat together, fingers pointing up, usually with a bit of sleeve at each wrist. Today's designs from Apple, Google, Samsung and Microsoft look alike. Older versions varied more: Apple's early artwork had rays of light bursting from behind the hands, and Google's Android once drew a small person with palms together instead of just the hands.",
+  "design": "Two hands pressed flat together, fingers pointing up, usually with a bit of sleeve at each wrist. Current designs on the major platforms look alike. Older versions varied more, and some early artwork added rays of light behind the hands, giving the emoji a more devotional look.",
   "faqs": [
-    { "q": "Is 🙏 a high five or praying hands?", "a": "It is folded hands, meaning prayer, please or thank you. The high-five idea is a popular internet myth. The emoji came from Japanese sets where pressed palms express gratitude and requests, and both hands belong to one person." },
-    { "q": "What does 🙏 mean from a guy or a girl?", "a": "It carries no romantic meaning from anyone. It usually says thank you, please or “hoping for the best.” After you share something difficult, it signals support. It is respectful rather than flirty." },
-    { "q": "Is the folded hands emoji religious?", "a": "It can be but does not have to be. Many people use it for prayer in Christian, Hindu, Buddhist and other traditions, while just as many use it secularly for thanks or pleading. Its official name deliberately avoids mentioning prayer." },
-    { "q": "What does 🙏 mean in Japan?", "a": "It represents the palms-together gesture used to say please, thank you or sorry, and the pose made with “itadakimasu” before eating. Japanese users read it as polite gratitude or apology far more than as religious prayer." },
-    { "q": "Can I use 🙏 to say namaste?", "a": "Yes. The gesture matches the Indian greeting in which palms are pressed together, often with a slight bow. Many South Asian users send it as a respectful hello, goodbye or thank you in exactly that sense." }
+    {
+      "q": "Why is 🙏 not a high five?",
+      "a": "It is folded hands, meaning prayer, please or thank you. The high-five idea is a popular internet myth. The emoji came from Japanese sets where pressed palms express gratitude and requests, and both hands belong to one person."
+    },
+    {
+      "q": "What does 🙏 mean in condolence messages?",
+      "a": "There it means “thinking of you” or “praying for you and your family.” People of any faith, or none, post it under news of a death or illness to show support when words feel inadequate. It often appears with 🤍 or 💔, and it is read as sincere, never as a casual thanks."
+    },
+    {
+      "q": "Is the folded hands emoji religious?",
+      "a": "It can be but does not have to be. Many people use it for prayer in Christian, Hindu, Buddhist and other traditions, while just as many use it secularly for thanks or pleading. Its official name deliberately avoids mentioning prayer."
+    },
+    {
+      "q": "What does 🙏 mean in Japan?",
+      "a": "It represents the palms-together gesture used to say please, thank you or sorry, and the pose made with “itadakimasu” before eating. Japanese users read it as polite gratitude or apology far more than as religious prayer."
+    },
+    {
+      "q": "Can I use 🙏 to say namaste?",
+      "a": "Yes. The gesture matches the Indian greeting in which palms are pressed together, often with a slight bow. Many South Asian users send it as a respectful hello, goodbye or thank you in exactly that sense."
+    }
   ],
-  "related": ["palms-up-together", "raising-hands", "person-bowing", "smiling-face-with-halo", "pleading-face", "red-heart"]
+  "related": [
+    "palms-up-together",
+    "raising-hands",
+    "person-bowing",
+    "smiling-face-with-halo",
+    "pleading-face",
+    "red-heart"
+  ],
+  "updated": "2026-12-19"
 }

@@ -1,5 +1,6 @@
 {
   "slug": "winking-face",
+  "updated": "2026-12-19",
   "title": "Winking Face Emoji 😉 Meaning: Flirting or Just Joking?",
   "description": "The winking face emoji 😉 can mean “just kidding,” “you know what I mean,” or outright flirting. Learn how to tell them apart and why a wink at work can backfire.",
   "summary": "The 😉 winking face means the sender is joking, hinting, or flirting. A wink says “there's more to this than the words,” so it marks teasing, shared secrets, innuendo, and playful interest. It is friendly between people who know each other and easily misread between people who do not.",
@@ -24,36 +25,97 @@
     }
   ],
   "examples": [
-    { "text": "Don't worry, I'd never tell anyone about the karaoke 😉", "meaning": "Teasing; the secret is safe, and the sender enjoys knowing it." },
-    { "text": "You clean up nicely 😉", "meaning": "A flirtatious compliment." },
-    { "text": "Somebody might be getting a delivery today 😉", "meaning": "Hinting at a surprise without giving it away." },
-    { "text": "I let you win, obviously 😉", "meaning": "A playful boast not meant to be believed." },
-    { "text": "My place or yours? 😉", "meaning": "Direct romantic or sexual suggestion delivered with humor." },
-    { "text": "“Working from home” today 😉", "meaning": "Implies they are not really working." }
+    {
+      "text": "Don't worry, I'd never tell anyone about the karaoke 😉",
+      "meaning": "Teasing; the secret is safe, and the sender enjoys knowing it."
+    },
+    {
+      "text": "You clean up nicely 😉",
+      "meaning": "A flirtatious compliment."
+    },
+    {
+      "text": "Somebody might be getting a delivery today 😉",
+      "meaning": "Hinting at a surprise without giving it away."
+    },
+    {
+      "text": "I let you win, obviously 😉",
+      "meaning": "A playful boast not meant to be believed."
+    },
+    {
+      "text": "My place or yours? 😉",
+      "meaning": "Direct romantic or sexual suggestion delivered with humor."
+    },
+    {
+      "text": "“Working from home” today 😉",
+      "meaning": "Implies they are not really working."
+    }
   ],
   "combos": [
-    { "combo": "😉😘", "meaning": "Flirty goodbye; teasing followed by a kiss." },
-    { "combo": "😉👌", "meaning": "Got it, say no more; understanding an unspoken message." },
-    { "combo": "😉🤫", "meaning": "This stays between us." },
-    { "combo": "😉🔥", "meaning": "Open flirtation; telling someone they look good." }
+    {
+      "combo": "😉😘",
+      "meaning": "Flirty goodbye; teasing followed by a kiss."
+    },
+    {
+      "combo": "😉👌",
+      "meaning": "Got it, say no more; understanding an unspoken message."
+    },
+    {
+      "combo": "😉🤫",
+      "meaning": "This stays between us."
+    },
+    {
+      "combo": "😉🔥",
+      "meaning": "Open flirtation; telling someone they look good."
+    }
   ],
   "confusedWith": [
-    { "slug": "winking-face-with-tongue", "difference": "😜 winks while sticking out its tongue. It is goofy and wild, signaling “I'm being silly,” with little romantic charge. 😉 is smoother and more suggestive. For a joke with no flirting implied, 😜 is the safer of the two." },
-    { "slug": "smirking-face", "difference": "😏 has a one-sided smile and sideways glance. It is smug, sly, and more openly sexual in flirting. 😉 is lighter and friendlier; it invites you into the joke, while 😏 suggests the sender is pleased with themselves." },
-    { "slug": "face-blowing-a-kiss", "difference": "😘 winks too, but adds a heart blown from the lips. It expresses affection, thanks, or love outright. 😉 only implies. Use 😘 for warmth toward people you are close to and 😉 for hints and teasing." }
+    {
+      "slug": "winking-face-with-tongue",
+      "difference": "😜 winks while sticking out its tongue. It is goofy and wild, signaling “I'm being silly,” with little romantic charge. 😉 is smoother and more suggestive. For a joke with no flirting implied, 😜 is the safer of the two."
+    },
+    {
+      "slug": "smirking-face",
+      "difference": "😏 has a one-sided smile and sideways glance. It is smug, sly, and more openly sexual in flirting. 😉 is lighter and friendlier; it invites you into the joke, while 😏 suggests the sender is pleased with themselves."
+    },
+    {
+      "slug": "face-blowing-a-kiss",
+      "difference": "😘 winks too, but adds a heart blown from the lips. It expresses affection, thanks, or love outright. 😉 only implies. Use 😘 for warmth toward people you are close to and 😉 for hints and teasing."
+    }
   ],
   "avoid": [
     "Don't send it to coworkers or acquaintances alongside personal compliments, where it reads as an advance.",
     "Avoid it after serious statements or instructions, because it suggests you did not mean what you said.",
     "Skip it with someone who has shown no interest in flirting; repeated winks feel pushy."
   ],
-  "design": "A yellow face with one eye open and the other closed in a wink, plus a small smile that is often slightly lopsided. Which eye winks can differ: most platforms close the eye on the right side of the image. Some designs raise an eyebrow over the open eye. The differences between Apple, Google, Samsung, and Microsoft are minor and do not change how it is read.",
+  "design": "A yellow face with one eye open and the other closed in a wink, plus a small smile that is often slightly lopsided. Some designs raise an eyebrow over the open eye. Differences between platforms are minor and do not change how it is read, since the closed eye alone carries the meaning.",
   "faqs": [
-    { "q": "Does 😉 always mean flirting?", "a": "No. It means joking or hinting at least as often. It becomes flirting when it follows compliments, suggestive remarks, or personal attention. From a friend or family member mid-banter, it almost always means “just kidding.”" },
-    { "q": "What does 😉 mean from a guy?", "a": "Often playful interest, particularly if you are not already close friends and the wink follows a compliment or invitation. It can also be plain joking. Consistency is the tell: flirting shows up as a pattern, not a single emoji." },
-    { "q": "What does 😉 mean from a girl?", "a": "The same range applies: teasing, a shared joke, or flirtation. A wink after something bold she has said usually softens it into a joke with a hint of truth. Consider how she talks to you overall before drawing conclusions." },
-    { "q": "Is 😉 creepy?", "a": "It can be when the relationship does not support it. A wink from a stranger, a much older contact, or a boss, especially attached to comments about appearance, tends to feel unwelcome. Between people with established rapport it is charming." },
-    { "q": "What is the difference between 😉 and ;)?", "a": "They mean the same thing. The typed ;) is the original emoticon and many apps convert it into 😉 automatically. Some people feel the typed version is subtler and the yellow face more emphatic, but that is a matter of taste." }
+    {
+      "q": "Does 😉 always mean flirting?",
+      "a": "No. It means joking or hinting at least as often. It becomes flirting when it follows compliments, suggestive remarks, or personal attention. From a friend or family member mid-banter, it almost always means “just kidding.”"
+    },
+    {
+      "q": "What does 😉 mean from a guy or a girl?",
+      "a": "Often playful interest, particularly when the wink follows a compliment, an invitation or something bold they said. It can also be plain joking that softens a cheeky remark. Consistency is the tell: flirting shows up as a pattern across a conversation, not as a single emoji."
+    },
+    {
+      "q": "What does 😉 mean from a parent or relative?",
+      "a": "Almost always “just kidding” or “you know what I mean.” Plenty of people, parents and aunts included, use the wink as their standard joke marker, the way others use 😂. If it seems oddly flirty coming from family, it is a texting habit, not a hidden message."
+    },
+    {
+      "q": "Is 😉 creepy?",
+      "a": "It can be when the relationship does not support it. A wink from a stranger, a much older contact, or a boss, especially attached to comments about appearance, tends to feel unwelcome. Between people with established rapport it is charming."
+    },
+    {
+      "q": "What is the difference between 😉 and ;)?",
+      "a": "They mean the same thing. The typed ;) is the original emoticon and many apps convert it into 😉 automatically. Some people feel the typed version is subtler and the yellow face more emphatic, but that is a matter of taste."
+    }
   ],
-  "related": ["winking-face-with-tongue", "smirking-face", "face-blowing-a-kiss", "smiling-face-with-horns", "shushing-face", "zany-face"]
+  "related": [
+    "winking-face-with-tongue",
+    "smirking-face",
+    "face-blowing-a-kiss",
+    "smiling-face-with-horns",
+    "shushing-face",
+    "zany-face"
+  ]
 }

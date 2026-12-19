@@ -3,6 +3,7 @@ title: "Thanksgiving Emojis: Copy and Paste Sets, Meanings, Greetings"
 description: "Copy and paste Thanksgiving emojis, what the turkey, pie, corn, and autumn leaves mean, and ready-to-send greetings for family, friends, coworkers, and clients."
 excerpt: "Tap-to-copy Thanksgiving emoji sets, what each one means, the stand-ins for dishes that have no emoji, and greetings you can send as-is."
 pubDate: 2026-11-19
+updatedDate: 2026-12-19
 category: "Holidays"
 heroEmoji: "🦃"
 copyList:
@@ -45,8 +46,6 @@ keywords:
 ---
 
 The core Thanksgiving emojis are the turkey 🦃, the pie 🥧, the ear of corn 🌽, the fallen leaf 🍂, and folded hands 🙏 for gratitude. Copy them from the sets above, add two or three to the end of a greeting, and the message reads as Thanksgiving at a glance. US Thanksgiving 2026 is Thursday, November 26.
-
-The rest of this guide explains what each emoji means, what to use for the dishes that have no emoji, and gives greetings and captions you can send as they are.
 
 ## What each Thanksgiving emoji means
 
@@ -209,7 +208,7 @@ A note on history: the holiday's origin story centers on a 1621 harvest meal sha
 
 **Do not spell out the message in pictures.** Screen readers announce each emoji by name, so "🦃🦃🦃🦃" is heard as "turkey" four times. The [accessibility guide](/blog/emoji-accessibility-screen-readers/) has more on writing messages that work for everyone.
 
-## A rule of thumb before you hit send
+## Five checks before you hit send
 
 1. **Words first, emojis last.** "Happy Thanksgiving!" followed by two or three emojis reads better than emojis sprinkled through the sentence.
 2. **Match the emoji to the relationship.** 🧡🦃 for family, 🫶🍂 for friends, 🍂 or 🙏 alone for coworkers and clients.

@@ -1,5 +1,6 @@
 {
   "slug": "eggplant",
+  "updated": "2026-12-19",
   "title": "Eggplant Emoji 🍆 Meaning: The Internet’s Rudest Vegetable",
   "description": "The 🍆 eggplant emoji is the standard symbol for a penis in texting and social media. Learn where the slang came from and when it still means dinner.",
   "summary": "The 🍆 eggplant emoji is used almost universally to mean a penis. It appears in sexting, dirty jokes and thirst comments, and only rarely refers to the vegetable. Because the sexual meaning is so well known, sending it to the wrong person can cause real embarrassment.",
@@ -23,23 +24,62 @@
     }
   ],
   "examples": [
-    { "text": "Come over 🍆😏", "meaning": "A direct sexual invitation." },
-    { "text": "So how was the date?? 🍆👀", "meaning": "A friend nosily asking whether things got physical." },
-    { "text": "Eggplant parm tonight 🍆🧀🍅", "meaning": "A literal dinner plan, made clear by the other ingredients." },
-    { "text": "He walks in like he's got big 🍆 energy", "meaning": "Teasing someone for acting overly confident or macho." },
-    { "text": "First harvest from the garden 🍆🌱", "meaning": "A gardener proudly showing homegrown eggplants." },
-    { "text": "That new shirtless poster 🍆💦", "meaning": "A thirst comment expressing sexual attraction to someone." }
+    {
+      "text": "Come over 🍆😏",
+      "meaning": "A direct sexual invitation."
+    },
+    {
+      "text": "So how was the date?? 🍆👀",
+      "meaning": "A friend nosily asking whether things got physical."
+    },
+    {
+      "text": "Eggplant parm tonight 🍆🧀🍅",
+      "meaning": "A literal dinner plan, made clear by the other ingredients."
+    },
+    {
+      "text": "He walks in like he's got big 🍆 energy",
+      "meaning": "Teasing someone for acting overly confident or macho."
+    },
+    {
+      "text": "First harvest from the garden 🍆🌱",
+      "meaning": "A gardener proudly showing homegrown eggplants."
+    },
+    {
+      "text": "That new shirtless poster 🍆💦",
+      "meaning": "A thirst comment expressing sexual attraction to someone."
+    }
   ],
   "combos": [
-    { "combo": "🍆🍑", "meaning": "Sex, particularly penetrative sex; the most common explicit emoji pairing." },
-    { "combo": "🍆💦", "meaning": "Ejaculation or sexual arousal." },
-    { "combo": "🍆👅", "meaning": "A reference to oral sex." },
-    { "combo": "🍆🍅🧄", "meaning": "Cooking with eggplant; the extra ingredients keep it literal." }
+    {
+      "combo": "🍆🍑",
+      "meaning": "Sex, particularly penetrative sex; the most common explicit emoji pairing."
+    },
+    {
+      "combo": "🍆💦",
+      "meaning": "Ejaculation or sexual arousal."
+    },
+    {
+      "combo": "🍆👅",
+      "meaning": "A reference to oral sex."
+    },
+    {
+      "combo": "🍆🍅🧄",
+      "meaning": "Cooking with eggplant; the extra ingredients keep it literal."
+    }
   ],
   "confusedWith": [
-    { "slug": "banana", "difference": "🍌 can also mean a penis, but it is sillier and far more often literal. The eggplant is the default and reads as sexual with no help from context; the banana needs a wink to get there." },
-    { "slug": "peach", "difference": "🍑 represents a butt, not a penis. The two complete each other in sexual messages, which is why they are so often confused as “the same kind of emoji” while meaning different things." },
-    { "slug": "hot-dog", "difference": "🌭 is occasionally used as phallic humor, yet it mostly means cookouts and ballgames. It lacks the eggplant's automatic innuendo." }
+    {
+      "slug": "banana",
+      "difference": "🍌 can also mean a penis, but it is sillier and far more often literal. The eggplant is the default and reads as sexual with no help from context; the banana needs a wink to get there."
+    },
+    {
+      "slug": "peach",
+      "difference": "🍑 represents a butt, not a penis. The two complete each other in sexual messages, which is why they are so often confused as “the same kind of emoji” while meaning different things."
+    },
+    {
+      "slug": "hot-dog",
+      "difference": "🌭 is occasionally used as phallic humor, yet it mostly means cookouts and ballgames. It lacks the eggplant's automatic innuendo."
+    }
   ],
   "avoid": [
     "Never send it to coworkers, clients, relatives or anyone who has not invited that kind of message.",
@@ -48,11 +88,33 @@
   ],
   "design": "The emoji depicts a single deep-purple eggplant with a green stem cap, generally drawn at a diagonal. Proportions differ a little, with some versions longer and slimmer and others plumper, and highlights vary in glossiness. No vendor's design changes the meaning; the shape that inspired the slang is present on every platform.",
   "faqs": [
-    { "q": "Why does the eggplant emoji mean a penis?", "a": "Its shape. Among the early food emojis, the eggplant was the most phallic, and users adopted it for that purpose within a few years of emoji keyboards becoming common. Repetition in memes and media made the meaning standard." },
-    { "q": "What does 🍆 mean from a girl?", "a": "The same thing it means from anyone: a reference to a penis or to sex. She might be flirting, joking with friends or reacting to someone attractive. Tone and relationship tell you whether it is an invitation or just humor." },
-    { "q": "Can I use 🍆 for actual eggplant?", "a": "You can, and cooks do, but expect a joke in reply. Surround it with other ingredients or type the word to keep things clear. In professional food writing many people skip the emoji altogether." },
-    { "q": "Is the eggplant emoji banned on Instagram?", "a": "The emoji itself is allowed. Instagram once blocked hashtag searches for it, and Meta's rules treat it as sexual when it accompanies a request or offer for sexual contact. Ordinary joking use is not removed." },
-    { "q": "What does “big 🍆 energy” mean?", "a": "It is a play on “big dick energy,” a slang phrase for quiet, unforced confidence. Written with the emoji it is typically used with a wink, either as a compliment or to poke fun at someone's bravado." }
+    {
+      "q": "Why does the eggplant emoji mean a penis?",
+      "a": "Its shape. Among the early food emojis, the eggplant was the most phallic, and users adopted it for that purpose within a few years of emoji keyboards becoming common. Repetition in memes and media made the meaning standard."
+    },
+    {
+      "q": "What does 🍆 mean from a guy or a girl?",
+      "a": "The same thing from anyone: a reference to a penis or to sex. In a private chat it may be flirting or an invitation; in a friend group it is usually a joke about someone's love life or a reaction to an attractive celebrity. Tone and the relationship tell you which one you are looking at."
+    },
+    {
+      "q": "Can I use 🍆 for actual eggplant?",
+      "a": "You can, and cooks do, but expect a joke in reply. Surround it with other ingredients or type the word to keep things clear. In professional food writing many people skip the emoji altogether."
+    },
+    {
+      "q": "Is the eggplant emoji banned on Instagram?",
+      "a": "The emoji itself is allowed. Instagram once blocked hashtag searches for it, and Meta's rules treat it as sexual when it accompanies a request or offer for sexual contact. Ordinary joking use is not removed."
+    },
+    {
+      "q": "What does “big 🍆 energy” mean?",
+      "a": "It is a play on “big dick energy,” a slang phrase for quiet, unforced confidence. Written with the emoji it is typically used with a wink, either as a compliment or to poke fun at someone's bravado."
+    }
   ],
-  "related": ["peach", "banana", "sweat-droplets", "smirking-face", "tongue", "hot-pepper"]
+  "related": [
+    "peach",
+    "banana",
+    "sweat-droplets",
+    "smirking-face",
+    "tongue",
+    "hot-pepper"
+  ]
 }

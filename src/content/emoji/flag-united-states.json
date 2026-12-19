@@ -1,5 +1,6 @@
 {
   "slug": "flag-united-states",
+  "updated": "2026-12-19",
   "title": "🇺🇸 US Flag Emoji Meaning: Stars, Stripes and Memes",
   "description": "The US flag emoji 🇺🇸 stands for the United States: July 4, Team USA, hometown pride and ironic patriotism memes. See its design, uses and look-alikes.",
   "summary": "The 🇺🇸 emoji is the flag of the United States, the Stars and Stripes. It marks American identity, national holidays like the Fourth of July, Team USA at the Olympics and World Cup, and anything made in or shipped from America. Online it is also the centerpiece of loud, self-aware patriotism jokes.",
@@ -77,7 +78,7 @@
     "Do not use it as a generic “English language” icon when your audience includes British, Australian, or other English speakers who may find it exclusionary.",
     "Avoid the eagle-and-flag meme tone in posts about real military casualties or national tragedies."
   ],
-  "design": "Every vendor draws the same elements: thirteen red and white stripes and a blue rectangle of white stars in the upper hoist corner, though at emoji size the fifty stars are simplified to dots or a reduced grid. Apple and Google render a waving flag; some other sets use a flat rectangle. Windows does not draw country flags at all and displays the letters US.",
+  "design": "The flag has thirteen red and white stripes and a blue rectangle of white stars in the upper hoist corner, though at emoji size the fifty stars shrink to dots or a reduced grid. Some emoji sets render it as a waving flag and others as a flat rectangle. Windows does not draw country flags at all and displays the letters US instead.",
   "faqs": [
     {
       "q": "How is the US flag emoji made?",

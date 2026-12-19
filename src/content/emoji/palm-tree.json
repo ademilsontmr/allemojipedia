@@ -6,8 +6,8 @@
   "meaning": [
     "The core meaning is escape. 🌴 turns up in airport selfies, beach photos, countdowns to a trip and messages that say the sender is unreachable for a while. It works as a one-symbol \"I'm on vacation\" and as wishful thinking during a gray week: \"I need to be somewhere with 🌴 right now.\"",
     "It also stands for place. People from Florida, Southern California, Hawaii, the Caribbean and other palm-lined regions use it as a hometown marker in bios and captions, much as others use a state flag. Los Angeles imagery in particular, palms along a boulevard at sunset, is often summed up with 🌴 and 🌅.",
-    "For Christians the emoji has a liturgical use. Palm Sunday, the Sunday before Easter, commemorates Jesus' entry into Jerusalem, when the Gospels describe the crowd greeting him with branches, John's Gospel specifying palms. Catholic, Orthodox, Anglican and other churches hand out palms at the service, and in Catholic practice the blessed palms are later burned to make the ashes for the next Ash Wednesday. Parish posts announcing Holy Week often begin with 🌴.",
-    "Slang use is mild. \"Palm tree\" can stand for an easygoing, low-stress outlook, and the emoji sometimes decorates relaxed playlists or summer drinks. There is no widespread hidden meaning. Outside travel and Holy Week, people also use it for houseplants, tiki-themed parties and tropical-flavored drinks, where it simply marks the theme."
+    "For Christians the emoji has a liturgical use. Palm Sunday, the Sunday before Easter, commemorates Jesus' entry into Jerusalem, when the Gospels describe the crowd greeting him with branches, John's Gospel specifying palms. Catholic, Orthodox, Anglican and other churches hand out palms at the service, and in many churches the blessed palms are later burned to make the ashes for the next Ash Wednesday. Parish posts announcing Holy Week often begin with 🌴.",
+    "Slang use is mild. There is no widespread hidden meaning beyond vacation mode. Beach weddings, Miami and Los Angeles posts, and summer playlist covers lean on it as an instant sign of warm weather. Outside travel and Holy Week, people also use it for houseplants, tiki-themed parties and tropical-flavored drinks, where it simply marks the theme."
   ],
   "contexts": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "On Palm Sunday",
-      "body": "Churches, Catholic schools and believers post 🌴 to announce Palm Sunday Mass or services, share the Gospel reading, or show the palm crosses people fold from the fronds. It often appears with ✝️ or 🙏 and opens Holy Week messages that end with Easter greetings."
+      "body": "Churches and believers post 🌴 to announce Palm Sunday services, share the Gospel reading, or show the palm crosses people fold from the fronds. It often appears with ✝️ or 🙏 and opens Holy Week messages that end with Easter greetings."
     }
   ],
   "examples": [
@@ -33,7 +33,7 @@
       "meaning": "Counting down to a beach trip."
     },
     {
-      "text": "Palm Sunday Mass at 9 and 11, palms blessed at both 🌴✝️",
+      "text": "Palm Sunday services at 9 and 11, palms handed out at both 🌴✝️",
       "meaning": "A parish announcing Palm Sunday service times."
     },
     {
@@ -111,5 +111,6 @@
     "airplane",
     "coconut",
     "latin-cross"
-  ]
+  ],
+  "updated": "2026-12-19"
 }

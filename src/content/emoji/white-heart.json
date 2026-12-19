@@ -10,42 +10,116 @@
     "Then there is aesthetics. The “clean girl” look, white sneakers, linen bedding, Scandinavian interiors and beige-and-cream color schemes all call for a heart that will not clash, and 🤍 is it. Romantically it works as a tender, slightly reserved gesture. It promises sincerity more than passion, which some find sweeter than red and others find a bit distant."
   ],
   "contexts": [
-    { "label": "In sympathy", "body": "After a loss, a white heart says “I'm so sorry” with gentleness. It suits public comments and private texts alike, and it is safe across most cultures and beliefs. Pairing it with a dove adds a wish for peace. If you were close to the person, add words; the emoji supports a message and should not replace one." },
-    { "label": "In texting", "body": "Day to day it is a soft sign-off. “Thank you for everything 🤍” and “home safe 🤍” show care without intensity. Because it is so neutral in tone, it works for friends, relatives and people you know only a little. Plenty of users have it as the top heart in their recents." },
-    { "label": "From a crush", "body": "A white heart is affectionate and a little shy. It often appears in the early stage, when someone wants to be sweet but is not ready for red. Take it as a good sign of sincerity. It is less flirtatious than pink, so do not expect it to settle whether they like you; their effort will." },
-    { "label": "In captions", "body": "Bridal photos, winter landscapes, white roses, minimalist apartments and all-white outfits are its staples. It also closes captions where the poster wants to seem understated: one word and 🤍. Brands with clean, neutral identities use it in place of the louder red heart." }
+    {
+      "label": "In sympathy",
+      "body": "After a loss, a white heart says “I'm so sorry” with gentleness. It suits public comments and private texts alike, and it is safe across most cultures and beliefs. Pairing it with a dove adds a wish for peace. If you were close to the person, add words; the emoji supports a message and should not replace one."
+    },
+    {
+      "label": "In texting",
+      "body": "Day to day it is a soft sign-off. “Thank you for everything 🤍” and “home safe 🤍” show care without intensity. Because it is so neutral in tone, it works for friends, relatives and people you know only a little. Plenty of users have it as the top heart in their recents."
+    },
+    {
+      "label": "From a crush",
+      "body": "A white heart is affectionate and a little shy. It often appears in the early stage, when someone wants to be sweet but is not ready for red. Take it as a good sign of sincerity. It is less flirtatious than pink, so do not expect it to settle whether they like you; their effort will."
+    },
+    {
+      "label": "In captions",
+      "body": "Bridal photos, winter landscapes, white roses, minimalist apartments and all-white outfits are its staples. It also closes captions where the poster wants to seem understated: one word and 🤍. Brands with clean, neutral identities use it in place of the louder red heart."
+    }
   ],
   "examples": [
-    { "text": "Rest in peace, sweet girl 🤍🕊️", "meaning": "Mourning and a wish for peace for someone who has died." },
-    { "text": "Said yes to the dress 🤍", "meaning": "Bridal excitement, with the heart matching the gown." },
-    { "text": "Welcome to the world, little one 🤍", "meaning": "Tender love for a newborn." },
-    { "text": "Thank you for being so kind to me 🤍", "meaning": "Sincere, gentle gratitude." },
-    { "text": "Goodnight 🤍", "meaning": "Soft affection; sweet without being intense." },
-    { "text": "Snow day 🤍❄️", "meaning": "A wintry caption using the heart for its color." }
+    {
+      "text": "Rest in peace, sweet girl 🤍🕊️",
+      "meaning": "Mourning and a wish for peace for someone who has died."
+    },
+    {
+      "text": "Said yes to the dress 🤍",
+      "meaning": "Bridal excitement, with the heart matching the gown."
+    },
+    {
+      "text": "Welcome to the world, little one 🤍",
+      "meaning": "Tender love for a newborn."
+    },
+    {
+      "text": "Thank you for being so kind to me 🤍",
+      "meaning": "Sincere, gentle gratitude."
+    },
+    {
+      "text": "Goodnight 🤍",
+      "meaning": "Soft affection; sweet without being intense."
+    },
+    {
+      "text": "Snow day 🤍❄️",
+      "meaning": "A wintry caption using the heart for its color."
+    }
   ],
   "combos": [
-    { "combo": "🤍🕊️", "meaning": "Peace and condolences; a standard pairing for memorial messages." },
-    { "combo": "🤍💍", "meaning": "Engagement or wedding joy." },
-    { "combo": "🤍✨", "meaning": "Clean, glowing aesthetic; elegance and fresh starts." },
-    { "combo": "🖤🤍", "meaning": "Black-and-white contrast for monochrome photos, or a yin-and-yang pairing between two people." }
+    {
+      "combo": "🤍🕊️",
+      "meaning": "Peace and condolences; a standard pairing for memorial messages."
+    },
+    {
+      "combo": "🤍💍",
+      "meaning": "Engagement or wedding joy."
+    },
+    {
+      "combo": "🤍✨",
+      "meaning": "Clean, glowing aesthetic; elegance and fresh starts."
+    },
+    {
+      "combo": "🖤🤍",
+      "meaning": "Black-and-white contrast for monochrome photos, or a yin-and-yang pairing between two people."
+    }
   ],
   "confusedWith": [
-    { "slug": "grey-heart", "difference": "🩶 is a true grey, cooler and more neutral in feeling. On light backgrounds 🤍 is drawn with a grey edge or shading so it stays visible, which makes them look alike at a glance, but white carries purity and sympathy that grey lacks." },
-    { "slug": "black-heart", "difference": "Both are used in mourning. 🖤 is heavier and also covers dark humor and edgy style. 🤍 is gentle and hopeful, and is the usual choice when the person who died was very young or the tone is one of peace." },
-    { "slug": "red-heart", "difference": "❤️ declares love with full warmth and is romantic by default. 🤍 is quieter and more versatile, at home in a condolence note or a minimalist caption where red would be too strong." }
+    {
+      "slug": "grey-heart",
+      "difference": "🩶 is a true grey, cooler and more neutral in feeling. On light backgrounds 🤍 is drawn with a grey edge or shading so it stays visible, which makes them look alike at a glance, but white carries purity and sympathy that grey lacks."
+    },
+    {
+      "slug": "black-heart",
+      "difference": "Both are used in mourning. 🖤 is heavier and also covers dark humor and edgy style. 🤍 is gentle and hopeful, and is the usual choice when the person who died was very young or the tone is one of peace."
+    },
+    {
+      "slug": "red-heart",
+      "difference": "❤️ declares love with full warmth and is romantic by default. 🤍 is quieter and more versatile, at home in a condolence note or a minimalist caption where red would be too strong."
+    }
   ],
   "avoid": [
     "Do not use it flippantly in threads where others are posting it to mourn.",
     "If you want to make romantic feelings unmistakable, choose red or pink over white.",
     "Be careful placing it after harsh criticism, where its innocence reads as sarcasm."
   ],
-  "design": "A heart in white or very pale grey, outlined or shaded so that it remains visible against a white background. Apple gives it a soft silver gradient, and flatter designs elsewhere use a thin grey border. It arrived in 2019 together with the brown heart. It is distinct from the hollow text symbols ♡ and ♥ that people typed before a white emoji heart existed.",
+  "design": "A heart in white or very pale grey, outlined or shaded so that it remains visible against a white background. Some designs use a soft grey gradient for depth, while flatter ones rely on a thin grey outline. It arrived in 2019 together with the brown heart. It is distinct from the hollow text symbols ♡ and ♥ that people typed before a white emoji heart existed.",
   "faqs": [
-    { "q": "What does 🤍 mean from a girl?", "a": "Often it is simply her preferred heart, soft and aesthetically neutral. It shows sincere affection, whether for a friend or someone she is getting to know. From a girl you are dating, it is sweet and genuine, though milder than a red heart." },
-    { "q": "What does 🤍 mean from a guy?", "a": "Usually real but gentle care. A guy who sends a white heart is being considerate and a bit reserved. In early dating it can be a way to show feelings without coming on strong. In a sad context it is sympathy." },
-    { "q": "Why do people use the white heart when someone dies?", "a": "White is associated with peace, innocence and the afterlife in many traditions, and the heart adds love. Together they make a quiet expression of grief and comfort that feels less stark than black." },
-    { "q": "Is the white heart romantic or platonic?", "a": "Both are possible. It leans platonic and tender, which is why it is so widely usable. Couples do send it, especially those who favor understated style, but it does not signal desire the way ❤️ or ❤️‍🔥 do." },
-    { "q": "What does 🤍 mean on Instagram and TikTok?", "a": "Mainly aesthetics and soft appreciation. It appears in minimalist captions, under wedding and baby posts, and as a tasteful way to compliment someone. In comment sections after a death it means condolences." }
+    {
+      "q": "What does 🤍 mean from a guy or a girl?",
+      "a": "From anyone, it usually shows sincere, gentle affection, the kind people send before they are ready for red. It can be a friend's preferred aesthetic heart or a considerate sign of interest from someone they are getting to know. In a sad context it means sympathy."
+    },
+    {
+      "q": "What is the difference between 🤍 and ♡?",
+      "a": "♡ is an old text symbol, a hollow outline that takes the color of the surrounding text and was typed long before emoji hearts existed. 🤍 is a full-color emoji added in 2019, filled white so it shows on any background. Some people still prefer ♡ for a minimal, retro look."
+    },
+    {
+      "q": "Why do people use the white heart when someone dies?",
+      "a": "White is associated with peace, innocence and the afterlife in many traditions, and the heart adds love. Together they make a quiet expression of grief and comfort that feels less stark than black."
+    },
+    {
+      "q": "Is the white heart romantic or platonic?",
+      "a": "Both are possible. It leans platonic and tender, which is why it is so widely usable. Couples do send it, especially those who favor understated style, but it does not signal desire the way ❤️ or ❤️‍🔥 do."
+    },
+    {
+      "q": "What does 🤍 mean on Instagram and TikTok?",
+      "a": "Mainly aesthetics and soft appreciation. It appears in minimalist captions, under wedding and baby posts, and as a tasteful way to compliment someone. In comment sections after a death it means condolences."
+    }
   ],
-  "related": ["black-heart", "grey-heart", "brown-heart", "dove", "red-heart", "light-blue-heart"]
+  "related": [
+    "black-heart",
+    "grey-heart",
+    "brown-heart",
+    "dove",
+    "red-heart",
+    "light-blue-heart"
+  ],
+  "updated": "2026-12-19"
 }

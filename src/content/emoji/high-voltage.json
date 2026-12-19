@@ -22,28 +22,67 @@
       "body": "Chargers and Tampa Bay Lightning supporters use it as a team emoji, as do fans of Oklahoma City's Thunder. Sprinters and anyone nicknamed for speed get tagged with it. Harry Potter readers use it in bios and birthday posts, and comic fans for the Flash and other electrically powered heroes."
     },
     {
-      "label": "From a crush",
-      "body": "A bolt in a flirty message points to a spark: instant attraction or electric chemistry. “Felt that ⚡” after a first date is a positive sign. It is less common than fire for attraction, and where fire says someone looks good, the bolt says something happened between you."
+      "label": "In weather updates",
+      "body": "When a thunderstorm rolls in, ⚡ is the quick way to report it: “lightning everywhere ⚡ power just flickered.” Local news accounts and weather fans put it beside storm warnings, and friends send it to explain a dropped call or a delayed flight. For a full storm, 🌩️ or ⛈️ adds the cloud, but the lone bolt is the usual shorthand."
     }
   ],
   "examples": [
-    { "text": "⚡ quick one: are we still on for 3?", "meaning": "Flagging a brief question that needs only a fast answer." },
-    { "text": "Power's out on our whole street ⚡😩", "meaning": "Reporting an electrical outage, probably caused by a storm." },
-    { "text": "0 to 80% in 18 minutes ⚡", "meaning": "Advertising or praising fast battery charging." },
-    { "text": "First date and there was definitely a ⚡", "meaning": "Saying the sender felt immediate chemistry with someone." },
-    { "text": "Bolt Up ⚡⚡ let's go Chargers", "meaning": "A fan cheering on the NFL team whose logo is a lightning bolt." },
-    { "text": "Flash sale ⚡ 40% off until midnight", "meaning": "A store promoting a short, urgent discount." }
+    {
+      "text": "⚡ quick one: are we still on for 3?",
+      "meaning": "Flagging a brief question that needs only a fast answer."
+    },
+    {
+      "text": "Power's out on our whole street ⚡😩",
+      "meaning": "Reporting an electrical outage, probably caused by a storm."
+    },
+    {
+      "text": "0 to 80% in 18 minutes ⚡",
+      "meaning": "Advertising or praising fast battery charging."
+    },
+    {
+      "text": "First date and there was definitely a ⚡",
+      "meaning": "Saying the sender felt immediate chemistry with someone."
+    },
+    {
+      "text": "Bolt Up ⚡⚡ let's go Chargers",
+      "meaning": "A fan cheering on the NFL team whose logo is a lightning bolt."
+    },
+    {
+      "text": "Flash sale ⚡ 40% off until midnight",
+      "meaning": "A store promoting a short, urgent discount."
+    }
   ],
   "combos": [
-    { "combo": "⚡⚡⚡", "meaning": "Extreme speed or energy; also a storm with repeated lightning." },
-    { "combo": "🌩️⚡", "meaning": "A thunderstorm in progress." },
-    { "combo": "🔋⚡", "meaning": "Charging, recharged, or full of energy after rest." },
-    { "combo": "🧙‍♂️⚡", "meaning": "A Harry Potter reference, pointing to the character's lightning-shaped scar." }
+    {
+      "combo": "⚡⚡⚡",
+      "meaning": "Extreme speed or energy; also a storm with repeated lightning."
+    },
+    {
+      "combo": "🌩️⚡",
+      "meaning": "A thunderstorm in progress."
+    },
+    {
+      "combo": "🔋⚡",
+      "meaning": "Charging, recharged, or full of energy after rest."
+    },
+    {
+      "combo": "🧙‍♂️⚡",
+      "meaning": "A Harry Potter reference, pointing to the character's lightning-shaped scar."
+    }
   ],
   "confusedWith": [
-    { "slug": "cloud-with-lightning", "difference": "🌩️ is a storm cloud with a bolt beneath it and is specifically weather. ⚡ is the bolt alone, free to mean speed, power and electricity in any setting." },
-    { "slug": "fire", "difference": "🔥 means hot, excellent or attractive and suggests something sustained. ⚡ is about a sudden strike: fast, energetic, electric. A great song is fire; a blistering sprint is lightning." },
-    { "slug": "collision", "difference": "💥 is a comic-book burst for impact, crashes and explosions. It shows the hit itself, while ⚡ shows the energy or quickness behind it." }
+    {
+      "slug": "cloud-with-lightning",
+      "difference": "🌩️ is a storm cloud with a bolt beneath it and is specifically weather. ⚡ is the bolt alone, free to mean speed, power and electricity in any setting."
+    },
+    {
+      "slug": "fire",
+      "difference": "🔥 means hot, excellent or attractive and suggests something sustained. ⚡ is about a sudden strike: fast, energetic, electric. A great song is fire; a blistering sprint is lightning."
+    },
+    {
+      "slug": "collision",
+      "difference": "💥 is a comic-book burst for impact, crashes and explosions. It shows the hit itself, while ⚡ shows the energy or quickness behind it."
+    }
   ],
   "avoid": [
     "Do not double the bolt in a way that mimics the SS insignia; paired angular lightning bolts are a Nazi symbol and are read as such in extremist contexts.",
@@ -52,11 +91,34 @@
   ],
   "design": "A single jagged bolt in bright yellow or gold, angled from upper right to lower left with one or two sharp bends. That is consistent across platforms; variations are limited to thickness, an orange outline, or a slight gradient. The shape matches the bolt printed on electrical hazard signs, which is where the official name High Voltage comes from.",
   "faqs": [
-    { "q": "Why is the lightning emoji called High Voltage?", "a": "Unicode named it after the high voltage warning sign, which uses this bolt to signal electrical danger. In everyday use almost everyone treats it as a lightning bolt, and most keyboards find it when you search lightning." },
-    { "q": "What does ⚡ mean next to a name on social media?", "a": "It depends on the community. Among Bitcoin users it signals the Lightning Network. Elsewhere it may be a team, a fandom such as Harry Potter, or simply a claim to high energy." },
-    { "q": "What does ⚡ mean from a guy or a girl?", "a": "Often excitement or speed. In a romantic conversation it suggests they felt a spark or strong chemistry. Check the sentence, since it is just as likely to mean a storm or a quick favor." },
-    { "q": "Is there a difference between ⚡ and 🌩️?", "a": "Yes. 🌩️ includes a cloud and reports stormy weather. ⚡ is only the bolt and is the one used for energy, power, charging and logos." },
-    { "q": "Does ⚡ have a drug meaning?", "a": "It is not a widely recognized drug code. Slang shifts constantly and small groups invent their own, but the general public reads the bolt as energy, speed or electricity." }
+    {
+      "q": "Why is the lightning emoji called High Voltage?",
+      "a": "Unicode named it after the high voltage warning sign, which uses this bolt to signal electrical danger. In everyday use almost everyone treats it as a lightning bolt, and most keyboards find it when you search lightning."
+    },
+    {
+      "q": "What does ⚡ mean next to a name on social media?",
+      "a": "It depends on the community. Among Bitcoin users it signals the Lightning Network. Elsewhere it may be a team, a fandom such as Harry Potter, or simply a claim to high energy."
+    },
+    {
+      "q": "Does ⚡ mean electric car charging?",
+      "a": "Often, yes. There is no dedicated electric-vehicle emoji, so EV owners and car brands use ⚡ for charging, sometimes beside 🚗 or 🔋. Charging stations and dashboards commonly show a similar bolt icon, which makes the reading obvious. In a post about a new car, “finally went ⚡” means the person switched to electric."
+    },
+    {
+      "q": "Is there a difference between ⚡ and 🌩️?",
+      "a": "Yes. 🌩️ includes a cloud and reports stormy weather. ⚡ is only the bolt and is the one used for energy, power, charging and logos."
+    },
+    {
+      "q": "Does ⚡ have a drug meaning?",
+      "a": "It is not a widely recognized drug code. Slang shifts constantly and small groups invent their own, but the general public reads the bolt as energy, speed or electricity."
+    }
   ],
-  "related": ["cloud-with-lightning", "fire", "collision", "battery", "electric-plug", "dashing-away"]
+  "related": [
+    "cloud-with-lightning",
+    "fire",
+    "collision",
+    "battery",
+    "electric-plug",
+    "dashing-away"
+  ],
+  "updated": "2026-12-19"
 }

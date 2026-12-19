@@ -1,5 +1,6 @@
 {
   "slug": "rose",
+  "updated": "2026-12-19",
   "title": "Rose Emoji 🌹 Meaning: Romance, Politics and Hidden Uses",
   "description": "The 🌹 rose emoji means romance and admiration, but it is also a socialist symbol, a Bachelor reference and slang for money in escort ads. Here is how to read it.",
   "summary": "The 🌹 rose emoji is a single red rose and the classic sign of romantic love, sent on Valentine’s Day, anniversaries and dates. It also expresses respect at memorials, identifies democratic socialists in political bios, and in adult advertising stands in for money.",
@@ -86,10 +87,10 @@
   ],
   "avoid": [
     "Avoid sending it to coworkers or acquaintances, because it implies romantic interest.",
-    "Do not put it in a bio just for decoration if you would mind being taken for a socialist.",
+    "In political contexts it may be read as a democratic-socialist marker, so think twice before adding it to a bio purely as decoration.",
     "Be careful pairing it with numbers or prices on dating and classified sites, where roses mean payment for services."
   ],
-  "design": "The emoji shows one red rose in bloom on a green stem with leaves. Apple’s is a realistic, deep-red bud angled to one side; Google’s is flatter with a spiral of petals; Samsung and Microsoft add slightly different leaf arrangements. All major platforms use red, never pink or yellow, so the traditional meaning of red roses as romantic love carries across devices.",
+  "design": "The emoji shows a single red rose in bloom on a green stem, usually with one or two leaves. Some designs lean realistic, with layered petals and shading, while others are flatter and more stylized. The flower is red on every major platform, so the traditional association of red roses with romantic love carries across devices.",
   "faqs": [
     {
       "q": "What does 🌹 mean from a guy?",
@@ -112,5 +113,12 @@
       "a": "No. It is also used for respect and mourning, for Mother’s Day, for applause and for political identity. With a partner it means love; under an obituary it means honor. The setting makes the intent clear."
     }
   ],
-  "related": ["wilted-flower", "bouquet", "tulip", "red-heart", "kiss-mark", "love-letter"]
+  "related": [
+    "wilted-flower",
+    "bouquet",
+    "tulip",
+    "red-heart",
+    "kiss-mark",
+    "love-letter"
+  ]
 }

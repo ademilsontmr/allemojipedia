@@ -1,12 +1,13 @@
 {
   "slug": "pinched-fingers",
+  "updated": "2026-12-19",
   "title": "Pinched Fingers Emoji 🤌 Meaning: The Italian Hand Gesture",
   "description": "The pinched fingers emoji 🤌 is the Italian “what do you want?” hand, used online for exasperation, emphasis and chef's kiss praise. Its meaning changes by country.",
   "summary": "The 🤌 pinched fingers emoji shows all five fingertips bunched together and pointing up. It is the famous Italian gesture for “what do you want?” or “what are you saying?” Online, people use it for exasperation and dramatic emphasis, and, more loosely, as a chef's kiss meaning something is perfect.",
   "meaning": [
     "In Italy the gesture, sometimes called “ma che vuoi,” is a question with an edge. The hand bobs up and down while the speaker asks what on earth you mean, want or are doing. It expresses disbelief and impatience, anything from fond teasing to real irritation. The emoji was proposed specifically to represent this sign and arrived in 2020.",
     "The internet promptly broadened it. English speakers use 🤌 for theatrical emphasis of any sort, often in posts that affectionately parody Italian speech. It also became a stand-in for the chef's kiss, the fingertips-to-lips gesture of perfection, because the handshape looks alike. “The sauce 🤌” means exquisite, a reading that would puzzle an Italian, for whom the sign is a complaint.",
-    "Elsewhere the same handshape means something different. In Israel it signals “wait a moment” or “be patient,” and Arabic speakers in several countries use it in a similar way, sometimes as a warning. In parts of South Asia the bunched fingers ask whether someone is hungry or refer to food. In South Korea some users see a dumpling in the shape.",
+    "Elsewhere the same handshape means something different. In Israel it signals “wait a moment” or “be patient,” and Arabic speakers in several countries use it in a similar way, sometimes as a warning. In parts of South Asia the bunched fingers ask whether someone is hungry or refer to food.",
     "On TikTok and X the emoji settled into two main styles. One is exasperated: “why would you say that 🤌.” The other is appreciative: “the cinematography 🤌🤌.” Punctuation and wording usually separate them. A question mark or complaint means the Italian sense, and an admired noun followed by the emoji means perfection."
   ],
   "contexts": [
@@ -24,23 +25,62 @@
     }
   ],
   "examples": [
-    { "text": "Ma che dici?! 🤌", "meaning": "The original Italian sense: what are you talking about?" },
-    { "text": "Who puts ketchup on pasta 🤌🤌", "meaning": "Mock outrage in an exaggerated Italian style." },
-    { "text": "That bass line 🤌", "meaning": "Chef's kiss: the sender thinks it is perfect." },
-    { "text": "Three hours in traffic. For what 🤌", "meaning": "Exasperation at a pointless ordeal." },
-    { "text": "Homemade tiramisu came out 🤌✨", "meaning": "Pride in something that turned out beautifully." },
-    { "text": "Wait wait 🤌 let me finish", "meaning": "Asking for patience, as the gesture means in Israel and elsewhere." }
+    {
+      "text": "Ma che dici?! 🤌",
+      "meaning": "The original Italian sense: what are you talking about?"
+    },
+    {
+      "text": "You broke the spaghetti in half before boiling it?? 🤌🤌",
+      "meaning": "Mock outrage at a cooking choice that Italians famously consider a crime."
+    },
+    {
+      "text": "That bass line 🤌",
+      "meaning": "Chef's kiss: the sender thinks it is perfect."
+    },
+    {
+      "text": "Three hours in traffic. For what 🤌",
+      "meaning": "Exasperation at a pointless ordeal."
+    },
+    {
+      "text": "Homemade tiramisu came out 🤌✨",
+      "meaning": "Pride in something that turned out beautifully."
+    },
+    {
+      "text": "Wait wait 🤌 let me finish",
+      "meaning": "Asking for patience, as the gesture means in Israel and elsewhere."
+    }
   ],
   "combos": [
-    { "combo": "🤌🍝", "meaning": "Italian food, or a joke about Italian passion for cooking." },
-    { "combo": "🤌✨", "meaning": "Flawless; a chef's kiss with sparkle." },
-    { "combo": "🤌😤", "meaning": "Genuinely fed up; the complaint is serious." },
-    { "combo": "🤌🇮🇹", "meaning": "Italian identity or stereotype humor." }
+    {
+      "combo": "🤌🍝",
+      "meaning": "Italian food, or a joke about Italian passion for cooking."
+    },
+    {
+      "combo": "🤌✨",
+      "meaning": "Flawless; a chef's kiss with sparkle."
+    },
+    {
+      "combo": "🤌😤",
+      "meaning": "Genuinely fed up; the complaint is serious."
+    },
+    {
+      "combo": "🤌🇮🇹",
+      "meaning": "Italian identity or stereotype humor."
+    }
   ],
   "confusedWith": [
-    { "slug": "ok-hand", "difference": "👌 joins only the thumb and index finger in a ring and means okay or perfect. 🤌 gathers all five fingertips and originally expresses “what do you want?” The OK hand is the long-standing praise gesture, and pinched fingers took on that role by resemblance." },
-    { "slug": "pinching-hand", "difference": "🤏 holds thumb and index finger slightly apart, sideways, to show a tiny amount. 🤌 points all the fingertips upward in a bunch. One measures smallness, and the other questions or admires." },
-    { "slug": "face-savoring-food", "difference": "😋 is a face licking its lips, a direct way to say something is delicious. 🤌 praises food through the chef's-kiss association and can apply to anything well made, not only things you can eat." }
+    {
+      "slug": "ok-hand",
+      "difference": "👌 joins only the thumb and index finger in a ring and means okay or perfect. 🤌 gathers all five fingertips and originally expresses “what do you want?” The OK hand is the long-standing praise gesture, and pinched fingers took on that role by resemblance."
+    },
+    {
+      "slug": "pinching-hand",
+      "difference": "🤏 holds thumb and index finger slightly apart, sideways, to show a tiny amount. 🤌 points all the fingertips upward in a bunch. One measures smallness, and the other questions or admires."
+    },
+    {
+      "slug": "face-savoring-food",
+      "difference": "😋 is a face licking its lips, a direct way to say something is delicious. 🤌 praises food through the chef's-kiss association and can apply to anything well made, not only things you can eat."
+    }
   ],
   "avoid": [
     "Do not use it to mock Italians or Italian accents in ways that lean on stereotypes.",
@@ -49,11 +89,33 @@
   ],
   "design": "A hand, usually seen from the back or side, with the thumb and all four fingers brought together at the tips and pointing upward. Major platforms draw the same pose with small differences in rotation. It was added in 2020, comes in yellow by default and supports skin tones.",
   "faqs": [
-    { "q": "What does 🤌 mean in Italian?", "a": "It means “what do you want?” or “what are you saying?” Italians make the gesture while moving the hand up and down to show confusion, disbelief or annoyance. It is a question, not a compliment." },
-    { "q": "Does 🤌 mean chef's kiss?", "a": "Informally, yes. Many English-speaking users send it to say something is perfect, because it resembles the fingers of a chef's kiss. That is an internet adaptation and differs from the gesture's meaning in Italy." },
-    { "q": "What does 🤌 mean from a guy or a girl?", "a": "Either playful exasperation or strong appreciation. If it follows a question or complaint, they are teasing or frustrated. If it follows something they like, including your photo, they are calling it perfect." },
-    { "q": "What does the pinched fingers emoji mean in Israel?", "a": "The gesture means “wait” or “just a moment,” and is often made while saying the Hebrew word for it. Drivers and shopkeepers use it constantly. Israeli users may read the emoji as a request for patience." },
-    { "q": "When did the 🤌 emoji come out?", "a": "It was added to the emoji standard in 2020. Its arrival was widely noticed in Italy, where the gesture is a cultural trademark, and it quickly became popular worldwide through memes." }
+    {
+      "q": "What does 🤌 mean in Italian?",
+      "a": "It means “what do you want?” or “what are you saying?” Italians make the gesture while moving the hand up and down to show confusion, disbelief or annoyance. It is a question, not a compliment."
+    },
+    {
+      "q": "Does 🤌 mean chef's kiss?",
+      "a": "Informally, yes. Many English-speaking users send it to say something is perfect, because it resembles the fingers of a chef's kiss. That is an internet adaptation and differs from the gesture's meaning in Italy."
+    },
+    {
+      "q": "Is 🤌 rude or offensive?",
+      "a": "Not by itself. Among friends it is playful, whether it means \"perfect\" or \"what are you doing?\" It can feel rude in a real argument, where it reads as impatient contempt, and it can feel mocking when used to imitate Italians as loud or overdramatic. In neutral messages, nobody takes it as an insult."
+    },
+    {
+      "q": "What does the pinched fingers emoji mean in Israel?",
+      "a": "The gesture means “wait” or “just a moment,” and is often made while saying the Hebrew word for it. Drivers and shopkeepers use it constantly. Israeli users may read the emoji as a request for patience."
+    },
+    {
+      "q": "When did the 🤌 emoji come out?",
+      "a": "It was added to the emoji standard in 2020. Its arrival was widely noticed in Italy, where the gesture is a cultural trademark, and it quickly became popular worldwide through memes."
+    }
   ],
-  "related": ["ok-hand", "pinching-hand", "face-savoring-food", "person-shrugging", "flag-italy", "sparkles"]
+  "related": [
+    "ok-hand",
+    "pinching-hand",
+    "face-savoring-food",
+    "person-shrugging",
+    "flag-italy",
+    "sparkles"
+  ]
 }

@@ -1,5 +1,6 @@
 {
   "slug": "thinking-face",
+  "updated": "2026-12-19",
   "title": "Thinking Face Emoji 🤔 Meaning: Pondering or Doubting?",
   "description": "The thinking face emoji 🤔 can mean real pondering, but online it more often signals doubt: “hmm, that doesn't add up.” See how tone changes its meaning.",
   "summary": "🤔 rests its chin on its hand with one eyebrow raised. It means the sender is thinking something over, and very often that they are skeptical. It can show honest consideration, playful suspicion, or a pointed “interesting how that works” aimed at someone's logic.",
@@ -23,28 +24,67 @@
       "body": "As a reaction in Slack or Teams, 🤔 means “I need to think about this” or “I'm not sure I agree.” It is a low-conflict way to flag hesitation, but it leaves the author guessing. Follow it with a sentence saying what you are unsure about, or it can come across as passive-aggressive."
     },
     {
-      "label": "From a crush",
-      "body": "🤔 from someone you like is usually teasing. “Should I let you pick the movie 🤔” pretends to deliberate as a way of flirting. It can also mean real uncertainty about plans. It is not an affectionate emoji, so read the sentence, not the face, for signs of interest."
+      "label": "In quizzes and riddles",
+      "body": "Teachers, trivia accounts and puzzle posts use 🤔 sincerely to frame a question: “Can you solve this? 🤔” It invites readers to stop and work something out, and comment sections fill with guesses. Brands borrow the format for polls and “which one would you pick” posts. In this setting it carries no doubt or sarcasm at all."
     }
   ],
   "examples": [
-    { "text": "Beach or mountains for the long weekend 🤔", "meaning": "Honestly weighing two options and inviting an opinion." },
-    { "text": "You were “stuck in traffic” but posted from the mall 🤔", "meaning": "Calling out a story that does not match the evidence." },
-    { "text": "So the meeting that could've been an email is now two hours 🤔", "meaning": "Dry, skeptical comment on a questionable decision." },
-    { "text": "Hmm 🤔 I think I left my keys at your place", "meaning": "Trying to work something out or remember." },
-    { "text": "He liked all your photos from 2019 🤔", "meaning": "Suggesting there is a meaning behind someone's behavior." },
-    { "text": "What if we just… didn't go 🤔", "meaning": "Floating a tempting idea as though it were a deep thought." }
+    {
+      "text": "Beach or mountains for the long weekend 🤔",
+      "meaning": "Honestly weighing two options and inviting an opinion."
+    },
+    {
+      "text": "You were “stuck in traffic” but posted from the mall 🤔",
+      "meaning": "Calling out a story that does not match the evidence."
+    },
+    {
+      "text": "So the meeting that could've been an email is now two hours 🤔",
+      "meaning": "Dry, skeptical comment on a questionable decision."
+    },
+    {
+      "text": "Hmm 🤔 I think I left my keys at your place",
+      "meaning": "Trying to work something out or remember."
+    },
+    {
+      "text": "He liked all your photos from 2019 🤔",
+      "meaning": "Suggesting there is a meaning behind someone's behavior."
+    },
+    {
+      "text": "What if we just… didn't go 🤔",
+      "meaning": "Floating a tempting idea as though it were a deep thought."
+    }
   ],
   "combos": [
-    { "combo": "🤔💭", "meaning": "Lost in thought or working through an idea." },
-    { "combo": "🤔🤨", "meaning": "Strong suspicion; the sender is thinking it over and not buying it." },
-    { "combo": "🤔➡️💡", "meaning": "Pondering followed by a realization or a solution." },
-    { "combo": "🧐🤔", "meaning": "Examining something closely, often used when investigating a mystery or a claim." }
+    {
+      "combo": "🤔💭",
+      "meaning": "Lost in thought or working through an idea."
+    },
+    {
+      "combo": "🤔🤨",
+      "meaning": "Strong suspicion; the sender is thinking it over and not buying it."
+    },
+    {
+      "combo": "🤔➡️💡",
+      "meaning": "Pondering followed by a realization or a solution."
+    },
+    {
+      "combo": "🧐🤔",
+      "meaning": "Examining something closely, often used when investigating a mystery or a claim."
+    }
   ],
   "confusedWith": [
-    { "slug": "face-with-raised-eyebrow", "difference": "🤨 is open suspicion or disapproval with no thinking pose: “excuse me?” 🤔 keeps a layer of curiosity, as if the sender is still working it out. 🤨 has already judged; 🤔 says it is considering the matter." },
-    { "slug": "face-with-monocle", "difference": "🧐 peers through a monocle and suggests close inspection, sometimes with mock sophistication. 🤔 is about thinking, not looking. Use 🧐 when you are examining details and 🤔 when you are weighing or doubting an idea." },
-    { "slug": "thought-balloon", "difference": "💭 is a cartoon thought bubble that marks an inner thought, a daydream or something on your mind, with no attitude attached. 🤔 shows a person doing the thinking and brings the option of doubt." }
+    {
+      "slug": "face-with-raised-eyebrow",
+      "difference": "🤨 is open suspicion or disapproval with no thinking pose: “excuse me?” 🤔 keeps a layer of curiosity, as if the sender is still working it out. 🤨 has already judged; 🤔 says it is considering the matter."
+    },
+    {
+      "slug": "face-with-monocle",
+      "difference": "🧐 peers through a monocle and suggests close inspection, sometimes with mock sophistication. 🤔 is about thinking, not looking. Use 🧐 when you are examining details and 🤔 when you are weighing or doubting an idea."
+    },
+    {
+      "slug": "thought-balloon",
+      "difference": "💭 is a cartoon thought bubble that marks an inner thought, a daydream or something on your mind, with no attitude attached. 🤔 shows a person doing the thinking and brings the option of doubt."
+    }
   ],
   "avoid": [
     "Do not send a lone 🤔 in response to someone's heartfelt news, because it reads as doubt about them.",
@@ -53,11 +93,33 @@
   ],
   "design": "A yellow face with one eyebrow arched, eyes glancing up or to the side, a slight frown, and a thumb and index finger propped against the chin. The pose is consistent on all major platforms. Minor differences show up in how furrowed the brows are and the direction of the gaze, with some designs looking more puzzled and others more doubtful.",
   "faqs": [
-    { "q": "Is 🤔 passive-aggressive?", "a": "It can be. When it replies to a statement with no words attached, it implies doubt without saying what the doubt is, which many people find irritating. Used with a real question or alongside options, it is neutral and sincere." },
-    { "q": "What does 🤔 mean from a girl or a guy?", "a": "The same thing from either: they are considering something or are not fully convinced. In a flirty exchange it is usually mock deliberation and teasing. If it follows an explanation you gave, they probably want more detail." },
-    { "q": "What separates 🤔 from 🤨?", "a": "🤔 is thinking with possible doubt. 🤨 is doubt or disapproval with no thinking. If you are unsure and want to consider it, send 🤔. If something sounds wrong or strange and you want to say so, send 🤨." },
-    { "q": "Does 🤔 mean someone is confused?", "a": "Not quite. Confusion is better shown by 😕 or 🫤. 🤔 suggests an active attempt to figure something out, or a suspicion that the facts do not fit together. It is closer to “hmm” than to “huh?”" },
-    { "q": "When did 🤔 come out?", "a": "The thinking face was approved in 2015 in the same set as 🙄, 🤗, 🤐 and 🤑, and it quickly became one of the most frequently used smileys on social media." }
+    {
+      "q": "Is 🤔 passive-aggressive?",
+      "a": "It can be. When it replies to a statement with no words attached, it implies doubt without saying what the doubt is, which many people find irritating. Used with a real question or alongside options, it is neutral and sincere."
+    },
+    {
+      "q": "What does 🤔🤔🤔 mean?",
+      "a": "Stacking thinking faces turns mild doubt into theatrical suspicion. Under a celebrity's suspiciously timed announcement or a friend's flimsy excuse, a row of 🤔 says “this doesn't add up” with a wink. It is usually playful; a single 🤔 with no words is the version more likely to be meant seriously."
+    },
+    {
+      "q": "What separates 🤔 from 🤨?",
+      "a": "🤔 is thinking with possible doubt. 🤨 is doubt or disapproval with no thinking. If you are unsure and want to consider it, send 🤔. If something sounds wrong or strange and you want to say so, send 🤨."
+    },
+    {
+      "q": "Does 🤔 mean someone is confused?",
+      "a": "Not quite. Confusion is better shown by 😕 or 🫤. 🤔 suggests an active attempt to figure something out, or a suspicion that the facts do not fit together. It is closer to “hmm” than to “huh?”"
+    },
+    {
+      "q": "When did 🤔 come out?",
+      "a": "The thinking face was approved in 2015 in the same set as 🙄, 🤗, 🤐 and 🤑, and it quickly became one of the most frequently used smileys on social media."
+    }
   ],
-  "related": ["face-with-raised-eyebrow", "face-with-monocle", "thought-balloon", "confused-face", "face-with-diagonal-mouth", "brain"]
+  "related": [
+    "face-with-raised-eyebrow",
+    "face-with-monocle",
+    "thought-balloon",
+    "confused-face",
+    "face-with-diagonal-mouth",
+    "brain"
+  ]
 }

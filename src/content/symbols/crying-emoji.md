@@ -7,6 +7,7 @@ hero: "😭"
 kind: "emoji"
 keywords: ["crying emoji copy and paste", "crying emoji", "sobbing emoji", "tears emoji copy and paste", "sad crying emoji"]
 published: "2026-12-15"
+updated: "2026-12-19"
 sets:
   - id: "crying-faces"
     title: "Crying faces"
@@ -62,23 +63,35 @@ There are more crying emojis than most keyboards suggest, and they are not inter
 
 The [loudly crying face](/emojis/loudly-crying-face/) is the one people reach for most, and it is also the most ambiguous. The [crying face](/emojis/crying-face/) is the safer pick when you need the other person to understand you are actually upset. Two faces in the table, 😪 and 😓, are often mistaken for crying: the drop on 😪 is a sleep bubble from manga, and the drop on 😓 is sweat.
 
-## 😭 vs 😢: loud crying and quiet crying
+## Two faces people mix up
 
-The difference between these two is mostly volume. 😢 has one tear and a downturned mouth. It reads as real, contained sadness, the emoji you might add when a friend shares bad news. 😭 has tears pouring down and a mouth open in a wail, and it has become a general-purpose reaction to anything intense.
+Most mistakes when copying a crying emoji come down to two pairs:
 
-That generality is why 😭 shows up under funny videos and cute animal photos as often as under sad posts. Younger users in particular use it for laughing so hard it hurts, often paired with the [skull](/emojis/skull/) for "I'm dead". Our guide to [laughing and crying emojis](/blog/laughing-and-crying-emojis/) traces how 😭 and 💀 took over from the [face with tears of joy](/emojis/face-with-tears-of-joy/). If you are writing to someone who may read 😭 literally, such as a parent or a coworker, add a word or two so the tone is not lost.
+- **😭 or 😢.** 😭 is loud and is used as much for laughing hard as for sobbing; 😢 is one quiet tear and is read as real sadness. Copy 😢 when you need the other person to know you are actually upset.
+- **🥹 or 🥲.** 🥹 is touched and moved; 🥲 is smiling through a letdown. Copy 🥹 for a kind message or a baby photo, 🥲 for "my paycheck lasted four days".
 
-## Happy tears: 🥹 and 🥲
+Why 😭 turned into a laugh, and how 🥹 and 🥲 differ in detail, is explained in [laughing and crying emojis](/blog/laughing-and-crying-emojis/). The individual pages for the [loudly crying face](/emojis/loudly-crying-face/), [face holding back tears](/emojis/face-holding-back-tears/) and [smiling face with tear](/emojis/smiling-face-with-tear/) add example messages for each.
 
-Two of the newer faces exist for crying that is not about sadness. The [face holding back tears](/emojis/face-holding-back-tears/) 🥹 has shining eyes and a wobbly smile. It is the emoji for being touched: a friend's kind message, a baby photo, a graduation, a pet doing something sweet. It pairs naturally with [heart hands](/emojis/heart-hands/) 🫶 or a pink heart.
+## Copying a crying emoji that lands the right way
 
-The [smiling face with tear](/emojis/smiling-face-with-tear/) 🥲 is more complicated. The smile is real, but so is the tear, and the combination usually means "this is fine, but it is not great". People use it for small disappointments, nostalgia and gentle self-pity: "my paycheck lasted four days 🥲". Read it as bittersweet rather than happy.
+Because the sets above are grouped by mood, the quickest route is to start from what you want to say rather than from the face:
+
+| You want to say | Copy | Avoid |
+|---|---|---|
+| "I'm laughing so hard" | 😭 or 😭😭😭 | 😢, which reads as sad |
+| "I'm genuinely sorry / sad" | 😢 or 😢💔 | 😭, which can read as a joke |
+| "That's so sweet" | 🥹 or 🥹🫶 | 🥲, which reads as bittersweet |
+| "It's fine, I'm fine" | 🥲 or 🥲👍 | 🙃, which adds sarcasm |
+| "Please, I'm begging" | 🥺 or 😭🙏 | A lone 😭, which is unclear |
+| Crying where emojis are blocked | A kaomoji such as `(╥﹏╥)` or `:'(` | Long emoji strings |
+
+Copying a combo copies every character in it, so paste it as a unit. If you paste into a username or a game chat that filters emojis, the kaomoji in the last set are usually the ones that survive.
 
 ## Crying combos and what they say
 
 A crying face next to a second emoji narrows down the meaning. These are the combinations you will see most:
 
-- **😭🙏** is thanks so heartfelt it hurts, or pleading for something. With the [folded hands](/emojis/folded-hands/) the context decides which.
+- **😭🙏** is pleading, or thanks so heartfelt it hurts; the [folded hands](/emojis/folded-hands/) and the words around it decide which.
 - **🥹🫶** means you are touched and grateful. It is a common reply to a compliment or a kind gesture.
 - **🥲👍** is resigned acceptance: "it's fine, I'm fine".
 - **😢💔** is plain heartbreak, the most literal sad combo. The [broken heart](/emojis/broken-heart/) leaves no room for a joke reading.
@@ -87,13 +100,13 @@ A crying face next to a second emoji narrows down the meaning. These are the com
 
 For combos beyond crying, see [emoji combos](/blog/emoji-combos-ideas/), and for the rest of the emojis people copy most, the full [emoji copy and paste](/emoji-copy-and-paste/) page.
 
-## How to type crying emojis without copy and paste
+## Finding crying emojis in your own keyboard
 
 If you send crying emojis often, the built-in pickers are faster than coming back to this page.
 
 - **iPhone and Android.** Open the emoji keyboard and type "cry" or "tears" in its search field. Both keyboards match emojis by keyword, so 😭, 😢 and 😿 come up together.
 - **Windows.** Press the Windows key and the period key together to open the emoji panel, then type "cry".
-- **Mac.** Press Control, Command and Space to open the Character Viewer and search for "cry".
+- **Mac.** Press Control, Command and Space to open the emoji picker and search for "cry".
 - **Slack and Discord.** Type a colon and the start of the name: `:sob:` gives 😭 and `:cry:` gives 😢.
 
 The text faces in the last set work where emojis do not, for example in some game chats and usernames. They are a small selection of [kaomoji](/kaomoji/), the Japanese-style text faces; the classic Western version is simply `:'(`. Our guide to [typing emojis on any device](/blog/how-to-type-emojis-on-any-device/) covers the keyboard shortcuts in more detail.

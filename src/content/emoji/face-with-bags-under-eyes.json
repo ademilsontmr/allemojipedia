@@ -1,11 +1,12 @@
 {
   "slug": "face-with-bags-under-eyes",
+  "updated": "2026-12-19",
   "title": "Face with Bags Under Eyes Emoji 🫩 Meaning: Exhausted",
   "description": "The face with bags under eyes emoji 🫩 is the newest tired face: heavy eye bags, flat mouth, no energy left. Learn what it says about burnout and bad sleep.",
   "summary": "The 🫩 face with bags under eyes means exhausted, drained or completely over it. Approved in Unicode 16.0 in 2024, it filled a gap older tired emojis left open: none of them looked plainly worn out. It covers sleep deprivation, burnout, long shifts and the weary patience of dealing with something yet again.",
   "meaning": [
     "Before this emoji existed, people who wanted to say they were tired had to choose between faces that were asleep, crying out or yawning. 🫩 shows the quieter kind of fatigue most adults actually feel: awake, functioning and running on nothing. The dark half-moons under the eyes do the talking, and the small flat mouth adds that there is no energy left even to complain.",
-    "It took off quickly because the look is so recognizable. Parents of newborns, students in exam season, nurses after a night shift and anyone on their fourth video call of the day found a face that matched. It is used literally for lack of sleep and loosely for emotional depletion, the feeling of having nothing more to give to a situation.",
+    "The look is instantly recognizable. Parents of newborns, students in exam season, nurses after a night shift and anyone on their fourth video call of the day found a face that matched. It is used literally for lack of sleep and loosely for emotional depletion, the feeling of having nothing more to give to a situation.",
     "There is also a deadpan, fed-up reading. Sent in reply to an annoying message or a piece of news that is bad in a predictable way, 🫩 says I am too tired for this. It overlaps with the eye roll but without the attitude; the sender is not sneering, just spent. That dry, resigned humor is a large part of its appeal online.",
     "Because it is recent, it does not show on older phones and operating systems. Recipients without support see an empty box or a question mark instead of the face, so the joke is lost on them entirely. It is worth knowing your audience before making it a habit, and falling back on 😩 or 😮‍💨 in group chats where devices vary."
   ],
@@ -28,89 +29,34 @@
     }
   ],
   "examples": [
-    {
-      "text": "Baby was up at 2, 3:30 and 5 🫩",
-      "meaning": "A parent reporting a rough night and severe lack of sleep."
-    },
-    {
-      "text": "Third all-nighter this week 🫩",
-      "meaning": "The sender is running on empty because of work or studying."
-    },
-    {
-      "text": "He wants to circle back on it again 🫩",
-      "meaning": "Weary frustration at a tedious, repeated request."
-    },
-    {
-      "text": "How's finals week? — 🫩",
-      "meaning": "A one-emoji answer: it is going exactly as badly as you would expect."
-    },
-    {
-      "text": "Just landed after 14 hours 🫩 need a shower and a bed",
-      "meaning": "Travel fatigue after a long flight."
-    }
+    { "text": "Baby was up at 2, 3:30 and 5 🫩", "meaning": "A parent reporting a rough night and severe lack of sleep." },
+    { "text": "Third all-nighter this week 🫩", "meaning": "The sender is running on empty because of work or studying." },
+    { "text": "He wants to circle back on it again 🫩", "meaning": "Weary frustration at a tedious, repeated request." },
+    { "text": "How's finals week? — 🫩", "meaning": "A one-emoji answer: it is going exactly as badly as you would expect." },
+    { "text": "Just landed after 14 hours 🫩 need a shower and a bed", "meaning": "Travel fatigue after a long flight." }
   ],
   "combos": [
-    {
-      "combo": "🫩☕",
-      "meaning": "Barely awake and relying on coffee to get through the morning."
-    },
-    {
-      "combo": "🫩🫠",
-      "meaning": "Exhausted and falling apart, usually joked about during a stressful stretch."
-    },
-    {
-      "combo": "🫩💤",
-      "meaning": "Desperate for sleep and heading to bed as soon as possible."
-    },
-    {
-      "combo": "🫩🙃",
-      "meaning": "Tired but pretending to be fine, with a clear note of sarcasm."
-    }
+    { "combo": "🫩☕", "meaning": "Barely awake and relying on coffee to get through the morning." },
+    { "combo": "🫩🫠", "meaning": "Exhausted and falling apart, usually joked about during a stressful stretch." },
+    { "combo": "🫩💤", "meaning": "Desperate for sleep and heading to bed as soon as possible." },
+    { "combo": "🫩🙃", "meaning": "Tired but pretending to be fine, with a clear note of sarcasm." }
   ],
   "confusedWith": [
-    {
-      "slug": "tired-face",
-      "difference": "😫 is loud about its exhaustion, with scrunched eyes and a wailing mouth, and often expresses frustration. 🫩 is silent and flat. It shows the kind of tired that has stopped protesting."
-    },
-    {
-      "slug": "sleeping-face",
-      "difference": "😴 is asleep and at peace. 🫩 is the opposite problem: still awake when it should not be. Use 😴 for bedtime and 🫩 for the morning after too little of it."
-    },
-    {
-      "slug": "unamused-face",
-      "difference": "😒 looks sideways in annoyance and blames someone. 🫩 can express being fed up too, but the cause is depletion rather than irritation, and it carries no accusation."
-    }
+    { "slug": "tired-face", "difference": "😫 is loud about its exhaustion, with scrunched eyes and a wailing mouth, and often expresses frustration. 🫩 is silent and flat. It shows the kind of tired that has stopped protesting." },
+    { "slug": "sleeping-face", "difference": "😴 is asleep and at peace. 🫩 is the opposite problem: still awake when it should not be. Use 😴 for bedtime and 🫩 for the morning after too little of it." },
+    { "slug": "unamused-face", "difference": "😒 looks sideways in annoyance and blames someone. 🫩 can express being fed up too, but the cause is depletion rather than irritation, and it carries no accusation." }
   ],
   "avoid": [
-    "Do not rely on it with people who have older devices, since it may appear as a blank box.",
+    "Skip it when a manager asks whether you can take on another task; it reads as a complaint rather than an answer.",
     "Avoid sending it as your only reply to someone's exciting news; it can look like their happiness wears you out.",
     "If you are seriously unwell or burned out, add words, because the emoji alone is easy to take as a joke."
   ],
   "design": "A yellow face with half-lidded eyes, pronounced dark bags or creases beneath them and a short, flat or slightly downturned mouth. Vendors agree on the overall look, which follows the reference drawing closely. Some shade the bags in a darker orange-brown while others use simple curved lines, and the eyebrows may slope a little to add weariness.",
   "faqs": [
-    {
-      "q": "What is the 🫩 emoji called?",
-      "a": "Its official Unicode name is Face with Bags Under Eyes. People also call it the tired emoji, the exhausted emoji or the eye bags emoji. Searching any of those in an emoji keyboard on a supported device will usually bring it up."
-    },
-    {
-      "q": "Why can't I see the 🫩 emoji?",
-      "a": "It was approved in Unicode 16.0 in 2024, and each company added it to its software on its own schedule after that. If your phone or computer has not been updated since, the character shows as an empty box. Updating the operating system normally fixes it."
-    },
-    {
-      "q": "Is 🫩 the same as 😩 or 😫?",
-      "a": "No. Those two older faces are dramatic, with wide open mouths, and they are often used for whining, frustration or even excitement. 🫩 is specifically about fatigue and looks subdued. It was proposed because none of the existing options showed plain tiredness."
-    },
-    {
-      "q": "Does 🫩 mean someone is annoyed with me?",
-      "a": "Not necessarily. It most often describes the sender's own state. If it arrives directly after something you asked for or said, it may mean your message added to their load, in a resigned rather than angry way. Asking is better than guessing."
-    }
+    { "q": "What is the 🫩 emoji called?", "a": "Its official Unicode name is Face with Bags Under Eyes. People also call it the tired emoji, the exhausted emoji or the eye bags emoji. Searching any of those in an emoji keyboard on a supported device will usually bring it up." },
+    { "q": "Why can't I see the 🫩 emoji?", "a": "It was approved in Unicode 16.0 in 2024, and each company added it to its software on its own schedule after that. If your phone or computer has not been updated since, the character shows as an empty box. Updating the operating system normally fixes it." },
+    { "q": "Is 🫩 the same as 😩 or 😫?", "a": "No. Those two older faces are dramatic, with wide open mouths, and they are often used for whining, frustration or even excitement. 🫩 is specifically about fatigue and looks subdued. It fills a gap for plain tiredness that the older faces did not cover." },
+    { "q": "Does 🫩 mean someone is annoyed with me?", "a": "Not necessarily. It most often describes the sender's own state. If it arrives directly after something you asked for or said, it may mean your message added to their load, in a resigned rather than angry way. Asking is better than guessing." }
   ],
-  "related": [
-    "tired-face",
-    "weary-face",
-    "sleeping-face",
-    "yawning-face",
-    "melting-face",
-    "hot-beverage"
-  ]
+  "related": ["tired-face", "weary-face", "sleeping-face", "yawning-face", "melting-face", "hot-beverage"]
 }

@@ -10,42 +10,116 @@
     "A friendly use deserves mention: the fist bump. Placing the burst between two facing fists, 🤜💥🤛, shows knuckles meeting and is a common way to say “nice one” or “we did it.” The emoji can carry sexual innuendo through the slang word “bang,” but that is occasional and depends entirely on the surrounding message."
   ],
   "contexts": [
-    { "label": "In texting", "body": "It punctuates drama. “And then she walked in 💥” tells the reader the moment was explosive. People use it to deliver news with a flourish, to react to a shocking story, or to show that their plans, their phone screen or their patience has been wrecked. It leans energetic and is rarely somber." },
-    { "label": "On social media and in marketing", "body": "Promotional posts wrap headlines in it to grab attention: flash sales, ticket releases, trailer drops. Music accounts use it for a track that hits hard. Because it is so common in advertising, a caption stuffed with collision bursts can look like spam, so one or two is usually enough." },
-    { "label": "In sports", "body": "Combat sports, football, rugby and hockey accounts use 💥 for knockouts, big hits and thunderous goals. It appears in highlight captions and live commentary where a single play changed the game. Motorsport fans use it more literally, for crashes on track." },
-    { "label": "In gaming", "body": "Players use it for explosions, critical strikes, successful combos and spectacular failures alike. In chat it can mean “destroyed,” as in defeating an opponent decisively. It also shows up in clip titles to promise action, much as it does on a comic-book cover." }
+    {
+      "label": "In texting",
+      "body": "It punctuates drama. “And then she walked in 💥” tells the reader the moment was explosive. People use it to deliver news with a flourish, to react to a shocking story, or to show that their plans, their phone screen or their patience has been wrecked. It leans energetic and is rarely somber."
+    },
+    {
+      "label": "On social media and in marketing",
+      "body": "Promotional posts wrap headlines in it to grab attention: flash sales, ticket releases, trailer drops. Music accounts use it for a track that hits hard. Because it is so common in advertising, a caption stuffed with collision bursts can look like spam, so one or two is usually enough."
+    },
+    {
+      "label": "In sports",
+      "body": "Combat sports, football, rugby and hockey accounts use 💥 for knockouts, big hits and thunderous goals. It appears in highlight captions and live commentary where a single play changed the game. Motorsport fans use it more literally, for crashes on track."
+    },
+    {
+      "label": "In gaming",
+      "body": "Players use it for explosions, critical strikes, successful combos and spectacular failures alike. In chat it can mean “destroyed,” as in defeating an opponent decisively. It also shows up in clip titles to promise action, much as it does on a comic-book cover."
+    }
   ],
   "examples": [
-    { "text": "💥 Tickets go live at noon 💥", "meaning": "An attention-grabbing announcement meant to feel like big news." },
-    { "text": "Dropped my phone face down on concrete 💥", "meaning": "A literal impact, with the damage implied." },
-    { "text": "That plot twist 💥🤯", "meaning": "The reveal was shocking and impressive." },
-    { "text": "We closed the deal 🤜💥🤛", "meaning": "A celebratory fist bump over a shared success." },
-    { "text": "What a hit by the linebacker 💥", "meaning": "Praise for a forceful tackle in a game." },
-    { "text": "Dinner with both families went 💥", "meaning": "The gathering blew up into an argument." }
+    {
+      "text": "💥 Tickets go live at noon 💥",
+      "meaning": "An attention-grabbing announcement meant to feel like big news."
+    },
+    {
+      "text": "Dropped my phone face down on concrete 💥",
+      "meaning": "A literal impact, with the damage implied."
+    },
+    {
+      "text": "That plot twist 💥🤯",
+      "meaning": "The reveal was shocking and impressive."
+    },
+    {
+      "text": "We closed the deal 🤜💥🤛",
+      "meaning": "A celebratory fist bump over a shared success."
+    },
+    {
+      "text": "What a hit by the linebacker 💥",
+      "meaning": "Praise for a forceful tackle in a game."
+    },
+    {
+      "text": "Dinner with both families went 💥",
+      "meaning": "The gathering blew up into an argument."
+    }
   ],
   "combos": [
-    { "combo": "🤜💥🤛", "meaning": "A fist bump: congratulations, solidarity or a deal sealed." },
-    { "combo": "💣💥", "meaning": "A bomb going off; literal explosions or a bombshell revelation." },
-    { "combo": "🤯💥", "meaning": "Mind blown by something astonishing." },
-    { "combo": "🚗💥🚙", "meaning": "A car crash or fender bender." }
+    {
+      "combo": "🤜💥🤛",
+      "meaning": "A fist bump: congratulations, solidarity or a deal sealed."
+    },
+    {
+      "combo": "💣💥",
+      "meaning": "A bomb going off; literal explosions or a bombshell revelation."
+    },
+    {
+      "combo": "🤯💥",
+      "meaning": "Mind blown by something astonishing."
+    },
+    {
+      "combo": "🚗💥🚙",
+      "meaning": "A car crash or fender bender."
+    }
   ],
   "confusedWith": [
-    { "slug": "anger-symbol", "difference": "💢 is the manga mark for a bulging vein and means irritation. 💥 is an impact burst. They are both spiky red shapes, but one describes a feeling and the other an event." },
-    { "slug": "fire", "difference": "🔥 means something is hot, excellent or literally burning, and it lingers. 💥 is a single instant of force. A great song is fire; the moment the beat drops is a collision." },
-    { "slug": "sparkles", "difference": "✨ adds shine, magic or emphasis in a gentle way. 💥 adds force and noise. Using the burst where sparkles were meant turns a delicate caption into a shout." }
+    {
+      "slug": "anger-symbol",
+      "difference": "💢 is the manga mark for a bulging vein and means irritation. 💥 is an impact burst. They are both spiky red shapes, but one describes a feeling and the other an event."
+    },
+    {
+      "slug": "fire",
+      "difference": "🔥 means something is hot, excellent or literally burning, and it lingers. 💥 is a single instant of force. A great song is fire; the moment the beat drops is a collision."
+    },
+    {
+      "slug": "sparkles",
+      "difference": "✨ adds shine, magic or emphasis in a gentle way. 💥 adds force and noise. Using the burst where sparkles were meant turns a delicate caption into a shout."
+    }
   ],
   "avoid": [
     "Do not use it lightly when discussing real bombings, shootings or fatal crashes.",
     "Avoid filling promotional text with it, which makes messages look like spam.",
     "Skip it in calm or sympathetic messages, where its loudness clashes with the tone."
   ],
-  "design": "A jagged, many-pointed burst in the style of a comic-book impact. Most vendors use layers of red, orange and yellow, and some add a pale core or a few flying fragments. Apple's version is a fiery starburst; flatter designs elsewhere look like a simple spiky badge. It has been in the standard emoji set since 2010 and is consistent enough that confusion between platforms is rare.",
+  "design": "A jagged, many-pointed burst in the style of a comic-book impact. Most vendors use layers of red, orange and yellow, and some add a pale core or a few flying fragments. Some versions look like a fiery, shaded starburst and others like a flat, spiky badge. It has been in the standard emoji set since 2010 and is consistent enough that confusion between platforms is rare.",
   "faqs": [
-    { "q": "What does 💥 mean in texting?", "a": "It adds impact. Depending on the sentence, it can mean something exploded, crashed, shocked the sender, or was powerfully good. It is also used simply to make an announcement stand out." },
-    { "q": "Does 💥 mean an explosion or a collision?", "a": "Both. The official name is collision, reflecting the comic convention for two things hitting, but the drawing looks like a blast and people use it for explosions just as often. Any sudden, forceful event fits." },
-    { "q": "What does 🤜💥🤛 mean?", "a": "It depicts two fists bumping, with the burst marking the contact. People send it to celebrate, to congratulate a friend or to show agreement and solidarity, the text version of a real fist bump." },
-    { "q": "Is 💥 ever flirty or sexual?", "a": "Now and then, as a play on the word “bang” or to suggest explosive chemistry. It is not a standard sexual emoji, and without other cues most readers will take it as simple emphasis or excitement." },
-    { "q": "What is the difference between 💥 and 🎆?", "a": "Fireworks are a celebration emoji for holidays and festivities, shown as colorful bursts in a night sky. The collision symbol is about impact and force, and it is not specifically festive." }
+    {
+      "q": "What does 💥 mean in texting?",
+      "a": "It adds impact. Depending on the sentence, it can mean something exploded, crashed, shocked the sender, or was powerfully good. It is also used simply to make an announcement stand out."
+    },
+    {
+      "q": "Does 💥 mean an explosion or a collision?",
+      "a": "Both. The official name is collision, reflecting the comic convention for two things hitting, but the drawing looks like a blast and people use it for explosions just as often. Any sudden, forceful event fits."
+    },
+    {
+      "q": "What does 🤜💥🤛 mean?",
+      "a": "It depicts two fists bumping, with the burst marking the contact. People send it to celebrate, to congratulate a friend or to show agreement and solidarity, the text version of a real fist bump."
+    },
+    {
+      "q": "Is 💥 ever flirty or sexual?",
+      "a": "Now and then, as a play on the word “bang” or to suggest explosive chemistry. It is not a standard sexual emoji, and without other cues most readers will take it as simple emphasis or excitement."
+    },
+    {
+      "q": "What is the difference between 💥 and 🎆?",
+      "a": "Fireworks are a celebration emoji for holidays and festivities, shown as colorful bursts in a night sky. The collision symbol is about impact and force, and it is not specifically festive."
+    }
   ],
-  "related": ["anger-symbol", "fire", "bomb", "exploding-head", "oncoming-fist", "fireworks"]
+  "related": [
+    "anger-symbol",
+    "fire",
+    "bomb",
+    "exploding-head",
+    "oncoming-fist",
+    "fireworks"
+  ],
+  "updated": "2026-12-19"
 }

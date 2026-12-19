@@ -1,5 +1,6 @@
 {
   "slug": "woman-dancing",
+  "updated": "2026-12-19",
   "title": "Woman Dancing Emoji 💃 Meaning: Party Mode in a Red Dress",
   "description": "The woman dancing emoji 💃 is the red-dress dancer: going out, celebrating, feeling yourself, or dancing salsa and flamenco. See how it's used in texts and plans.",
   "summary": "💃 shows a woman mid-dance in a swirling red dress, one arm raised. It means celebration, excitement and getting ready to go out, as well as actual dancing, especially Latin styles such as salsa and flamenco. People of any gender use it to say “let’s party” or “I’m thrilled.”",
@@ -28,93 +29,35 @@
     }
   ],
   "examples": [
-    {
-      "text": "It’s Friday and I’m off for a week 💃",
-      "meaning": "Joyful excitement about free time ahead."
-    },
-    {
-      "text": "Salsa class tonight, who’s coming? 💃🕺",
-      "meaning": "Literal invitation to go dancing."
-    },
-    {
-      "text": "Got the apartment!! 💃💃💃",
-      "meaning": "Celebrating great news with a happy dance."
-    },
-    {
-      "text": "Getting ready now, see you at 9 💃",
-      "meaning": "Heading out for a night on the town."
-    },
-    {
-      "text": "Single and thriving 💃",
-      "meaning": "Confident and carefree after a breakup."
-    },
-    {
-      "text": "Look at you in that dress 💃🔥",
-      "meaning": "Hyping up a friend who looks great."
-    }
+    { "text": "It’s Friday and I’m off for a week 💃", "meaning": "Joyful excitement about free time ahead." },
+    { "text": "Salsa class tonight, who’s coming? 💃🕺", "meaning": "Literal invitation to go dancing." },
+    { "text": "Got the apartment!! 💃💃💃", "meaning": "Celebrating great news with a happy dance." },
+    { "text": "Getting ready now, see you at 9 💃", "meaning": "Heading out for a night on the town." },
+    { "text": "Single and thriving 💃", "meaning": "Confident and carefree after a breakup." },
+    { "text": "Look at you in that dress 💃🔥", "meaning": "Hyping up a friend who looks great." }
   ],
   "combos": [
-    {
-      "combo": "💃🕺",
-      "meaning": "Dancing together, a night out or a couple on the dance floor."
-    },
-    {
-      "combo": "💃🎶",
-      "meaning": "Dancing to music or loving a song."
-    },
-    {
-      "combo": "💃🥂",
-      "meaning": "Celebrating with drinks and dancing."
-    },
-    {
-      "combo": "💃🔥",
-      "meaning": "Looking hot and owning the night."
-    }
+    { "combo": "💃🕺", "meaning": "Dancing together, a night out or a couple on the dance floor." },
+    { "combo": "💃🎶", "meaning": "Dancing to music or loving a song." },
+    { "combo": "💃🥂", "meaning": "Celebrating with drinks and dancing." },
+    { "combo": "💃🔥", "meaning": "Looking hot and owning the night." }
   ],
   "confusedWith": [
-    {
-      "slug": "man-dancing",
-      "difference": "🕺 is a man in a disco pose, added later as the male counterpart. He carries a retro, slightly goofy vibe, while 💃 reads as glamorous and Latin-flavored."
-    },
-    {
-      "slug": "people-with-bunny-ears",
-      "difference": "👯 shows two figures in matching outfits and stands for best friends or a girls’ night as a duo. 💃 is a solo dancer and is more about personal celebration and dancing itself."
-    },
-    {
-      "slug": "partying-face",
-      "difference": "🥳 is a face with a party hat and blower, focused on birthdays and festivities. 💃 expresses the dancing and going-out side of celebrating. Many celebration messages simply use both."
-    }
+    { "slug": "man-dancing", "difference": "🕺 is a man in a disco pose, added later as the male counterpart. He carries a retro, slightly goofy vibe, while 💃 reads as glamorous and Latin-flavored." },
+    { "slug": "people-with-bunny-ears", "difference": "👯 shows two figures in matching outfits and stands for best friends or a girls’ night as a duo. 💃 is a solo dancer and is more about personal celebration and dancing itself." },
+    { "slug": "partying-face", "difference": "🥳 is a face with a party hat and blower, focused on birthdays and festivities. 💃 expresses the dancing and going-out side of celebrating. Many celebration messages simply use both." }
   ],
   "avoid": [
-    "Do not use it in response to serious or sad news, even to lighten the mood.",
-    "Avoid it in formal announcements, where exuberance can seem unprofessional.",
+    "A 💃 under a post about a layoff or a breakup can look like you are celebrating someone’s loss.",
+    "A row of dancers in a company-wide announcement can make a serious change, such as a restructuring, look flippant.",
     "Be careful using it to stereotype Spanish or Latin American people rather than to refer to actual dance or celebration."
   ],
-  "design": "Apple, Google, Samsung and most other platforms depict a woman with dark hair in a red dress with a ruffled or flared hem, one arm up and one leg kicked back, in a pose reminiscent of flamenco or salsa. Details such as shoes, hair style and the direction she faces vary. The emoji supports five skin tones.",
+  "design": "A woman with dark hair in a red dress with a ruffled or flared hem, one arm raised and one leg kicked back, in a pose reminiscent of flamenco or salsa. That red-dress figure is the standard look across platforms, while details such as shoes, hairstyle and the direction she faces vary. The emoji supports five skin tones.",
   "faqs": [
-    {
-      "q": "What does 💃 mean from a girl?",
-      "a": "She is excited, celebrating or getting ready to go out. It expresses a happy, confident mood more than any message directed at you personally. If she sends it after you suggest plans, she is enthusiastic about them."
-    },
-    {
-      "q": "What does 💃 mean from a guy?",
-      "a": "Guys use it the same way: “let’s go out,” “great news,” or “time to celebrate.” He may also be referring to you dancing or looking good. It is cheerful rather than romantic unless the rest of the message is flirty."
-    },
-    {
-      "q": "What kind of dance is the 💃 emoji doing?",
-      "a": "The design is not officially tied to one style. The red ruffled dress and raised arm strongly suggest flamenco, and many people associate it with salsa or tango as well. Unicode’s keywords for it mention several of these dances."
-    },
-    {
-      "q": "Is there a male version of 💃?",
-      "a": "Yes. 🕺 Man Dancing was added in 2016 so the dancer would have a partner. He is drawn in a disco stance rather than a matching Latin pose, but the two are commonly used together for dancing and nights out."
-    }
+    { "q": "What does 💃 mean from a guy or a girl?", "a": "Gender does not change it. From anyone, 💃 means excitement, celebration or being ready for a night out. After you suggest plans, it is an enthusiastic yes. It can also comment on you dancing or looking good, but it reads as cheerful rather than romantic unless the rest of the message is flirty." },
+    { "q": "What is the difference between 💃 and 👯?", "a": "💃 is one woman dancing alone, used for personal celebration or a night out. 👯, people with bunny ears, shows two dancers in matching outfits and ears, and it is used for doing something together: twinning outfits, a friends’ night, a group dance. Pick 👯 when the excitement is shared." },
+    { "q": "What kind of dance is the 💃 emoji doing?", "a": "The design is not officially tied to one style. The red ruffled dress and raised arm strongly suggest flamenco, and many people associate it with salsa or tango as well." },
+    { "q": "Is there a male version of 💃?", "a": "Yes. 🕺 Man Dancing was added in 2016 so the dancer would have a partner. He is drawn in a disco stance rather than a matching Latin pose, but the two are commonly used together for dancing and nights out." }
   ],
-  "related": [
-    "man-dancing",
-    "people-with-bunny-ears",
-    "partying-face",
-    "mirror-ball",
-    "party-popper",
-    "musical-notes"
-  ]
+  "related": ["man-dancing", "people-with-bunny-ears", "partying-face", "mirror-ball", "party-popper", "musical-notes"]
 }

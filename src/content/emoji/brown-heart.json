@@ -1,5 +1,6 @@
 {
   "slug": "brown-heart",
+  "updated": "2026-12-19",
   "title": "Brown Heart Emoji 🤎 Meaning: Cozy, Earthy and Proud",
   "description": "The brown heart emoji 🤎 expresses warm, grounded affection and is used for Black and brown pride, coffee and chocolate, and fall aesthetics. Here's how to read it.",
   "summary": "The 🤎 brown heart emoji means warm, down-to-earth affection. People use it to celebrate Black and brown identity, to match earthy and neutral aesthetics, and for cozy subjects such as coffee, chocolate and autumn. Between friends it is a steady, comforting heart with no romantic push.",
@@ -10,10 +11,22 @@
     "Romantically it is understated. A partner might send it as a variation, or because brown eyes or brown skin are part of what they love, as in “those eyes 🤎.” It does not announce passion. Nor does it carry any established negative meaning. The joke that brown hearts are “boring” is about the color, not the intent."
   ],
   "contexts": [
-    { "label": "For identity and pride", "body": "Under selfies, family photos and celebratory posts, 🤎 praises brown skin and shared heritage: “brown skin girl 🤎,” “my people 🤎.” During Black History Month and in solidarity posts it stands with 🖤. If you are outside the community, using it to support is generally fine; using it to speak for others is not." },
-    { "label": "In captions", "body": "Neutral and cottage-style aesthetics rely on it. Think oat-milk lattes, autumn walks, thrifted leather jackets, sourdough and rustic interiors. It often appears with 🍂, ☕ or 🧸. Here the heart is chosen to keep a color palette consistent, and it tells you about the poster's taste more than their emotions." },
-    { "label": "In texting", "body": "As a sign-off to friends it feels homey and sincere. “Thanks for dinner 🤎” has a settled quality that a red heart would overstate. Some people adopt it as their personal heart precisely because few others use it, so it becomes recognizably theirs in a group chat." },
-    { "label": "From a partner", "body": "When a boyfriend or girlfriend sends brown, it usually reflects something specific: your eyes, your hair, your skin, or a shared love of coffee or fall. It is affectionate in a grounded way. Reading coldness into it is almost always a mistake." }
+    {
+      "label": "For identity and pride",
+      "body": "Under selfies, family photos and celebratory posts, 🤎 praises brown skin and shared heritage: “brown skin girl 🤎,” “my people 🤎.” During Black History Month and in solidarity posts it stands with 🖤. If you are outside the community, using it to support is generally fine; using it to speak for others is not."
+    },
+    {
+      "label": "In captions",
+      "body": "Neutral and cottage-style aesthetics rely on it. Think oat-milk lattes, autumn walks, thrifted leather jackets, sourdough and rustic interiors. It often appears with 🍂, ☕ or 🧸. Here the heart is chosen to keep a color palette consistent, and it tells you about the poster's taste more than their emotions."
+    },
+    {
+      "label": "In texting",
+      "body": "As a sign-off to friends it feels homey and sincere. “Thanks for dinner 🤎” has a settled quality that a red heart would overstate. Some people adopt it as their personal heart precisely because few others use it, so it becomes recognizably theirs in a group chat."
+    },
+    {
+      "label": "From a partner",
+      "body": "When a boyfriend or girlfriend sends brown, it usually reflects something specific: your eyes, your hair, your skin, or a shared love of coffee or fall. It is affectionate in a grounded way. Reading coldness into it is almost always a mistake."
+    }
   ],
   "examples": [
     { "text": "Melanin poppin 🤎✨", "meaning": "Pride in and celebration of brown skin." },
@@ -37,12 +50,12 @@
   "avoid": [
     "Do not pair it with jokes about dirt or the poo emoji when replying to someone using it for skin color or identity.",
     "Avoid it as your only heart in a clearly romantic moment if the other person might read it as lukewarm.",
-    "Skip it in formal sympathy notes, where white or red is more widely understood."
+    "Avoid adding 🤎 to comments about a stranger’s skin tone; even meant kindly, it can single them out for their complexion."
   ],
   "design": "A solid heart in a chocolate or chestnut brown, sharing its outline with the other colored hearts. Shades differ by vendor, from a reddish cocoa to a deeper coffee tone, but none are close to orange or black. It joined the emoji set in 2019 with the white heart, the same year brown and orange circles and squares were added.",
   "faqs": [
-    { "q": "What does 🤎 mean from a girl?", "a": "It depends on her usual style. It may be pride in her identity, a neutral aesthetic choice, or simple affection in her preferred color. If she sends it about your brown eyes or hair, it is a compliment. It is rarely a sign of disinterest." },
-    { "q": "What does 🤎 mean from a guy?", "a": "Usually steady, unshowy care. Some men like it because it feels less sentimental than red or pink. It can also be a compliment on skin or eye color, or solidarity if the conversation is about culture and community." },
+    { "q": "What does 🤎 mean from a guy or a girl?", "a": "Look at the context, not the gender. It may be pride in identity, a compliment on your brown eyes, hair or skin, or simply affection in the sender’s favorite color. Some people pick it because it feels less sentimental than red or pink. It is rarely a sign of disinterest." },
+    { "q": "What does 🤎 mean with ☕ or 🍂?", "a": "In those pairings it is about warmth and coziness rather than identity. 🤎☕ decorates coffee shop posts and morning routines, and 🤎🍂 is a staple of fall captions with sweaters, pumpkin drinks and leaf piles. The brown simply matches the colors of the season." },
     { "q": "Is the brown heart about race?", "a": "Often, though not always. Many Black and brown people use it to celebrate their skin and show unity, and that use is widely recognized. It is equally common for coffee, chocolate, autumn and neutral aesthetics. The post it appears on tells you which." },
     { "q": "Can anyone use the brown heart?", "a": "Yes. For food, seasons and aesthetics it belongs to everyone. In posts about racial identity or justice, people outside those communities use it to show support, which is generally welcomed when it is sincere and not a substitute for listening." },
     { "q": "When did the brown heart come out?", "a": "It was approved in Emoji 12.0 in 2019, together with the white heart. Their arrival extended the heart colors beyond the rainbow for the first time since the black heart was added." }

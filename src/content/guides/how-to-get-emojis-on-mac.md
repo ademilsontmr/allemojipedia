@@ -3,6 +3,7 @@ title: "How to Get Emojis on Mac: Shortcuts, Globe Key and Fixes"
 description: "How to get emojis on a Mac: the Control-Command-Space shortcut, the Globe key, the Edit menu, Character Viewer, skin tones, text replacements and fixes."
 excerpt: "Every way to get emojis on a Mac, from the Control-Command-Space shortcut and Globe key to favorites, text replacements and what to do when the picker will not open."
 pubDate: 2026-11-24
+updatedDate: 2026-12-19
 category: "How-to"
 heroEmoji: "💻"
 keyTakeaways:
@@ -34,7 +35,25 @@ keywords:
 
 To get emojis on a Mac, click into any text field and press **Control + Command + Space**; on newer Mac keyboards you can instead press the **Globe key** (🌐, the same key as fn). If you prefer the mouse, choose **Edit > Emoji & Symbols** from the menu bar. Either way a small emoji picker opens at your cursor, and you type a word to find what you want.
 
-The sections below cover the Globe key setting, the full Character Viewer, favorites, skin tones, your own emoji shortcuts and app-specific tricks. If you also use Windows, a phone or a Chromebook, our overview of [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/) covers those.
+## Mac emoji shortcuts at a glance
+
+| What you want | How to do it on a Mac |
+|---|---|
+| Open the emoji picker | Control + Command + Space |
+| Open it with one key | Globe key, if set to Show Emoji & Symbols |
+| Alternative Globe shortcut | Globe + E (fn + E) on recent macOS |
+| Open it without the keyboard | Edit > Emoji & Symbols, or right-click a text field |
+| Search | Start typing as soon as the picker opens |
+| Insert the highlighted emoji | Return |
+| Close without inserting | Escape |
+| Expand to the Character Viewer | Button in the picker's top-right corner |
+| Pick a skin tone | Click and hold the emoji |
+| Save a favorite | Character Viewer > Add to Favorites |
+| Create your own shortcut | System Settings > Keyboard > Text Replacements |
+| Change the Globe key's action | System Settings > Keyboard > Press 🌐 key to |
+| Shortcodes in Slack or Discord | Type a colon and a few letters, such as `:fire` |
+
+Each row is explained below, starting with the three ways to open the picker.
 
 ## Three ways to open the emoji keyboard on Mac
 
@@ -94,7 +113,7 @@ Use the compact picker for quick emojis in a chat. Use the Character Viewer for 
 
 You can add more categories to the Character Viewer's sidebar, such as Pictographs or a full Unicode list, from its action menu (the gear or ellipsis button, depending on your macOS version), using the **Customize List** command.
 
-## Search, navigate and insert faster
+### Search, navigate and insert faster
 
 The single biggest time saver is to start typing the moment the picker opens. The search field is already active, so you do not need to click it.
 
@@ -172,38 +191,31 @@ The Touch Bar row has no search box, so the keyboard shortcut is still faster fo
 
 ## When the emoji picker will not open, or emojis look wrong
 
-Most problems have a short list of causes. Work through them in order.
+Match what you see to the likely cause. Problems with opening the picker are almost always on the input side:
 
-1. **The cursor is not in a text field.** The picker only opens where you can type. Click into the field first, then press the shortcut.
-2. **The Globe key is set to something else.** Check **Press 🌐 key to** in System Settings > Keyboard, as described above.
-3. **You are on a third-party keyboard.** The Globe key will not work; use Control + Command + Space, remembering that the Windows key acts as Command.
-4. **Another app took the shortcut.** Launchers, window managers and some games register their own global shortcuts. Quit recently installed utilities and try again, or use the Edit menu.
-5. **The app does not support it.** Some games, full-screen video apps and apps with custom text fields ignore the system picker. Type the emoji somewhere else and paste it in.
-6. **The picker is stuck.** Close it with Escape, quit and reopen the app, and if that does not help, log out and back in or restart the Mac.
+| What happens | Likely cause | What to do |
+|---|---|---|
+| Nothing opens when you press the shortcut | The cursor is not in a text field | Click into the field until the cursor blinks, then press the shortcut |
+| The Globe key does something else | The Globe key is set to another action | Check **Press 🌐 key to** in System Settings > Keyboard, as described above |
+| The Globe key does nothing on an external keyboard | Third-party keyboards have no Globe key | Use Control + Command + Space; the Windows key acts as Command |
+| The shortcut worked before, then stopped | A launcher, window manager or game registered the same shortcut | Quit recently installed utilities, or use the Edit menu |
+| It fails in one app only | Some games, full-screen video apps and custom text fields ignore the system picker | Type the emoji elsewhere and paste it in |
+| The picker is frozen or blank | A stuck input state | Press Escape, quit and reopen the app, then log out or restart if needed |
 
 If the picker opens but emojis come out wrong, the cause is usually on the display side, not the input side:
 
-- **A box or a box with a question mark** means the emoji is newer than your macOS. Update in **System Settings > General > Software Update**. New emojis reach the Mac in the macOS update that pairs with the matching iPhone release; [new emojis in 2026](/blog/new-emojis-2026/) lists the most recent ones.
+- **A box or a box with a question mark** means the emoji is newer than your macOS. Update in **System Settings > General > Software Update**. New emojis reach the Mac in the macOS update that pairs with the matching iPhone release (the yearly schedule is in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/)); [new emojis in 2026](/blog/new-emojis-2026/) lists the most recent ones.
 - **Two emojis where one was intended** means a combined sequence your system or the recipient's does not support. The full explanation is in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/).
 - **A black-and-white symbol** instead of a color emoji usually means the character was inserted from a text font or lost its emoji style. Delete it and insert it again from the emoji picker.
 - **It looks different to the other person.** Apple, Google, Samsung and Microsoft each draw their own art. See [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/) for what changes between them.
 
-## Quick reference: Mac emoji shortcuts
+## Setting up emojis on a new Mac
 
-| What you want | How to do it on a Mac |
-|---|---|
-| Open the emoji picker | Control + Command + Space |
-| Open it with one key | Globe key, if set to Show Emoji & Symbols |
-| Alternative Globe shortcut | Globe + E (fn + E) on recent macOS |
-| Open it without the keyboard | Edit > Emoji & Symbols, or right-click a text field |
-| Search | Start typing as soon as the picker opens |
-| Insert the highlighted emoji | Return |
-| Close without inserting | Escape |
-| Expand to the Character Viewer | Button in the picker's top-right corner |
-| Pick a skin tone | Click and hold the emoji |
-| Save a favorite | Character Viewer > Add to Favorites |
-| Create your own shortcut | System Settings > Keyboard > Text Replacements |
-| Change the Globe key's action | System Settings > Keyboard > Press 🌐 key to |
-| Shortcodes in Slack or Discord | Type a colon and a few letters, such as `:fire` |
+A few minutes of setup covers almost everything above:
 
-A good rule of thumb: learn Control + Command + Space first, because it works on every Mac and every keyboard. Then set the Globe key the way you like, add two or three text replacements for the emojis you send constantly, and keep macOS up to date so the newest emojis appear in your picker instead of as boxes. If you also own a [laptop](/emojis/laptop/) running Windows, or want to send emojis on your phone, the [all-device guide](/blog/how-to-type-emojis-on-any-device/) has those shortcuts side by side.
+1. Learn **Control + Command + Space** first. It works on every Mac and every keyboard, including external ones.
+2. Set the Globe key to **Show Emoji & Symbols** if you would rather press one key.
+3. Add two or three text replacements for the emojis you send constantly.
+4. Keep macOS up to date so the newest emojis appear in your picker instead of as boxes.
+
+If you also own a [laptop](/emojis/laptop/) running Windows, or want to send emojis on your phone, the [all-device guide](/blog/how-to-type-emojis-on-any-device/) has those shortcuts side by side.

@@ -24,36 +24,98 @@
     }
   ],
   "examples": [
-    { "text": "You passed the bar!! 👏👏👏", "meaning": "Enthusiastic, sincere congratulations on a major achievement." },
-    { "text": "Left the oven on all night. 👏", "meaning": "A sarcastic slow clap, here aimed at the sender's own mistake." },
-    { "text": "Wash 👏 your 👏 hands 👏", "meaning": "Emphasis on each word, as though clapping along while insisting on the point." },
-    { "text": "👏👏 well said", "meaning": "Applauding someone's opinion or argument; full agreement." },
-    { "text": "Huge thanks to the whole team for shipping this on time 👏", "meaning": "Public recognition of a group's work in a professional setting." },
-    { "text": "Encore!! 👏👏👏👏", "meaning": "Cheering after a performance and asking for more." }
+    {
+      "text": "You passed the bar!! 👏👏👏",
+      "meaning": "Enthusiastic, sincere congratulations on a major achievement."
+    },
+    {
+      "text": "Left the oven on all night. 👏",
+      "meaning": "A sarcastic slow clap, here aimed at the sender's own mistake."
+    },
+    {
+      "text": "Wash 👏 your 👏 hands 👏",
+      "meaning": "Emphasis on each word, as though clapping along while insisting on the point."
+    },
+    {
+      "text": "👏👏 well said",
+      "meaning": "Applauding someone's opinion or argument; full agreement."
+    },
+    {
+      "text": "Huge thanks to the whole team for shipping this on time 👏",
+      "meaning": "Public recognition of a group's work in a professional setting."
+    },
+    {
+      "text": "Encore!! 👏👏👏👏",
+      "meaning": "Cheering after a performance and asking for more."
+    }
   ],
   "combos": [
-    { "combo": "👏👏👏", "meaning": "A proper round of applause; the standard form for genuine praise." },
-    { "combo": "👏🎉", "meaning": "Congratulations with a celebratory note, suited to promotions, engagements and graduations." },
-    { "combo": "🙄👏", "meaning": "An eye-rolling slow clap: the sender is unimpressed and saying so." },
-    { "combo": "👏🔥", "meaning": "Praise for something impressive, such as a performance, outfit or goal." }
+    {
+      "combo": "👏👏👏",
+      "meaning": "A proper round of applause; the standard form for genuine praise."
+    },
+    {
+      "combo": "👏🎉",
+      "meaning": "Congratulations with a celebratory note, suited to promotions, engagements and graduations."
+    },
+    {
+      "combo": "🙄👏",
+      "meaning": "An eye-rolling slow clap: the sender is unimpressed and saying so."
+    },
+    {
+      "combo": "👏🔥",
+      "meaning": "Praise for something impressive, such as a performance, outfit or goal."
+    }
   ],
   "confusedWith": [
-    { "slug": "raising-hands", "difference": "🙌 throws both hands in the air to celebrate or praise, often sharing in the joy. 👏 applauds from the audience. Your team wins and you are thrilled: 🙌. Your friend wins and you are proud of them: 👏." },
-    { "slug": "folded-hands", "difference": "🙏 shows palms pressed still together for thanks, prayer or pleading. 👏 shows hands striking with motion lines. They look similar at small sizes, but one is quiet gratitude and the other is noisy praise." },
-    { "slug": "thumbs-up", "difference": "👍 acknowledges or approves, often with little emotion. 👏 actively celebrates a person's accomplishment. A thumb says “good”; applause says “that deserves recognition.”" }
+    {
+      "slug": "raising-hands",
+      "difference": "🙌 throws both hands in the air to celebrate or praise, often sharing in the joy. 👏 applauds from the audience. Your team wins and you are thrilled: 🙌. Your friend wins and you are proud of them: 👏."
+    },
+    {
+      "slug": "folded-hands",
+      "difference": "🙏 shows palms pressed still together for thanks, prayer or pleading. 👏 shows hands striking with motion lines. They look similar at small sizes, but one is quiet gratitude and the other is noisy praise."
+    },
+    {
+      "slug": "thumbs-up",
+      "difference": "👍 acknowledges or approves, often with little emotion. 👏 actively celebrates a person's accomplishment. A thumb says “good”; applause says “that deserves recognition.”"
+    }
   ],
   "avoid": [
     "Do not clap in response to sad or sensitive news, where applause is out of place however supportive you mean to be.",
     "Avoid the lone sarcastic clap with people who cannot hear your tone, such as new acquaintances or colleagues.",
     "Go easy on clapping between every word; it reads as lecturing and many readers find it tired."
   ],
-  "design": "Two open hands angled toward each other, with small lines or marks suggesting the sound and motion of a clap. Platforms differ slightly in the angle of the hands and the style of the motion marks, but Apple, Google, Samsung and Microsoft all show the same gesture. The hands are yellow by default and support skin tone modifiers.",
+  "design": "Two open hands angled toward each other, with small lines or marks suggesting the sound and motion of a clap. Platforms differ slightly in the angle of the hands and the style of the motion marks, but every major platform shows the same gesture. The hands are yellow by default and support skin tone modifiers.",
   "faqs": [
-    { "q": "What does 👏 between words mean?", "a": "Putting a clap between each word adds forceful emphasis, mimicking someone clapping on every beat as they speak. It is used to insist, scold or state something the writer considers obvious. The style comes from Black American vernacular and spread widely online." },
-    { "q": "Is the clapping emoji sarcastic?", "a": "Sometimes. One clap after a blunder, or paired with flat praise such as “nice one,” is a sarcastic slow clap. Several claps after genuinely good news are sincere. The situation being applauded tells you which it is." },
-    { "q": "What does 👏 mean from a guy or girl?", "a": "It is praise, not flirtation. The sender is impressed by something you did or agrees strongly with what you said. Among friends it can also be teasing if you just did something clumsy." },
-    { "q": "Is it OK to use 👏 at work?", "a": "Yes. It is a safe, widely used reaction for recognizing good work, announcements and milestones. Stick to the sincere version, since ironic applause can be mistaken for a put-down in professional channels." },
-    { "q": "How do 👏 and 🙌 differ?", "a": "Clapping hands applauds another person's achievement. Raising hands is a personal cheer, hooray or praise, often for shared good news. They overlap in congratulations, and many people send both together." }
+    {
+      "q": "What does 👏 between words mean?",
+      "a": "Putting a clap between each word adds forceful emphasis, mimicking someone clapping on every beat as they speak. It is used to insist, scold or state something the writer considers obvious. The style comes from Black American vernacular and spread widely online."
+    },
+    {
+      "q": "Is the clapping emoji sarcastic?",
+      "a": "Sometimes. One clap after a blunder, or paired with flat praise such as “nice one,” is a sarcastic slow clap. Several claps after genuinely good news are sincere. The situation being applauded tells you which it is."
+    },
+    {
+      "q": "Can I change the skin tone of 👏?",
+      "a": "Yes. 👏 supports the five skin tone modifiers, so on most keyboards a long press on the emoji shows the options. Many people pick the tone closest to their own; others keep the default yellow, which is meant to read as neutral. The applause means exactly the same either way."
+    },
+    {
+      "q": "Is it OK to use 👏 at work?",
+      "a": "Yes. It is a safe, widely used reaction for recognizing good work, announcements and milestones. Stick to the sincere version, since ironic applause can be mistaken for a put-down in professional channels."
+    },
+    {
+      "q": "How do 👏 and 🙌 differ?",
+      "a": "Clapping hands applauds another person's achievement. Raising hands is a personal cheer, hooray or praise, often for shared good news. They overlap in congratulations, and many people send both together."
+    }
   ],
-  "related": ["raising-hands", "thumbs-up", "party-popper", "trophy", "hundred-points", "partying-face"]
+  "related": [
+    "raising-hands",
+    "thumbs-up",
+    "party-popper",
+    "trophy",
+    "hundred-points",
+    "partying-face"
+  ],
+  "updated": "2026-12-19"
 }

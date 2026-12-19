@@ -1,11 +1,12 @@
 {
   "slug": "om",
+  "updated": "2026-12-19",
   "title": "Om Emoji 🕉️ Meaning: The Sacred Syllable of Hinduism",
   "description": "🕉️ is Om, the sacred syllable of Hinduism, also honored in Buddhism and Jainism. See how the Om emoji is used for prayer, festivals, yoga and meditation.",
   "summary": "The 🕉️ Om emoji shows the Devanagari symbol for Om (also spelled Aum), the most sacred syllable in Hinduism, also honored in Jainism and Buddhism. Hindus use it for prayer, festivals and religious identity, while yoga and meditation communities use it for chanting, calm and spiritual practice.",
   "meaning": [
     "For Hindus, Om is a sound and a symbol at the heart of the faith. It is chanted at the beginning and end of prayers and mantras, written on temple walls, doorways and wedding invitations, and understood in the Upanishads as expressing ultimate reality. Sending 🕉️ is therefore close to a short prayer or blessing, and in a bio it signals Hindu identity.",
-    "The emoji follows the festival calendar. It appears in greetings for Diwali, Navratri, Ganesh Chaturthi, Holi and Maha Shivratri, and in posts from temple visits and pujas at home. Many families send it with a morning \"Jai Shri Ram\" or \"Om Namah Shivaya\" message, the latter a well-known mantra to Shiva.",
+    "The emoji follows the festival calendar. It appears in greetings for Diwali, Navratri, Ganesh Chaturthi, Holi and Maha Shivratri, and in posts from temple visits and pujas at home. Many families send it with a morning \"Om Namah Shivaya\" message, a well-known mantra to Shiva. In these greetings the symbol works like a blessing at the top of the message, much as a cross or a crescent might for other faiths.",
     "Outside Hinduism, Om is chanted in many Buddhist and Jain traditions, and the mantra \"Om mani padme hum\" is central in Tibetan Buddhism. Through yoga, the syllable also traveled into Western wellness culture: classes often begin or end with a group Om, so 🕉️ shows up on studio pages, retreat flyers and meditation playlists.",
     "That secular adoption sits uneasily with some Hindus, who see the symbol used as decoration on mats, clothes or tattoos without understanding. Using 🕉️ with awareness of its sacred meaning avoids that problem. In Hindu homes the symbol is treated with reverence, kept away from the floor and from shoes, and many users carry that care over to how and where they post it."
   ],
@@ -24,92 +25,34 @@
     }
   ],
   "examples": [
-    {
-      "text": "Happy Diwali to you and your family 🕉️🪔",
-      "meaning": "A festival greeting wishing light and blessings."
-    },
-    {
-      "text": "Om Namah Shivaya 🕉️ good morning everyone",
-      "meaning": "A morning message invoking Shiva, common in family group chats."
-    },
-    {
-      "text": "Class ends with three Oms tonight, come early 🕉️🧘",
-      "meaning": "A yoga teacher describing the closing chant."
-    },
-    {
-      "text": "Back from the temple, feeling peaceful 🕉️",
-      "meaning": "The sender visited a Hindu temple for prayer."
-    },
-    {
-      "text": "Grihapravesh puja on Sunday, please join us 🕉️🙏",
-      "meaning": "An invitation to a housewarming ceremony with Hindu prayers."
-    }
+    { "text": "Happy Diwali to you and your family 🕉️🪔", "meaning": "A festival greeting wishing light and blessings." },
+    { "text": "Om Namah Shivaya 🕉️ good morning everyone", "meaning": "A morning message invoking Shiva, common in family group chats." },
+    { "text": "Class ends with three Oms tonight, come early 🕉️🧘", "meaning": "A yoga teacher describing the closing chant." },
+    { "text": "Back from the temple, feeling peaceful 🕉️", "meaning": "The sender visited a Hindu temple for prayer." },
+    { "text": "Grihapravesh puja on Sunday, please join us 🕉️🙏", "meaning": "An invitation to a housewarming ceremony with Hindu prayers." }
   ],
   "combos": [
-    {
-      "combo": "🕉️🙏",
-      "meaning": "Prayer and reverence; a blessing or greeting."
-    },
-    {
-      "combo": "🕉️🪔",
-      "meaning": "Diwali and other festivals of lamps."
-    },
-    {
-      "combo": "🕉️🧘",
-      "meaning": "Yoga, meditation and chanting practice."
-    },
-    {
-      "combo": "🕉️🌺",
-      "meaning": "Offerings at puja; flowers placed before a deity."
-    }
+    { "combo": "🕉️🙏", "meaning": "Prayer and reverence; a blessing or greeting." },
+    { "combo": "🕉️🪔", "meaning": "Diwali and other festivals of lamps." },
+    { "combo": "🕉️🧘", "meaning": "Yoga, meditation and chanting practice." },
+    { "combo": "🕉️🌺", "meaning": "Offerings at puja; flowers placed before a deity." }
   ],
   "confusedWith": [
-    {
-      "slug": "wheel-of-dharma",
-      "difference": "☸️ is the dharma wheel, primarily a Buddhist symbol of the Buddha's teaching. 🕉️ is the sacred syllable Om, central to Hinduism and used in Buddhism and Jainism as a chant."
-    },
-    {
-      "slug": "diya-lamp",
-      "difference": "🪔 is a small oil lamp, the diya lit for Diwali and puja. It marks a festival or an act of worship, while 🕉️ is the symbol of the sacred sound itself."
-    },
-    {
-      "slug": "hindu-temple",
-      "difference": "🛕 shows a temple building and refers to visiting or worshiping there. 🕉️ is abstract and can be used anywhere, from prayers to greetings."
-    }
+    { "slug": "wheel-of-dharma", "difference": "☸️ is the dharma wheel, primarily a Buddhist symbol of the Buddha's teaching. 🕉️ is the sacred syllable Om, central to Hinduism and used in Buddhism and Jainism as a chant." },
+    { "slug": "diya-lamp", "difference": "🪔 is a small oil lamp, the diya lit for Diwali and puja. It marks a festival or an act of worship, while 🕉️ is the symbol of the sacred sound itself." },
+    { "slug": "hindu-temple", "difference": "🛕 shows a temple building and refers to visiting or worshiping there. 🕉️ is abstract and can be used anywhere, from prayers to greetings." }
   ],
   "avoid": [
-    "Do not use 🕉️ as a random decorative swirl or a stand-in for the number 3.",
+    "Treating 🕉️ as a random decorative swirl or a stand-in for the number 3 strips a sacred symbol of its meaning.",
     "Avoid pairing it with alcohol, partying or crude jokes; many Hindus find that disrespectful."
   ],
   "design": "The Devanagari Om glyph: a figure like a curled 3 with a tail, topped by a crescent and a dot (the chandrabindu). Most platforms draw it in white on the purple religious-symbol tile. Some text fonts show it as a plain black character. The shape follows standard Devanagari calligraphy and is consistent across vendors.",
   "faqs": [
-    {
-      "q": "Is the Om emoji Hindu or Buddhist?",
-      "a": "Om is most closely associated with Hinduism, and the glyph is written in Devanagari script. Buddhists and Jains also chant Om in their own traditions, so the syllable is shared, but the emoji is generally read as a Hindu symbol."
-    },
-    {
-      "q": "Why do yoga classes use 🕉️?",
-      "a": "Yoga developed within Indian religious traditions, and many classes chant Om at the start or end. The emoji marks that practice and a meditative mood. Respectful teachers also acknowledge its sacred meaning."
-    },
-    {
-      "q": "Is it disrespectful to use 🕉️ if I'm not Hindu?",
-      "a": "Not if it is used with respect, such as festival greetings or yoga practice that honors its roots. Using it as fashion or decoration, or next to alcohol or crude jokes, can offend."
-    },
-    {
-      "q": "What does 🕉️ mean in a bio?",
-      "a": "Usually that the person is Hindu or follows a dharmic spiritual practice. It can also mark a yoga teacher or meditation account, so the rest of the profile tells you which."
-    },
-    {
-      "q": "When was the Om emoji added?",
-      "a": "Om was added to Unicode in 2014 and is listed under Emoji 0.7, together with other religious symbols such as ☸️ and ☪️."
-    }
+    { "q": "Is the Om emoji Hindu or Buddhist?", "a": "Om is most closely associated with Hinduism, and the glyph is written in Devanagari script. Buddhists and Jains also chant Om in their own traditions, so the syllable is shared, but the emoji is generally read as a Hindu symbol." },
+    { "q": "Why do yoga classes use 🕉️?", "a": "Yoga developed within Indian religious traditions, and many classes chant Om at the start or end. The emoji marks that practice and a meditative mood. Respectful teachers also acknowledge its sacred meaning." },
+    { "q": "Is it disrespectful to use 🕉️ if I'm not Hindu?", "a": "Not if it is used with respect, such as festival greetings or yoga practice that honors its roots. Using it as fashion or decoration, or next to alcohol or crude jokes, can offend." },
+    { "q": "What does 🕉️ mean in a bio?", "a": "Usually that the person is Hindu or follows a dharmic spiritual practice. It can also mark a yoga teacher or meditation account, so the rest of the profile tells you which." },
+    { "q": "When was the Om emoji added?", "a": "Om was added to Unicode in 2014 and is listed under Emoji 0.7, together with other religious symbols such as ☸️ and ☪️." }
   ],
-  "related": [
-    "wheel-of-dharma",
-    "diya-lamp",
-    "hindu-temple",
-    "folded-hands",
-    "person-in-lotus-position",
-    "lotus"
-  ]
+  "related": ["wheel-of-dharma", "diya-lamp", "hindu-temple", "folded-hands", "person-in-lotus-position", "lotus"]
 }

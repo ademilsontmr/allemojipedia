@@ -1,5 +1,6 @@
 {
   "slug": "santa-claus",
+  "updated": "2026-12-19",
   "title": "Santa Claus Emoji 🎅 Meaning: Gifts, Ho Ho Ho and St. Nicholas",
   "description": "The Santa Claus emoji 🎅 means Christmas gifts, Secret Santa and holiday fun. See how Santa grew out of Saint Nicholas, whose feast is December 6.",
   "summary": "The 🎅 Santa Claus emoji shows the white-bearded, red-suited gift-bringer of Christmas. People use it for presents, Secret Santa, wish lists, children's Christmas magic and playful \"ho ho ho\" messages. The figure descends from Saint Nicholas, a fourth-century bishop whose feast day, December 6, is still kept by many Christians.",
@@ -28,96 +29,35 @@
     }
   ],
   "examples": [
-    {
-      "text": "Secret Santa limit is $30, names drawn Friday 🎅🎁",
-      "meaning": "Organizing a gift exchange at work or among friends."
-    },
-    {
-      "text": "Santa ate all the cookies again 🎅🍪",
-      "meaning": "A parent sharing a Christmas Eve tradition with family."
-    },
-    {
-      "text": "Happy Saint Nicholas Day! Shoes out tonight 🎅",
-      "meaning": "Marking the December 6 feast, when children receive small treats."
-    },
-    {
-      "text": "Ordered myself a new laptop, Santa came early 🎅",
-      "meaning": "A joke about buying an early present for oneself."
-    },
-    {
-      "text": "Have you been naughty or nice this year? 🎅😏",
-      "meaning": "Playful teasing, sometimes lightly flirtatious."
-    },
-    {
-      "text": "Kids sat on Santa's lap without crying this year 🎅📸",
-      "meaning": "Sharing a mall or event photo with Santa."
-    }
+    { "text": "Secret Santa limit is $30, names drawn Friday 🎅🎁", "meaning": "Organizing a gift exchange at work or among friends." },
+    { "text": "Santa ate all the cookies again 🎅🍪", "meaning": "A parent sharing a Christmas Eve tradition with family." },
+    { "text": "Happy Saint Nicholas Day! Shoes out tonight 🎅", "meaning": "Marking the December 6 feast, when children receive small treats." },
+    { "text": "Ordered myself a new laptop, Santa came early 🎅", "meaning": "A joke about buying an early present for oneself." },
+    { "text": "Have you been naughty or nice this year? 🎅😏", "meaning": "Playful teasing, sometimes lightly flirtatious." },
+    { "text": "Kids sat on Santa's lap without crying this year 🎅📸", "meaning": "Sharing a mall or event photo with Santa." }
   ],
   "combos": [
-    {
-      "combo": "🎅🎁",
-      "meaning": "Christmas gifts, Secret Santa or a gift exchange."
-    },
-    {
-      "combo": "🎅🎄",
-      "meaning": "Full Christmas spirit: the tree, the season and presents together."
-    },
-    {
-      "combo": "🎅🍪🥛",
-      "meaning": "Cookies and milk left out for Santa on Christmas Eve."
-    },
-    {
-      "combo": "🎅🦌",
-      "meaning": "Santa and his reindeer, the sleigh ride on Christmas Eve."
-    }
+    { "combo": "🎅🎁", "meaning": "Christmas gifts, Secret Santa or a gift exchange." },
+    { "combo": "🎅🎄", "meaning": "Full Christmas spirit: the tree, the season and presents together." },
+    { "combo": "🎅🍪🥛", "meaning": "Cookies and milk left out for Santa on Christmas Eve." },
+    { "combo": "🎅🦌", "meaning": "Santa and his reindeer, the sleigh ride on Christmas Eve." }
   ],
   "confusedWith": [
-    {
-      "slug": "mrs-claus",
-      "difference": "🤶 is Mrs. Claus, Santa's wife, in a red outfit with a white fur trim. It carries the same holiday meaning and suits messages from or about women, or family pairs with 🎅."
-    },
-    {
-      "slug": "mx-claus",
-      "difference": "🧑‍🎄 is a gender-neutral Claus figure added later. The meaning is identical; people choose it when they want a Santa-style figure without specifying gender."
-    },
-    {
-      "slug": "christmas-tree",
-      "difference": "🎄 stands for the season, decorating and Christmas at home. 🎅 focuses on gifts, Santa's visit and childhood magic."
-    }
+    { "slug": "mrs-claus", "difference": "🤶 is Mrs. Claus, Santa's wife, in a red outfit with a white fur trim. It carries the same holiday meaning and suits messages from or about women, or family pairs with 🎅." },
+    { "slug": "mx-claus", "difference": "🧑‍🎄 is a gender-neutral Claus figure added later. The meaning is identical; people choose it when they want a Santa-style figure without specifying gender." },
+    { "slug": "christmas-tree", "difference": "🎄 stands for the season, decorating and Christmas at home. 🎅 focuses on gifts, Santa's visit and childhood magic." }
   ],
   "avoid": [
-    "Do not joke that Santa is not real in group chats where children might read the messages.",
+    "In family group chats where children read along, keep “Santa isn’t real” jokes out of the thread.",
     "Avoid 🎅 for strictly religious Christmas messages about the Nativity, where ✝️, ⭐ or 🙏 fits better."
   ],
   "design": "Santa's face and shoulders: a white beard, rosy cheeks, and a red hat with white fur trim and a pompom. Designs are broadly alike, with some showing a hint of red coat and others only the head. The emoji supports skin-tone modifiers, so Santa can be shown with any of the five tones.",
   "faqs": [
-    {
-      "q": "Is Santa Claus the same as Saint Nicholas?",
-      "a": "Santa grew out of Saint Nicholas, a fourth-century bishop known for secret generosity. Dutch Sinterklaas customs reached America, and 19th-century poems and illustrations reshaped him into today's Santa. Many Christians still honor the saint on December 6."
-    },
-    {
-      "q": "What does 🎅 mean from a guy or a girl?",
-      "a": "Usually just holiday cheer or gift talk. A line like \"have you been naughty or nice? 🎅\" can be lightly flirty, but in most chats it is friendly fun with no romantic meaning."
-    },
-    {
-      "q": "How can I tell 🎅, 🤶 and 🧑‍🎄 apart?",
-      "a": "🎅 is Santa Claus, 🤶 is Mrs. Claus, and 🧑‍🎄 is a gender-neutral Claus. All three carry the same Christmas gift-giving meaning; pick whichever fits the person you have in mind."
-    },
-    {
-      "q": "Can I change Santa's skin tone?",
-      "a": "Yes. 🎅 supports the five skin-tone modifiers, so you can send a Santa that matches your family or the person you are writing about, on any platform that supports skin tones."
-    },
-    {
-      "q": "When was the Santa Claus emoji added?",
-      "a": "🎅 was part of the original Unicode emoji set, version 0.6, in 2010. Mrs. Claus followed later, and the gender-neutral Mx Claus was added after that."
-    }
+    { "q": "Is Santa Claus the same as Saint Nicholas?", "a": "Santa grew out of Saint Nicholas, a fourth-century bishop known for secret generosity. Dutch Sinterklaas customs reached America, and 19th-century poems and illustrations reshaped him into today's Santa. Many Christians still honor the saint on December 6." },
+    { "q": "Why do people post 🎅 in July?", "a": "“Christmas in July” is a summer promotion and party theme in the United States, and retailers use 🎅 to advertise midyear sales. In Australia and New Zealand, where December falls in summer, some people hold a winter-style Christmas dinner in July, and Santa appears in those posts too." },
+    { "q": "How can I tell 🎅, 🤶 and 🧑‍🎄 apart?", "a": "🎅 is Santa Claus, 🤶 is Mrs. Claus, and 🧑‍🎄 is a gender-neutral Claus. All three carry the same Christmas gift-giving meaning; pick whichever fits the person you have in mind." },
+    { "q": "Can I change Santa's skin tone?", "a": "Yes. 🎅 supports the five skin-tone modifiers, so you can send a Santa that matches your family or the person you are writing about, on any platform that supports skin tones." },
+    { "q": "When was the Santa Claus emoji added?", "a": "🎅 was part of the original Unicode emoji set, version 0.6, in 2010. Mrs. Claus followed later, and the gender-neutral Mx Claus was added after that." }
   ],
-  "related": [
-    "christmas-tree",
-    "mrs-claus",
-    "wrapped-gift",
-    "deer",
-    "snowman-without-snow",
-    "bell"
-  ]
+  "related": ["christmas-tree", "mrs-claus", "wrapped-gift", "deer", "snowman-without-snow", "bell"]
 }

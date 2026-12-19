@@ -3,7 +3,7 @@ title: "How to Type Emojis on Any Device: Shortcuts and Pickers"
 description: "The fastest way to type emojis on Windows, Mac, iPhone, Android, Chromebook and Linux, with keyboard shortcuts, search tips, skin tones and fixes."
 excerpt: "Every built-in emoji shortcut and picker, by device: Windows, Mac, iPhone, Android, Chromebook and Linux, plus tricks that work in any app."
 pubDate: 2026-11-18
-updatedDate: 2026-11-24
+updatedDate: 2026-12-19
 category: "How-to"
 heroEmoji: "⌨️"
 keyTakeaways:
@@ -34,8 +34,6 @@ keywords:
 
 Every current operating system has a built-in emoji picker, and each one opens with a shortcut: **Windows key + period** on Windows, **Control + Command + Space** or the **Globe key** on a Mac, the **smiley key** on iPhone and Android keyboards, and **Search + Shift + Space** on a Chromebook. Once the picker is open, type a word such as "fire" to search rather than scrolling.
 
-The rest of this guide gives the exact steps for each device, the search and skin-tone tricks that save the most time, and the methods that work when no picker is available.
-
 ## Quick reference: emoji shortcuts by device
 
 | Device | Open the picker | Search | Skin tone |
@@ -49,7 +47,7 @@ The rest of this guide gives the exact steps for each device, the search and ski
 | Linux (GNOME) | Control + . or Control + ; in most apps | Just start typing | Right-click or long-press the emoji |
 | Linux (KDE Plasma) | Meta (Super) + . | Just start typing | Varies by version |
 
-Details and exceptions for each are below.
+Mac and Chromebook each have a dedicated guide on this site, so this page spends most of its space on Windows, phones and Linux.
 
 ## Windows 10 and Windows 11
 
@@ -64,31 +62,20 @@ On Windows 11 the panel has tabs along the top for emoji, GIFs, kaomoji (text fa
 
 For skin tones, open the people category and use the tone selector shown there. Your choice applies to the emojis that support tones until you change it.
 
+A few more Windows shortcuts are worth knowing:
+
+- **Windows key + V** opens clipboard history once it is turned on. On Windows 11 it shares a panel with the emoji picker, so you can jump between a recently copied emoji string and the emoji tab without closing anything.
+- **Recently used.** The first tab of the panel keeps the emojis you picked most recently, which is often faster than searching for the same three emojis every day.
+- **Keyboard only.** Tab and the arrow keys move between categories and emojis, so you can insert an emoji without touching the mouse.
+
+Windows 10 and Windows 11 draw emojis differently. Windows 11 uses Microsoft's newer Fluent-style artwork and receives new emojis through Windows 11 updates. Windows 10 kept an older set and reached the end of regular support in October 2025, so recent emojis may appear as boxes there even though you can still paste them.
+
 Things to know on Windows:
 
 - **Flags show as letters.** Microsoft's emoji font does not include country flags, so a flag such as the [United States flag](/emojis/flag-united-states/) appears as the two letters "US" in many Windows apps. The character is still correct and displays as a flag for recipients on other platforms. Some browsers and apps ship their own emoji font and do show flags. Our guide to [flag emojis](/blog/flag-emojis-explained/) explains why.
-- **Touch keyboard.** On a tablet or touchscreen, the on-screen keyboard has its own emoji button. You can add the touch keyboard icon to the taskbar from taskbar settings.
+- **Touch keyboard.** On a tablet or touchscreen, the on-screen keyboard has its own emoji button. On Windows 11 you can show the touch keyboard icon on the taskbar from **Settings > Personalization > Taskbar**; on Windows 10, right-click the taskbar and choose to show the touch keyboard button.
 - **Older apps.** A few legacy programs do not draw color emoji and show a black-and-white outline or a box instead. The character is still there.
 - **Alt + X in Word.** In Microsoft Word, type an emoji's hexadecimal code point, for example `1F525`, and press Alt + X to convert it into the [fire emoji](/emojis/fire/). This works in Word and a few other Microsoft editors, not system-wide.
-
-## Mac
-
-Press **Control + Command + Space** in any text field. A compact picker appears at the cursor.
-
-1. Press Control + Command + Space.
-2. Type a word to search. "Heart" lists every heart, "flag" lists flags.
-3. Press Return to insert the highlighted emoji, or click one.
-
-On Macs with a **Globe key** (marked 🌐, usually sharing the Fn key), pressing it once opens the same picker. If it does something else on your Mac, such as switching input languages or starting dictation, open **System Settings > Keyboard** and change the "Press 🌐 key to" option to **Show Emoji & Symbols**. Almost every app also has **Edit > Emoji & Symbols** in the menu bar.
-
-Useful extras:
-
-- **Skin tones.** Click and hold a hand or person emoji to choose a tone. macOS remembers it for that emoji.
-- **Full Character Viewer.** Click the small icon at the top corner of the picker to expand it into the Character Viewer, a larger window with every emoji, symbol, arrow and pictograph, a favorites list, and the Unicode name of whatever you select.
-- **Text replacements.** In **System Settings > Keyboard > Text Replacements**, you can make a shortcut such as `:shrug:` expand to any emoji or string. Replacements sync to your iPhone and iPad through iCloud.
-- **Touch Bar models.** MacBook Pros with a Touch Bar show an emoji button there in apps like Messages.
-
-Exact layout of the picker has changed across macOS versions, so yours may look slightly different, but the shortcut has stayed the same for years. For favorites, text replacements by app and fixes when the Globe key misbehaves, see the full guide on [how to get emojis on a Mac](/blog/how-to-get-emojis-on-mac/).
 
 ## iPhone and iPad
 
@@ -130,20 +117,28 @@ Touch and hold any emoji with a small triangle in the corner to choose a skin to
 2. Tap the **smiley icon** in the toolbar above the keys. If the toolbar is hidden, look for the smiley on the key beside the space bar, or turn the toolbar on in **Settings > General management > Samsung Keyboard settings**.
 3. Tap the magnifier to search.
 
-Touch and hold for skin tones, as on Gboard. Other keyboards such as Microsoft SwiftKey follow the same pattern: a smiley key near the space bar, and a search field inside the panel.
+Touch and hold for skin tones, as on Gboard.
+
+### Shortcuts that expand into emojis on Android
+
+Both main keyboards let you save a short code that turns into an emoji or a string of them, the Android equivalent of iPhone Text Replacement:
+
+- **Gboard:** open **Gboard settings > Dictionary > Personal dictionary**, choose your language, tap the plus sign, paste the emoji as the word and type a shortcut such as `shrug`. The emoji then appears as a suggestion when you type the shortcut.
+- **Samsung Keyboard:** open **Samsung Keyboard settings > Smart typing > Text shortcuts** and add a shortcut and its expansion.
+
+The exact menu names change between keyboard versions, so if a path does not match, search the keyboard's settings for "dictionary" or "shortcuts".
+
+### Other Android keyboards
+
+Other keyboards such as Microsoft SwiftKey follow the same pattern: a smiley key near the space bar, and a search field inside the panel.
 
 One Android-specific caveat: which emojis are available depends on your Android version and the phone maker's updates. If the newest emojis are missing from your keyboard, a system update is usually what adds them. Our article on [why emojis show as boxes](/blog/why-emojis-show-as-boxes/) covers the receiving side of the same problem.
 
-## Chromebook
+## Mac and Chromebook in brief
 
-On current ChromeOS versions there are two routes:
+**Mac.** Press **Control + Command + Space** in any text field, or the **Globe key** (🌐) on newer Mac keyboards, then type a word and press Return. **Edit > Emoji & Symbols** opens the same picker from the menu bar. Setting the Globe key, the full Character Viewer, favorites, text replacements and fixes are all in [how to get emojis on a Mac](/blog/how-to-get-emojis-on-mac/).
 
-- **Keyboard:** press **Search + Shift + Space**. On newer Chromebooks the Search key is labeled as the Launcher key; it is the same key, where Caps Lock sits on other laptops.
-- **Mouse:** right-click (or two-finger tap) inside a text field and choose **Emoji**.
-
-The picker has a search field at the top and tabs for emoji, symbols and kaomoji; newer versions add GIFs. Emojis that support skin tones show a small indicator; click and hold or open the variant menu to pick one. In tablet mode, the on-screen keyboard has its own smiley button.
-
-Some recent models, including many Chromebook Plus laptops, have a Quick Insert key that can also bring up emojis, depending on the model. If the shortcut does nothing, check that your device is up to date in **Settings > About ChromeOS**, since the picker was added and redesigned across several releases. Our [Chromebook emoji guide](/blog/how-to-do-emojis-on-chromebook/) goes further, including school-managed devices and tablet mode.
+**Chromebook.** Press **Search + Shift + Space** (the Search key is labeled Launcher on newer keyboards), or right-click a text field and choose **Emoji**. Tablet mode, school-managed devices and what to check when the shortcut does nothing are covered in [how to do emojis on a Chromebook](/blog/how-to-do-emojis-on-chromebook/).
 
 ## Linux
 
@@ -154,7 +149,17 @@ Linux varies by desktop environment, but the mainstream ones all have something 
 - **KDE Plasma.** Press **Meta + period** (Meta is the Super or Windows key) to open the Emoji Selector, which copies your choice to the clipboard or inserts it depending on version.
 - **Any desktop: code point entry.** In GTK apps and many terminals, press **Control + Shift + U**, type the hexadecimal code point (for example `1f44d`), and press Enter or Space.
 
-If emojis appear as empty boxes or monochrome outlines, the system is missing a color emoji font. Installing the Noto Color Emoji package from your distribution's repositories normally fixes it.
+The GNOME shortcut belongs to the GTK text field, so it works in apps such as Text Editor, Files and Settings but may do nothing in browsers and Electron-based apps, which draw their own text fields. In those, copy from the Characters app or a web page instead.
+
+| Linux desktop | Picker | How to search |
+|---|---|---|
+| GNOME (GTK apps) | Control + . or Control + ;, or right-click > Insert Emoji | Type straight away |
+| GNOME (any app) | Characters app | Search box, then copy |
+| IBus input method | Shortcut set in IBus preferences, Emoji tab | Type a name, then Space |
+| KDE Plasma | Meta + . | Type straight away |
+| Most GTK apps and terminals | Control + Shift + U, then the code point | Not searchable; you need the code |
+
+If emojis appear as empty boxes or monochrome outlines, the system is missing a color emoji font. Installing the Noto Color Emoji package from your distribution's repositories normally fixes it; on Debian and Ubuntu it is called `fonts-noto-color-emoji`. Restart the app afterward so it picks up the new font.
 
 ## Methods that work inside apps
 
@@ -167,13 +172,13 @@ When you are in a browser or a chat app, the app's own tools are sometimes quick
 
 ## When the emoji will not type or looks wrong
 
-- **The shortcut does nothing.** Make sure the cursor is in a text field. On Windows, check that another program has not claimed the shortcut. On a Mac, check the Globe key setting described above.
+- **The shortcut does nothing.** Make sure the cursor is in a text field. On Windows, check that another program has not claimed the shortcut. On a Mac, check the Globe key setting in System Settings > Keyboard.
 - **You see a box, a question mark or two separate emojis.** The app or device does not support that emoji yet. Combined emojis such as family groups and professions are built from several characters and fall apart on older systems.
 - **The emoji looks different after sending.** That is normal. Apple, Google, Samsung and Microsoft each draw their own versions; see [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 - **A form rejects it.** Some websites, usernames and older databases do not accept emoji at all. No keyboard trick gets around that.
 - **A screen reader user is in the conversation.** Each emoji is read aloud by name, so a row of ten is tedious. Our [accessibility guide](/blog/emoji-accessibility-screen-readers/) has practical limits.
 
-## A setup worth five minutes
+## Five minutes of setup that pays off
 
 If you use emojis daily, these small changes pay off on every device:
 

@@ -23,28 +23,67 @@
       "body": "Comment sections use it for cringe: awkward interviews, failed proposals, celebrity gaffes, and posts that aged badly. It is a mild alternative to piling on, expressing discomfort more than mockery. People caption their own embarrassing stories and nervous announcements with it as well."
     },
     {
-      "label": "From a crush",
-      "body": "It rarely means anything romantic. They may be nervous about something they just said, apologizing for a late reply, or cringing at their own joke. If it follows your message, they might have found it awkward. A relaxed response that takes the pressure off is usually the best move."
+      "label": "When asking a favor",
+      "body": "Tacking 😬 onto a request signals that the sender knows it is a big ask. “Any chance you could cover my shift Saturday 😬” or “can I borrow your car again 😬” admits the awkwardness up front and softens the pressure. It works as a built-in apology, and a reply that says yes or no kindly lets the tension go."
     }
   ],
   "examples": [
-    { "text": "I think I just liked a photo from 2017 😬", "meaning": "Embarrassed about an accidental social media slip." },
-    { "text": "Your landlord found out about the cat? 😬", "meaning": "Sympathetic “yikes” at a friend's trouble." },
-    { "text": "Results come out in an hour 😬", "meaning": "Nervous while waiting for something important." },
-    { "text": "So about the vase you lent me 😬", "meaning": "Preparing the recipient for bad news the sender is responsible for." },
-    { "text": "He brought up his ex three times at dinner 😬", "meaning": "Cringing at an awkward situation." },
-    { "text": "Just realized the meeting was yesterday 😬", "meaning": "Noticing a mistake too late to fix it." }
+    {
+      "text": "I think I just liked a photo from 2017 😬",
+      "meaning": "Embarrassed about an accidental social media slip."
+    },
+    {
+      "text": "Your landlord found out about the cat? 😬",
+      "meaning": "Sympathetic “yikes” at a friend's trouble."
+    },
+    {
+      "text": "Results come out in an hour 😬",
+      "meaning": "Nervous while waiting for something important."
+    },
+    {
+      "text": "So about the vase you lent me 😬",
+      "meaning": "Preparing the recipient for bad news the sender is responsible for."
+    },
+    {
+      "text": "He brought up his ex three times at dinner 😬",
+      "meaning": "Cringing at an awkward situation."
+    },
+    {
+      "text": "Just realized the meeting was yesterday 😬",
+      "meaning": "Noticing a mistake too late to fix it."
+    }
   ],
   "combos": [
-    { "combo": "😬😅", "meaning": "Awkward and trying to laugh it off; a nervous apology." },
-    { "combo": "😬🤞", "meaning": "Anxiously hoping something turns out fine." },
-    { "combo": "😬👀", "meaning": "Watching an uncomfortable scene unfold and feeling the tension." },
-    { "combo": "😬🫣", "meaning": "Peak cringe; almost too awkward to keep looking." }
+    {
+      "combo": "😬😅",
+      "meaning": "Awkward and trying to laugh it off; a nervous apology."
+    },
+    {
+      "combo": "😬🤞",
+      "meaning": "Anxiously hoping something turns out fine."
+    },
+    {
+      "combo": "😬👀",
+      "meaning": "Watching an uncomfortable scene unfold and feeling the tension."
+    },
+    {
+      "combo": "😬🫣",
+      "meaning": "Peak cringe; almost too awkward to keep looking."
+    }
   ],
   "confusedWith": [
-    { "slug": "beaming-face-with-smiling-eyes", "difference": "😁 shows teeth in a broad grin with smiling, curved eyes and means real happiness. 😬 shows clenched teeth with round, uneasy eyes and means tension. They were easy to confuse on older designs, so look at the eyes, not the teeth." },
-    { "slug": "grinning-face-with-sweat", "difference": "😅 laughs with a drop of sweat and means relief or sheepishness after a close call. 😬 is still in the uncomfortable moment. 😅 says “phew, that was close”; 😬 says “uh-oh, this is happening.”" },
-    { "slug": "face-with-peeking-eye", "difference": "🫣 hides behind a hand and peeks, adding shyness or dread to the cringe. 😬 has nothing to hide behind and faces the awkwardness directly. Use 🫣 when you cannot bear to look and 😬 when you are gritting your teeth through it." }
+    {
+      "slug": "beaming-face-with-smiling-eyes",
+      "difference": "😁 shows teeth in a broad grin with smiling, curved eyes and means real happiness. 😬 shows clenched teeth with round, uneasy eyes and means tension. They were easy to confuse on older designs, so look at the eyes, not the teeth."
+    },
+    {
+      "slug": "grinning-face-with-sweat",
+      "difference": "😅 laughs with a drop of sweat and means relief or sheepishness after a close call. 😬 is still in the uncomfortable moment. 😅 says “phew, that was close”; 😬 says “uh-oh, this is happening.”"
+    },
+    {
+      "slug": "face-with-peeking-eye",
+      "difference": "🫣 hides behind a hand and peeks, adding shyness or dread to the cringe. 😬 has nothing to hide behind and faces the awkwardness directly. Use 🫣 when you cannot bear to look and 😬 when you are gritting your teeth through it."
+    }
   ],
   "avoid": [
     "Do not use it as a smile; many people will read tension or disapproval where you meant cheer.",
@@ -53,11 +92,34 @@
   ],
   "design": "A yellow face with round, wide-open eyes and a rectangular mouth showing two rows of clenched teeth. There is no curve to the mouth, which separates it from grinning faces. Today's vendor designs agree closely. The earlier resemblance between this emoji and Apple's old beaming face has been resolved by redesigns that made the smile clearly a smile.",
   "faqs": [
-    { "q": "Is 😬 a smile?", "a": "No. It is a grimace, showing clenched teeth from discomfort, nerves or embarrassment. People sometimes send it as a grin because of the visible teeth, but most recipients will read it as “yikes” or “awkward.”" },
-    { "q": "What does 😬 mean from a girl or a guy?", "a": "That something feels awkward or nerve-racking to them. It might be about their own message, a situation they are describing, or occasionally your last text. It is not flirtatious and not hostile; it just flags discomfort." },
-    { "q": "😬 vs 😁: what is the difference?", "a": "😁 is joy, with eyes curved in a smile. 😬 is tension, with eyes wide and round. Both show teeth, which caused a lot of confusion on older phones where the two drawings looked more alike than they do now." },
-    { "q": "Does 😬 mean someone is angry?", "a": "Not usually. Clenched teeth can suggest anger in real life, but the emoji's wide eyes make it read as nervous or awkward. For anger, people use 😠, 😤 or 😡." },
-    { "q": "How do I reply to 😬?", "a": "If they are apologizing or nervous, reassure them: “no worries” or “you'll be great.” If they are reacting to your story, they are sympathizing, so carry on. If it follows something you said, consider whether it landed awkwardly and lighten the tone." }
+    {
+      "q": "Is 😬 a smile?",
+      "a": "No. It is a grimace, showing clenched teeth from discomfort, nerves or embarrassment. People sometimes send it as a grin because of the visible teeth, but most recipients will read it as “yikes” or “awkward.”"
+    },
+    {
+      "q": "What does 😬 mean after a test score or a bill?",
+      "a": "It means the number is worse than they hoped and they are bracing for your reaction. “Got my electric bill 😬” or “64 on the midterm 😬” is a wince, not a request for advice. Commiserating, or a quick “oof, sorry,” usually fits better than offering solutions."
+    },
+    {
+      "q": "😬 vs 😁: what is the difference?",
+      "a": "😁 is joy, with eyes curved in a smile. 😬 is tension, with eyes wide and round. Both show teeth, which caused a lot of confusion on older phones where the two drawings looked more alike than they do now."
+    },
+    {
+      "q": "Does 😬 mean someone is angry?",
+      "a": "Not usually. Clenched teeth can suggest anger in real life, but the emoji's wide eyes make it read as nervous or awkward. For anger, people use 😠, 😤 or 😡."
+    },
+    {
+      "q": "How do I reply to 😬?",
+      "a": "If they are apologizing or nervous, reassure them: “no worries” or “you'll be great.” If they are reacting to your story, they are sympathizing, so carry on. If it follows something you said, consider whether it landed awkwardly and lighten the tone."
+    }
   ],
-  "related": ["grinning-face-with-sweat", "face-with-peeking-eye", "beaming-face-with-smiling-eyes", "flushed-face", "anxious-face-with-sweat", "downcast-face-with-sweat"]
+  "related": [
+    "grinning-face-with-sweat",
+    "face-with-peeking-eye",
+    "beaming-face-with-smiling-eyes",
+    "flushed-face",
+    "anxious-face-with-sweat",
+    "downcast-face-with-sweat"
+  ],
+  "updated": "2026-12-19"
 }

@@ -1,5 +1,6 @@
 {
   "slug": "waving-hand",
+  "updated": "2026-12-19",
   "title": "Waving Hand Emoji 👋 Meaning: Hello, Goodbye or Dismissal",
   "description": "👋 means hi or bye, and it can be friendly or a pointed “goodbye, we're done.” What the waving hand emoji means in texts, at work and on apps like WeChat.",
   "summary": "The 👋 waving hand emoji means hello or goodbye. It opens conversations, greets new people in a group, and signs off at the end of a chat. With a dry tone it becomes a dismissive “bye,” a way of waving someone or something off for good.",
@@ -28,23 +29,62 @@
     }
   ],
   "examples": [
-    { "text": "Hey 👋 are you free this weekend?", "meaning": "A friendly greeting leading into a question." },
-    { "text": "Hi everyone 👋 I'm Sam, just joined the design team", "meaning": "Introducing oneself to a new group." },
-    { "text": "Gotta run, talk tomorrow 👋", "meaning": "A casual goodbye." },
-    { "text": "If that's how you feel, bye 👋", "meaning": "A dismissive farewell that ends an argument." },
-    { "text": "Hello?? 👋 Did you see my message?", "meaning": "Waving for attention after being ignored." },
-    { "text": "👋 2020, won't miss you", "meaning": "Waving off something the sender is glad to leave behind." }
+    {
+      "text": "Hey 👋 are you free this weekend?",
+      "meaning": "A friendly greeting leading into a question."
+    },
+    {
+      "text": "Hi everyone 👋 I'm Sam, just joined the design team",
+      "meaning": "Introducing oneself to a new group."
+    },
+    {
+      "text": "Gotta run, talk tomorrow 👋",
+      "meaning": "A casual goodbye."
+    },
+    {
+      "text": "If that's how you feel, bye 👋",
+      "meaning": "A dismissive farewell that ends an argument."
+    },
+    {
+      "text": "Hello?? 👋 Did you see my message?",
+      "meaning": "Waving for attention after being ignored."
+    },
+    {
+      "text": "👋 2020, won't miss you",
+      "meaning": "Waving off something the sender is glad to leave behind."
+    }
   ],
   "combos": [
-    { "combo": "👋😊", "meaning": "A warm, clearly friendly hello." },
-    { "combo": "👋😘", "meaning": "An affectionate goodbye." },
-    { "combo": "✌️👋", "meaning": "Peace out; leaving with finality or flair." },
-    { "combo": "👋😢", "meaning": "A sad farewell, such as someone moving away or a show ending." }
+    {
+      "combo": "👋😊",
+      "meaning": "A warm, clearly friendly hello."
+    },
+    {
+      "combo": "👋😘",
+      "meaning": "An affectionate goodbye."
+    },
+    {
+      "combo": "✌️👋",
+      "meaning": "Peace out; leaving with finality or flair."
+    },
+    {
+      "combo": "👋😢",
+      "meaning": "A sad farewell, such as someone moving away or a show ending."
+    }
   ],
   "confusedWith": [
-    { "slug": "raised-hand", "difference": "✋ is a still, upright palm meaning stop, wait, a high five or a raised hand in class. 👋 is tilted with motion lines and means hello or goodbye. The stillness or movement is the whole difference." },
-    { "slug": "raised-back-of-hand", "difference": "🤚 shows the back of a raised hand with no motion. It gets used for raising a hand to volunteer or showing off a ring, but not for greeting. 👋 is the only hand that actually waves." },
-    { "slug": "hand-with-fingers-splayed", "difference": "🖐️ is an open hand with fingers spread wide, used for the number five, a high five or “stop.” It has no motion marks. 👋 is angled and animated, specifically a greeting or farewell." }
+    {
+      "slug": "raised-hand",
+      "difference": "✋ is a still, upright palm meaning stop, wait, a high five or a raised hand in class. 👋 is tilted with motion lines and means hello or goodbye. The stillness or movement is the whole difference."
+    },
+    {
+      "slug": "raised-back-of-hand",
+      "difference": "🤚 shows the back of a raised hand with no motion. It gets used for raising a hand to volunteer or showing off a ring, but not for greeting. 👋 is the only hand that actually waves."
+    },
+    {
+      "slug": "hand-with-fingers-splayed",
+      "difference": "🖐️ is an open hand with fingers spread wide, used for the number five, a high five or “stop.” It has no motion marks. 👋 is angled and animated, specifically a greeting or farewell."
+    }
   ],
   "avoid": [
     "Do not send a lone 👋 after a tense exchange unless you mean to end the conversation coldly.",
@@ -53,11 +93,33 @@
   ],
   "design": "An open hand tilted to one side with small curved lines beside it to show side-to-side movement. Platforms vary in which way the hand leans and how the motion lines are drawn, but every major design is clearly a wave. The hand is yellow by default and supports skin tones.",
   "faqs": [
-    { "q": "Does 👋 mean hello or goodbye?", "a": "Both. The message around it decides: at the start of a chat it is hello, and at the end it is goodbye. Standing alone as a first message, it is nearly always a greeting." },
-    { "q": "What does 👋 mean from a guy or a girl?", "a": "Usually a simple, friendly hi. On dating apps or after a long gap, it shows they want to start a conversation. After an argument, it may be a curt “bye,” so consider what was said just before." },
-    { "q": "Is the waving emoji rude?", "a": "It can be when used as a dismissal, as in “bye 👋” after a disagreement. In greetings and normal sign-offs it is polite. In Chinese messaging culture it has a reputation as a cold way to end a chat." },
-    { "q": "What does 👋 mean on Snapchat or Instagram?", "a": "It is commonly a quick greeting to a new follower or friend, a way to say hi without writing a message. Some apps offer a dedicated wave button for this. Replying with a wave returns the hello." },
-    { "q": "Is 👋 okay to use in work messages?", "a": "Yes. It is one of the most accepted emojis in professional chat, especially for greetings, introductions and welcoming new colleagues. It keeps a message friendly without being too familiar." }
+    {
+      "q": "Does 👋 mean hello or goodbye?",
+      "a": "Both. The message around it decides: at the start of a chat it is hello, and at the end it is goodbye. Standing alone as a first message, it is nearly always a greeting."
+    },
+    {
+      "q": "What does 👋 mean when someone has not replied?",
+      "a": "A wave after silence, as in \"Hello?? 👋,\" is a nudge: the sender is checking whether you saw their message. It is usually light, but repeated waves suggest impatience. A friendly reply or a quick apology for the delay is the normal response."
+    },
+    {
+      "q": "Is the waving emoji rude?",
+      "a": "It can be when used as a dismissal, as in “bye 👋” after a disagreement. In greetings and normal sign-offs it is polite. In Chinese messaging culture it has a reputation as a cold way to end a chat."
+    },
+    {
+      "q": "Is 👋 a high five?",
+      "a": "No. 👋 is a wave, drawn with motion lines to show the hand moving side to side. A high five is usually shown with ✋ or, by a common misreading, 🙏, which is officially folded hands. If you want to congratulate someone, ✋ or 🙌 is clearer than a wave."
+    },
+    {
+      "q": "Is 👋 okay to use in work messages?",
+      "a": "Yes. It is one of the most accepted emojis in professional chat, especially for greetings, introductions and welcoming new colleagues. It keeps a message friendly without being too familiar."
+    }
   ],
-  "related": ["raised-hand", "raised-back-of-hand", "hand-with-fingers-splayed", "victory-hand", "smiling-face-with-smiling-eyes", "saluting-face"]
+  "related": [
+    "raised-hand",
+    "raised-back-of-hand",
+    "hand-with-fingers-splayed",
+    "victory-hand",
+    "smiling-face-with-smiling-eyes",
+    "saluting-face"
+  ]
 }

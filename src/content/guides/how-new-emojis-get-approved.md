@@ -3,6 +3,7 @@ title: "How New Emojis Get Approved: The Unicode Process Explained"
 description: "How new emojis get approved: who decides, how to submit a proposal to the Unicode Consortium, what gets rejected, and why approval to phone takes about two years."
 excerpt: "Anyone can propose an emoji, but the Unicode Consortium decides. Here is how a proposal moves from a PDF to your keyboard, and why most fail."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Culture"
 heroEmoji: "🗳️"
 keyTakeaways:
@@ -100,13 +101,13 @@ The dates shift a little each year, but the shape is consistent.
 | Stage | Roughly when | What happens |
 |---|---|---|
 | Submission window | April to July, year 1 | Proposals are submitted using Unicode's form |
-| Review | Rest of year 1 | The working group evaluates, requests revisions, declines most |
-| Candidate list | During year 2 | A shortlist is published as draft candidates; details can still change |
-| Final approval | September, year 3 | Code points and names are fixed in a Unicode and Emoji release |
+| Review | Rest of year 1 into year 2 | The working group evaluates, requests revisions, declines most |
+| Candidate list | Year 2, before September | A shortlist is published as draft candidates; details can still change |
+| Final approval | September, year 2 | Code points and names are fixed in a Unicode and Emoji release |
 | Vendor design | Before and after approval | Each platform draws its artwork, often starting from the draft list |
-| On your phone | Late year 3 to mid year 4 | Shipped in operating system and app updates |
+| On your phone | Late year 2 through year 3 | Shipped in operating system and app updates |
 
-For a concrete case, the emoji approved in September 2025, including distorted face and fight cloud, came out of proposals submitted about two years earlier and reached most phones between late 2025 and 2026. That release is covered in [new emojis in 2026](/blog/new-emojis-2026/).
+Added up, that is about two years from submission to a phone in most people's hands. For a concrete case, most of the Emoji 18.0 proposals, such as the pickle and the lighthouse, carry 2025 document numbers (L2/25-...); the release was approved in September 2026, and the emojis are expected on phones during 2027. That release is covered in our [Emoji 18.0 report](/blog/emoji-18-0-new-emojis/), and the previous batch in [new emojis in 2026](/blog/new-emojis-2026/).
 
 ### Why the last step is slow
 
@@ -114,7 +115,7 @@ Approval is a line in a data file. Getting the emoji to you requires:
 
 1. **Artwork** in the vendor's house style, in every skin tone and gender variant where applicable.
 2. **Font and keyboard updates**, including search keywords in dozens of languages. Those names and keywords come from CLDR, Unicode's locale data project.
-3. **A software release.** Emoji fonts ship with the operating system on most devices, so they wait for a scheduled update. Apple has typically added each year's emoji in a spring point release. Android phones depend on the manufacturer, so a Pixel and a Samsung phone can get the same emoji months apart.
+3. **A software release.** Emoji fonts ship with the operating system on most devices, so they wait for a scheduled update, and each vendor runs its own calendar. The platform-by-platform schedule is in [iPhone vs Android emojis](/blog/iphone-vs-android-emojis/).
 
 Until both sender and receiver have updated, a new emoji may arrive as an empty box. That gap is explained in [why emojis show as boxes](/blog/why-emojis-show-as-boxes/).
 
@@ -166,4 +167,4 @@ If you are serious about submitting, work through this list first. Most rejected
 6. **Read the current guidelines on the [Unicode emoji pages](https://home.unicode.org/emoji/)** and note the submission window dates and any categories that are closed for the year.
 7. **Plan for two years.** Even a successful proposal will not appear on phones soon, and you may be asked for revisions along the way.
 
-One last rule of thumb: the committee is choosing vocabulary, not illustrations. The proposals that succeed describe something people need to say, and then show the picture that says it.
+Keep in mind that the committee is choosing vocabulary, not illustrations. The proposals that succeed describe something people need to say, and then show the picture that says it.

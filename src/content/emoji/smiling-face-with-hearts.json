@@ -6,7 +6,7 @@
   "meaning": [
     "Where heart eyes look outward at something desirable, 🥰 looks inward. The face is not staring at anything; it is basking. That is why the emoji fits the feeling of being cared for: a partner brings soup when you are sick, a friend remembers your big day, your mother sends a photo of the dog. “This made me so happy 🥰” describes a glow, not a crush.",
     "It also expresses affection directed at someone else, in a gentle register. “Miss you 🥰” and “you two are adorable 🥰” are tender without being intense. Because the tone is soft and wholesome, it works across relationships. People send it to grandparents and best friends as comfortably as to a spouse, which is not true of every heart-covered face.",
-    "Since arriving in 2018 it has become one of the most-used affectionate emojis, largely because it filled a gap. Before it, the choices were romantic or comparatively mild. 🥰 landed between them: clearly loving, not necessarily romantic. It is now a routine reply to compliments, baby announcements, engagement photos, and thoughtful messages of any kind.",
+    "Since arriving in 2018 it has become a go-to affectionate emoji, largely because it filled a gap. Before it, the choices were romantic or comparatively mild. 🥰 landed between them: clearly loving, not necessarily romantic. It is now a routine reply to compliments, baby announcements, engagement photos, and thoughtful messages of any kind.",
     "There is a sarcastic use, though it is uncommon and usually obvious. “Love when my alarm doesn't go off 🥰” borrows the sweetness to underline annoyance. Among younger users this ironic contentment appears now and then alongside 🙂 and ✨. Without a plainly negative sentence attached, readers will take 🥰 as sincere."
   ],
   "contexts": [
@@ -28,36 +28,98 @@
     }
   ],
   "examples": [
-    { "text": "You remembered! Thank you 🥰", "meaning": "Touched that someone kept a detail in mind." },
-    { "text": "Home with my favorite people 🥰", "meaning": "Content and surrounded by love." },
-    { "text": "Good morning handsome 🥰", "meaning": "Affectionate greeting to a partner." },
-    { "text": "Look at her little paws 🥰", "meaning": "Overcome by how cute a pet is." },
-    { "text": "Aww you're the best 🥰", "meaning": "Warm thanks to a friend." },
-    { "text": "Another Monday, my favorite 🥰", "meaning": "Sarcastic sweetness about something unwelcome." }
+    {
+      "text": "You remembered! Thank you 🥰",
+      "meaning": "Touched that someone kept a detail in mind."
+    },
+    {
+      "text": "Home with my favorite people 🥰",
+      "meaning": "Content and surrounded by love."
+    },
+    {
+      "text": "Good morning handsome 🥰",
+      "meaning": "Affectionate greeting to a partner."
+    },
+    {
+      "text": "Look at her little paws 🥰",
+      "meaning": "Overcome by how cute a pet is."
+    },
+    {
+      "text": "Aww you're the best 🥰",
+      "meaning": "Warm thanks to a friend."
+    },
+    {
+      "text": "Another Monday, my favorite 🥰",
+      "meaning": "Sarcastic sweetness about something unwelcome."
+    }
   ],
   "combos": [
-    { "combo": "🥰❤️", "meaning": "Straightforward love, usually for a partner or close family." },
-    { "combo": "🥰🥹", "meaning": "So touched they might tear up." },
-    { "combo": "🥰🫶", "meaning": "Love and appreciation, common between friends." },
-    { "combo": "🥰😘", "meaning": "Affection plus a kiss; a loving sign-off." }
+    {
+      "combo": "🥰❤️",
+      "meaning": "Straightforward love, usually for a partner or close family."
+    },
+    {
+      "combo": "🥰🥹",
+      "meaning": "So touched they might tear up."
+    },
+    {
+      "combo": "🥰🫶",
+      "meaning": "Love and appreciation, common between friends."
+    },
+    {
+      "combo": "🥰😘",
+      "meaning": "Affection plus a kiss; a loving sign-off."
+    }
   ],
   "confusedWith": [
-    { "slug": "smiling-face-with-heart-eyes", "difference": "😍 has hearts for eyes and expresses attraction or strong desire for a person or thing: “I want that.” 🥰 has hearts around a blushing face and expresses feeling loved or tender. 😍 admires; 🥰 glows." },
-    { "slug": "smiling-face-with-smiling-eyes", "difference": "😊 is the same blushing smile with no hearts. It conveys warmth and gratitude without claiming love. Use 😊 with acquaintances and colleagues, and 🥰 where affection is welcome." },
-    { "slug": "face-blowing-a-kiss", "difference": "😘 is an action: sending a kiss as thanks, goodbye, or flirtation. 🥰 is a state: feeling adored. They often appear together, but 😘 is more outgoing and can be more flirtatious." }
+    {
+      "slug": "smiling-face-with-heart-eyes",
+      "difference": "😍 has hearts for eyes and expresses attraction or strong desire for a person or thing: “I want that.” 🥰 has hearts around a blushing face and expresses feeling loved or tender. 😍 admires; 🥰 glows."
+    },
+    {
+      "slug": "smiling-face-with-smiling-eyes",
+      "difference": "😊 is the same blushing smile with no hearts. It conveys warmth and gratitude without claiming love. Use 😊 with acquaintances and colleagues, and 🥰 where affection is welcome."
+    },
+    {
+      "slug": "face-blowing-a-kiss",
+      "difference": "😘 is an action: sending a kiss as thanks, goodbye, or flirtation. 🥰 is a state: feeling adored. They often appear together, but 😘 is more outgoing and can be more flirtatious."
+    }
   ],
   "avoid": [
     "Don't send it to professional contacts or people you have just met, where hearts imply more closeness than exists.",
     "Avoid it if you are trying to keep things platonic with someone who may be hoping for more.",
     "Skip sarcastic use with people who do not know your humor, as they will likely read it as sincere."
   ],
-  "design": "A yellow face with closed, smiling eyes, rosy cheeks, and a soft smile, with small red or pink hearts floating around the head. Most platforms, including Apple and Google, show three hearts. Their placement and size vary a little, and some designs tilt them. The face underneath is essentially 😊.",
+  "design": "A yellow face with closed, smiling eyes, rosy cheeks, and a soft smile, with small red or pink hearts floating around the head. Most designs show three small hearts. Their placement and size vary a little, and some designs tilt them. The face underneath is essentially 😊.",
   "faqs": [
-    { "q": "What is the difference between 🥰 and 😍?", "a": "😍 is about what you see: you find someone or something gorgeous. 🥰 is about how you feel: loved, happy, affectionate. 😍 suits a stunning photo or a dream car. 🥰 suits a sweet message or time with someone you love." },
-    { "q": "Does 🥰 mean someone is in love with me?", "a": "Not necessarily. It shows affection, which can be romantic or platonic. People send it to friends and relatives all the time. Look at whether they use it with everyone and at what else they say." },
-    { "q": "What does 🥰 mean from a guy?", "a": "Men tend to use it more selectively than women, so from a guy it often signals real fondness, especially toward someone he is dating or interested in. It can still be simple appreciation between friends or family." },
-    { "q": "What does 🥰 mean from a girl?", "a": "Frequently friendliness and appreciation, since many women use it widely with friends. In a one-on-one chat with flirtatious undertones, it suggests she feels warmly toward you. Her general emoji style is the best guide." },
-    { "q": "When was 🥰 added?", "a": "It became part of the emoji set in 2018 with Emoji 11.0. It rose quickly to become one of the most popular faces for expressing affection." }
+    {
+      "q": "What is the difference between 🥰 and 😍?",
+      "a": "😍 is about what you see: you find someone or something gorgeous. 🥰 is about how you feel: loved, happy, affectionate. 😍 suits a stunning photo or a dream car. 🥰 suits a sweet message or time with someone you love."
+    },
+    {
+      "q": "Does 🥰 mean someone is in love with me?",
+      "a": "Not necessarily. It shows affection, which can be romantic or platonic. People send it to friends and relatives all the time. Look at whether they use it with everyone and at what else they say."
+    },
+    {
+      "q": "What does 🥰 mean from a guy or a girl?",
+      "a": "The meaning is the same from anyone: warmth and feeling cared for. In a one-on-one chat with flirty undertones it suggests real fondness. Some people scatter it among friends and family, so compare it with how they text others; a 🥰 you rarely see them use carries more weight."
+    },
+    {
+      "q": "What does 🥰 mean from a parent or grandparent?",
+      "a": "Pure affection. Parents and grandparents often send 🥰 on photos of kids, pets and family events, meaning “this makes my heart happy.” There is no romantic undertone in that setting, and on a baby picture or a graduation photo it is a warm, wholehearted reply."
+    },
+    {
+      "q": "When was 🥰 added?",
+      "a": "It became part of the emoji set in 2018 with Emoji 11.0. It caught on quickly as the face for feeling loved rather than starstruck."
+    }
   ],
-  "related": ["smiling-face-with-heart-eyes", "face-blowing-a-kiss", "smiling-face-with-smiling-eyes", "face-holding-back-tears", "red-heart", "heart-hands"]
+  "related": [
+    "smiling-face-with-heart-eyes",
+    "face-blowing-a-kiss",
+    "smiling-face-with-smiling-eyes",
+    "face-holding-back-tears",
+    "red-heart",
+    "heart-hands"
+  ],
+  "updated": "2026-12-19"
 }

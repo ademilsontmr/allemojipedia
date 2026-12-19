@@ -1,5 +1,6 @@
 {
   "slug": "heart-hands",
+  "updated": "2026-12-19",
   "title": "Heart Hands Emoji 🫶 Meaning: Love, Thanks and Support",
   "description": "The 🫶 heart hands emoji means love, gratitude or support, the way fans shape a heart at a concert. See how it differs from ❤️ and when it reads as platonic.",
   "summary": "🫶 shows two hands curved together into a heart shape. It means love, appreciation or support, and it leans warm and friendly rather than romantic. People send it to say “thank you,” “love you guys,” or “I’m here for you,” copying the hand gesture fans and performers flash at concerts.",
@@ -16,11 +17,11 @@
     },
     {
       "label": "On TikTok and Instagram",
-      "body": "Creators use 🫶 to thank their audience and to mark wholesome content, and commenters use it to show support without writing a full reply. It appears constantly in fan spaces, especially for music artists, where the hand heart is already part of concert culture. A row of 🫶 under a vulnerable post is the comment-section version of a group hug."
+      "body": "Creators use 🫶 to thank their audience and to mark wholesome content, from milestone posts to “thank you for 10k” videos. Commenters use it to show support without writing a full reply. A row of 🫶 under a vulnerable post, such as a recovery update or a coming-out video, is the comment-section version of a group hug."
     },
     {
-      "label": "From a crush",
-      "body": "A 🫶 from someone you like is a good sign but not a confession. It shows warmth and comfort with you, and people often choose it precisely because it is safer than a red heart. Look at the pattern: if they send it to everyone, it is friendliness; if it shows up alongside late-night replies and inside jokes, it may be more."
+      "label": "In fandom",
+      "body": "The hand heart was a concert gesture before it was an emoji. Artists, especially K-pop idols, make heart shapes to the crowd, and fans answer with 🫶 in replies, fan-cam captions and livestream chats. Fan accounts use it to thank organizers of cup-sleeve events or birthday projects, and to tell an artist they are proud of a new release. In these spaces it means devotion and gratitude rather than romance."
     },
     {
       "label": "At work",
@@ -28,23 +29,62 @@
     }
   ],
   "examples": [
-    { "text": "Thank you for driving me to the airport at 5am 🫶", "meaning": "Sincere gratitude toward a friend who went out of their way." },
-    { "text": "Happy birthday to my favorite person 🫶", "meaning": "Affectionate, and could be platonic or romantic depending on the relationship." },
-    { "text": "Thinking about you today 🫶", "meaning": "Offering quiet support to someone going through a difficult time." },
-    { "text": "50k!! I love you guys 🫶🫶", "meaning": "A creator thanking followers for helping them reach a milestone." },
-    { "text": "You didn’t have to do that 🫶", "meaning": "Touched by an unexpected kind gesture and saying so warmly." },
-    { "text": "Proud of you always 🫶✨", "meaning": "Encouragement after an achievement, with a little extra sparkle." }
+    {
+      "text": "Thank you for driving me to the airport at 5am 🫶",
+      "meaning": "Sincere gratitude toward a friend who went out of their way."
+    },
+    {
+      "text": "Happy birthday to my favorite person 🫶",
+      "meaning": "Affectionate, and could be platonic or romantic depending on the relationship."
+    },
+    {
+      "text": "Thinking about you today 🫶",
+      "meaning": "Offering quiet support to someone going through a difficult time."
+    },
+    {
+      "text": "50k!! I love you guys 🫶🫶",
+      "meaning": "A creator thanking followers for helping them reach a milestone."
+    },
+    {
+      "text": "You didn’t have to do that 🫶",
+      "meaning": "Touched by an unexpected kind gesture and saying so warmly."
+    },
+    {
+      "text": "Proud of you always 🫶✨",
+      "meaning": "Encouragement after an achievement, with a little extra sparkle."
+    }
   ],
   "combos": [
-    { "combo": "🫶✨", "meaning": "Warm appreciation with a glow, common in captions and thank-you posts." },
-    { "combo": "🥹🫶", "meaning": "Being moved almost to tears by something kind or wholesome." },
-    { "combo": "🫶🏻🫶🏽🫶🏿", "meaning": "Love and solidarity across skin tones, often used for unity or community messages." },
-    { "combo": "🫶🤍", "meaning": "Gentle, sincere affection, frequently used for sympathy or support." }
+    {
+      "combo": "🫶✨",
+      "meaning": "Warm appreciation with a glow, common in captions and thank-you posts."
+    },
+    {
+      "combo": "🥹🫶",
+      "meaning": "Being moved almost to tears by something kind or wholesome."
+    },
+    {
+      "combo": "🫶🏻🫶🏽🫶🏿",
+      "meaning": "Love and solidarity across skin tones, often used for unity or community messages."
+    },
+    {
+      "combo": "🫶🤍",
+      "meaning": "Gentle, sincere affection, frequently used for sympathy or support."
+    }
   ],
   "confusedWith": [
-    { "slug": "red-heart", "difference": "❤️ is the direct symbol of love and often reads as romantic. 🫶 is a gesture someone makes toward you, so it feels more like thanks, support or friendly affection than a statement of being in love." },
-    { "slug": "hand-with-index-finger-and-thumb-crossed", "difference": "🫰 is the small Korean finger heart made with one hand, and it doubles as a money or snapping gesture. 🫶 uses both hands to form a full heart and has no money meaning at all." },
-    { "slug": "palms-up-together", "difference": "🤲 shows two open palms side by side, used for prayer, offering or asking. The fingers do not curve into a heart, and its tone is spiritual or pleading rather than affectionate." }
+    {
+      "slug": "red-heart",
+      "difference": "❤️ is the direct symbol of love and often reads as romantic. 🫶 is a gesture someone makes toward you, so it feels more like thanks, support or friendly affection than a statement of being in love."
+    },
+    {
+      "slug": "hand-with-index-finger-and-thumb-crossed",
+      "difference": "🫰 is the small Korean finger heart made with one hand, and it doubles as a money or snapping gesture. 🫶 uses both hands to form a full heart and has no money meaning at all."
+    },
+    {
+      "slug": "palms-up-together",
+      "difference": "🤲 shows two open palms side by side, used for prayer, offering or asking. The fingers do not curve into a heart, and its tone is spiritual or pleading rather than affectionate."
+    }
   ],
   "avoid": [
     "Skip it in formal emails, complaints or any message where warmth could be mistaken for unprofessional familiarity.",
@@ -53,11 +93,33 @@
   ],
   "design": "The glyph shows two hands with fingertips touching at the top and thumbs meeting at the bottom, leaving a heart-shaped gap in the middle. Platforms draw it in the default yellow with five skin tone options, and the pose is consistent everywhere; the main variation is how rounded the fingers look and whether a faint outline separates the two hands.",
   "faqs": [
-    { "q": "What does 🫶 mean from a girl?", "a": "Most often it means appreciation or friendly affection: she is thanking you, supporting you, or showing she enjoys talking to you. It is not automatically romantic. If she pairs it with flirty messages or sends it only to you, it may signal more interest than a casual 🫶 in a group chat." },
-    { "q": "What does 🫶 mean from a guy?", "a": "The same thing it means from anyone: warmth, thanks or support. Guys often use it with close friends and partners because it feels sincere without being heavy. On its own it does not confirm a crush, so read it together with how often and how personally he messages you." },
-    { "q": "Is 🫶 romantic or platonic?", "a": "It is platonic by default. People send it to friends, family, followers and coworkers far more than they use it as a declaration of love. It turns romantic only when the relationship or the surrounding words make it so, such as “miss you already 🫶” from someone you are dating." },
-    { "q": "When did the heart hands emoji come out?", "a": "Heart hands was approved in Emoji 14.0 in 2021 and reached most phones over the following year. It was added alongside other hand gestures in the same release, including the finger heart 🫰 and the hand pointing at the viewer 🫵." },
-    { "q": "Why can’t I see the 🫶 emoji?", "a": "Devices that have not been updated since before Emoji 14.0 cannot display it and show an empty box or question mark instead. Updating your operating system or app normally fixes it, and the person you are texting needs a recent version too in order to see it." }
+    {
+      "q": "How should I reply to 🫶?",
+      "a": "Match the warmth. If it thanks you for a favor, \"anytime\" or a 🫶 back is enough. If it answers your good news, a simple \"thank you\" works. Since it is rarely a romantic declaration, there is no need to treat it as one unless the rest of the conversation points that way."
+    },
+    {
+      "q": "What does 🫶 mean from a guy or girl?",
+      "a": "Most often appreciation or friendly affection: they are thanking you, supporting you, or showing they enjoy talking with you. It is not automatically romantic. If it comes with flirty messages or shows up only in your chat, it may signal more interest than a casual 🫶 in a group."
+    },
+    {
+      "q": "Is 🫶 romantic or platonic?",
+      "a": "It is platonic by default. People send it to friends, family, followers and coworkers far more than they use it as a declaration of love. It turns romantic only when the relationship or the surrounding words make it so, such as “miss you already 🫶” from someone you are dating."
+    },
+    {
+      "q": "When did the heart hands emoji come out?",
+      "a": "Heart hands was approved in Emoji 14.0 in 2021 and reached most phones over the following year. It was added alongside other hand gestures in the same release, including the finger heart 🫰 and the hand pointing at the viewer 🫵."
+    },
+    {
+      "q": "Why can’t I see the 🫶 emoji?",
+      "a": "Devices that have not been updated since before Emoji 14.0 cannot display it and show an empty box or question mark instead. Updating your operating system or app normally fixes it, and the person you are texting needs a recent version too in order to see it."
+    }
   ],
-  "related": ["red-heart", "smiling-face-with-open-hands", "face-holding-back-tears", "folded-hands", "sparkling-heart", "people-hugging"]
+  "related": [
+    "red-heart",
+    "smiling-face-with-open-hands",
+    "face-holding-back-tears",
+    "folded-hands",
+    "sparkling-heart",
+    "people-hugging"
+  ]
 }

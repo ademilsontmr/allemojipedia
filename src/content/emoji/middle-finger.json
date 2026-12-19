@@ -20,40 +20,102 @@
     },
     {
       "label": "At work",
-      "body": "Do not use it. Even as an obvious joke between friendly colleagues, it can be screenshotted, misread or reported, and written messages are often kept as records. Employers have disciplined staff over obscene emojis in workplace chat. If you need to vent about a project, choose words and a private channel."
+      "body": "Do not use it. Even as an obvious joke between friendly colleagues, it can be screenshotted, misread or reported, and written messages are often kept as records. Obscene emojis in workplace chat can lead to disciplinary action. If you need to vent about a project, choose words and a private channel."
     }
   ],
   "examples": [
-    { "text": "You told everyone about my karaoke video?? 🖕😂", "meaning": "A joking insult between friends; no real anger." },
-    { "text": "🖕 this traffic", "meaning": "Venting frustration at a situation." },
-    { "text": "Don't ever contact me again 🖕", "meaning": "Genuine anger and a final dismissal." },
-    { "text": "They said I'd never graduate. Guess what 🖕🎓", "meaning": "Defiance toward doubters." },
-    { "text": "Parking ticket for being 2 minutes late 🖕🖕", "meaning": "Strong annoyance, doubled for emphasis." },
-    { "text": "Love you too 🖕", "meaning": "Sarcastic affection in reply to teasing." }
+    {
+      "text": "You told everyone about my karaoke video?? 🖕😂",
+      "meaning": "A joking insult between friends; no real anger."
+    },
+    {
+      "text": "🖕 this traffic",
+      "meaning": "Venting frustration at a situation."
+    },
+    {
+      "text": "Don't ever contact me again 🖕",
+      "meaning": "Genuine anger and a final dismissal."
+    },
+    {
+      "text": "They said I'd never graduate. Guess what 🖕🎓",
+      "meaning": "Defiance toward doubters."
+    },
+    {
+      "text": "Parking ticket for being 2 minutes late 🖕🖕",
+      "meaning": "Strong annoyance, doubled for emphasis."
+    },
+    {
+      "text": "Love you too 🖕",
+      "meaning": "Sarcastic affection in reply to teasing."
+    }
   ],
   "combos": [
-    { "combo": "🖕😂", "meaning": "A playful insult; the laugh confirms it is a joke." },
-    { "combo": "🖕🖕", "meaning": "Double birds: emphatic contempt or frustration." },
-    { "combo": "🖕😡", "meaning": "Real fury; not to be mistaken for banter." },
-    { "combo": "🖕😘", "meaning": "A mocking kiss-off, mixing sweetness with insult." }
+    {
+      "combo": "🖕😂",
+      "meaning": "A playful insult; the laugh confirms it is a joke."
+    },
+    {
+      "combo": "🖕🖕",
+      "meaning": "Double birds: emphatic contempt or frustration."
+    },
+    {
+      "combo": "🖕😡",
+      "meaning": "Real fury; not to be mistaken for banter."
+    },
+    {
+      "combo": "🖕😘",
+      "meaning": "A mocking kiss-off, mixing sweetness with insult."
+    }
   ],
   "confusedWith": [
-    { "slug": "index-pointing-up", "difference": "☝️ raises the index finger with the palm forward to mean one, wait or look up. 🖕 raises the middle finger with the back of the hand outward. At tiny sizes they look alike, so check which one you have selected." },
-    { "slug": "backhand-index-pointing-up", "difference": "👆 also shows the back of the hand with a single finger raised, but it is the index finger, used to point at something above. Sending it by mistake for 🖕, or the reverse, is a classic typo." },
-    { "slug": "face-with-symbols-on-mouth", "difference": "🤬 shows a swearing face and conveys the sender's own rage. 🖕 directs an insult at a target. The face says “I'm furious,” and the finger says “and this is for you.”" }
+    {
+      "slug": "index-pointing-up",
+      "difference": "☝️ raises the index finger with the palm forward to mean one, wait or look up. 🖕 raises the middle finger with the back of the hand outward. At tiny sizes they look alike, so check which one you have selected."
+    },
+    {
+      "slug": "backhand-index-pointing-up",
+      "difference": "👆 also shows the back of the hand with a single finger raised, but it is the index finger, used to point at something above. Sending it by mistake for 🖕, or the reverse, is a classic typo."
+    },
+    {
+      "slug": "face-with-symbols-on-mouth",
+      "difference": "🤬 shows a swearing face and conveys the sender's own rage. 🖕 directs an insult at a target. The face says “I'm furious,” and the finger says “and this is for you.”"
+    }
   ],
   "avoid": [
     "Never use it in professional, school or customer-facing communication.",
     "Do not send it to anyone you are not certain will take it as a joke.",
     "Avoid posting it at specific people in public, where it can count as harassment under platform rules."
   ],
-  "design": "A fist with only the middle finger raised, shown with the back of the hand toward the viewer. Apple, Google, Samsung and Microsoft all draw it this way, with only minor differences in shading. It became available in 2015, defaults to yellow and supports skin tones.",
+  "design": "A fist with only the middle finger raised, shown with the back of the hand toward the viewer. Every major platform draws it this way, with only minor differences in shading. It became available in 2015, defaults to yellow and supports skin tones.",
   "faqs": [
-    { "q": "What does 🖕 mean in texting?", "a": "It is the middle finger, an obscene insult equivalent to swearing at someone. Depending on the relationship it shows real anger or mock offense. It is also used to express frustration with a situation." },
-    { "q": "Is it always offensive to send 🖕?", "a": "No. Close friends often exchange it as teasing, and people use it to vent about things such as bad weather. It is offensive when directed seriously at a person, and it is never appropriate in formal settings." },
-    { "q": "What does 🖕 mean from a girl or a guy?", "a": "If you were joking around, it is playful, a way of saying “shut up” with a grin. If you were arguing, they are angry and probably finished talking. Emojis around it, such as a laughing face, usually show which." },
-    { "q": "When was the middle finger emoji added?", "a": "It became part of the standard emoji set in 2015, several years after gestures such as the thumbs up. Phone makers added it to their keyboards afterward, and it now appears on all major platforms." },
-    { "q": "Can you get in trouble for using the 🖕 emoji?", "a": "Yes. It can violate workplace conduct policies, school rules and social media harassment guidelines. Emojis have also been cited as evidence in legal disputes, so sending it during a conflict can count against you." }
+    {
+      "q": "What does 🖕 mean in texting?",
+      "a": "It is the middle finger, an obscene insult equivalent to swearing at someone. Depending on the relationship it shows real anger or mock offense. It is also used to express frustration with a situation."
+    },
+    {
+      "q": "Is it always offensive to send 🖕?",
+      "a": "No. Close friends often exchange it as teasing, and people use it to vent about things such as bad weather. It is offensive when directed seriously at a person, and it is never appropriate in formal settings."
+    },
+    {
+      "q": "What does 🖕 mean in sports trash talk?",
+      "a": "Among fans it is aimed at rival teams, referees or a bad call: “🖕 to that ref.” It is the emoji version of the gesture stadium cameras sometimes catch. Between friends who support opposing teams it is usually banter, but posted at players or officials it can break platform rules on harassment."
+    },
+    {
+      "q": "When was the middle finger emoji added?",
+      "a": "It became part of the standard emoji set in 2015, several years after gestures such as the thumbs up. Phone makers added it to their keyboards afterward, and it now appears on all major platforms."
+    },
+    {
+      "q": "Can you get in trouble for using the 🖕 emoji?",
+      "a": "Yes. It can violate workplace conduct policies, school rules and social media harassment guidelines. Emojis have also been cited as evidence in legal disputes, so sending it during a conflict can count against you."
+    }
   ],
-  "related": ["face-with-symbols-on-mouth", "enraged-face", "angry-face", "index-pointing-up", "unamused-face", "smiling-face-with-horns"]
+  "related": [
+    "face-with-symbols-on-mouth",
+    "enraged-face",
+    "angry-face",
+    "index-pointing-up",
+    "unamused-face",
+    "smiling-face-with-horns"
+  ],
+  "updated": "2026-12-19"
 }

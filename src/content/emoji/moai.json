@@ -1,5 +1,6 @@
 {
   "slug": "moai",
+  "updated": "2026-12-19",
   "title": "Moai Emoji 🗿 Meaning: The Stone Face of Deadpan Humor",
   "description": "The 🗿 moai emoji is a stone head used as a deadpan, stone-faced reaction in memes. Learn what it means in texts, where the design comes from, and examples.",
   "summary": "The 🗿 moai emoji shows a carved stone head in the style of the statues on Easter Island. Online it is a reaction: a blank, unblinking stare that answers something absurd, awkward or cringe-inducing with total deadpan. It also stands for stoic, unbothered composure.",
@@ -10,29 +11,80 @@
     "The literal subject is real and significant. Moai are monumental figures carved by the Rapa Nui people of Easter Island centuries ago. The emoji itself came from Japan, where its name was “moyai,” and it is generally understood to have been inspired by the Moyai statue near Shibuya Station in Tokyo, a popular meeting spot. Travel posts about Chile and Polynesia use it without irony."
   ],
   "contexts": [
-    { "label": "In texting", "body": "Send it when a friend says something that deserves a long, flat stare. It can answer a bad joke, a questionable plan or an awkward message left on read. Because it has no clear emotion, it is also a handy non-answer when you do not want to commit to a reaction." },
-    { "label": "On TikTok and Instagram", "body": "Comment sections fill with 🗿 under clips of someone staying expressionless in a ridiculous situation. “Sigma” edits use it sincerely or as parody. It also appears beneath posts that are trying too hard, as a cold response that withholds the laugh the creator wanted." },
-    { "label": "In gaming", "body": "Discord servers and Twitch chats treat it as a staple emote. Players post it after a teammate's inexplicable move, after their own failure, or simply to keep a chain going. It signals dry amusement more than anger, and its overuse is itself part of the humor." },
-    { "label": "Around the world", "body": "For travelers and educators it retains its original sense: Rapa Nui, archaeology, Pacific heritage. In Japan the association with the Shibuya statue gives it a local, everyday flavor. People unfamiliar with meme culture often have no idea why teenagers keep sending them a rock." }
+    {
+      "label": "In texting",
+      "body": "Send it when a friend says something that deserves a long, flat stare. It can answer a bad joke, a questionable plan or an awkward message left on read. Because it has no clear emotion, it is also a handy non-answer when you do not want to commit to a reaction."
+    },
+    {
+      "label": "On TikTok and Instagram",
+      "body": "Comment sections fill with 🗿 under clips of someone staying expressionless in a ridiculous situation. “Sigma” edits use it sincerely or as parody. It also appears beneath posts that are trying too hard, as a cold response that withholds the laugh the creator wanted."
+    },
+    {
+      "label": "In gaming",
+      "body": "Discord servers and Twitch chats treat it as a staple emote. Players post it after a teammate's inexplicable move, after their own failure, or simply to keep a chain going. It signals dry amusement more than anger, and its overuse is itself part of the humor."
+    },
+    {
+      "label": "Around the world",
+      "body": "For travelers and educators it retains its original sense: Rapa Nui, archaeology, Pacific heritage. In Japan the association with the Shibuya statue gives it a local, everyday flavor. People unfamiliar with meme culture often have no idea why teenagers keep sending them a rock."
+    }
   ],
   "examples": [
-    { "text": "“I put ketchup on my pasta” 🗿", "meaning": "A silent, judgmental stare at a questionable confession." },
-    { "text": "Failed the test I didn't study for 🗿", "meaning": "Deadpan acceptance of a predictable outcome." },
-    { "text": "He got rejected and just said “ok” and went to the gym 🗿", "meaning": "Admiring, half-ironically, someone's stoic lack of reaction." },
-    { "text": "🗿🗿🗿", "meaning": "No words; the chat is collectively speechless." },
-    { "text": "Bro really said that with his whole chest 🗿", "meaning": "Flat disbelief at someone's confident but foolish statement." },
-    { "text": "Easter Island was unreal 🗿🌊", "meaning": "A literal travel reference to the statues." }
+    {
+      "text": "“I put ketchup on my pasta” 🗿",
+      "meaning": "A silent, judgmental stare at a questionable confession."
+    },
+    {
+      "text": "Failed the test I didn't study for 🗿",
+      "meaning": "Deadpan acceptance of a predictable outcome."
+    },
+    {
+      "text": "He got rejected and just said “ok” and went to the gym 🗿",
+      "meaning": "Admiring, half-ironically, someone's stoic lack of reaction."
+    },
+    {
+      "text": "🗿🗿🗿",
+      "meaning": "No words; the chat is collectively speechless."
+    },
+    {
+      "text": "Bro really said that with his whole chest 🗿",
+      "meaning": "Flat disbelief at someone's confident but foolish statement."
+    },
+    {
+      "text": "Easter Island was unreal 🗿🌊",
+      "meaning": "A literal travel reference to the statues."
+    }
   ],
   "combos": [
-    { "combo": "🗿🍷", "meaning": "Mock sophistication: an unbothered, classy deadpan." },
-    { "combo": "🗿👍", "meaning": "A flat, emotionless “sure” or “noted.”" },
-    { "combo": "💀🗿", "meaning": "Laughing internally while keeping a straight face." },
-    { "combo": "🗿🤝🗿", "meaning": "Two people sharing the same stoic reaction." }
+    {
+      "combo": "🗿🍷",
+      "meaning": "Mock sophistication: an unbothered, classy deadpan."
+    },
+    {
+      "combo": "🗿👍",
+      "meaning": "A flat, emotionless “sure” or “noted.”"
+    },
+    {
+      "combo": "💀🗿",
+      "meaning": "Laughing internally while keeping a straight face."
+    },
+    {
+      "combo": "🗿🤝🗿",
+      "meaning": "Two people sharing the same stoic reaction."
+    }
   ],
   "confusedWith": [
-    { "slug": "neutral-face", "difference": "The 😐 neutral face is a plain yellow smiley showing mild displeasure or indifference. 🗿 delivers the same blankness with more comic weight and a meme pedigree." },
-    { "slug": "rock", "difference": "The 🪨 rock is an ordinary boulder used for geology, strength or “dumb as a rock.” It has no face, so it lacks the stare that makes the moai a reaction." },
-    { "slug": "headstone", "difference": "The 🪦 headstone is a grave marker meaning RIP. Both are gray carved stones, but the headstone is about death and the moai about deadpan." }
+    {
+      "slug": "neutral-face",
+      "difference": "The 😐 neutral face is a plain yellow smiley showing mild displeasure or indifference. 🗿 delivers the same blankness with more comic weight and a meme pedigree."
+    },
+    {
+      "slug": "rock",
+      "difference": "The 🪨 rock is an ordinary boulder used for geology, strength or “dumb as a rock.” It has no face, so it lacks the stare that makes the moai a reaction."
+    },
+    {
+      "slug": "headstone",
+      "difference": "The 🪦 headstone is a grave marker meaning RIP. Both are gray carved stones, but the headstone is about death and the moai about deadpan."
+    }
   ],
   "avoid": [
     "Don't reply 🗿 to someone sharing a real problem; the blank stare comes across as cold.",
@@ -41,11 +93,33 @@
   ],
   "design": "Platforms draw a gray stone head and neck in profile or three-quarter view, with a prominent brow, elongated nose and thin, closed lips. Details vary: some versions follow the elongated proportions of Easter Island moai, while others have a more rounded shape closer to the Tokyo statue.",
   "faqs": [
-    { "q": "What does 🗿 mean in slang?", "a": "It is a deadpan reaction, similar to “bruh.” It responds to something awkward, absurd or cringe with a stone-faced stare. It can also praise someone for being stoic and unbothered." },
-    { "q": "Why is the moai emoji a meme?", "a": "Its rigid, expressionless face is funny as a reply, and ironic “sigma male” edits turned it into a mascot for emotionless toughness. Gaming and Discord communities spread it widely in the early 2020s." },
-    { "q": "What does 🗿 mean from a guy or girl?", "a": "They are giving you a blank look. It may mean “no comment,” “that was a bad joke” or dry amusement. It is rarely hostile and never romantic." },
-    { "q": "What is the 🗿 emoji actually a picture of?", "a": "A moai-style stone head. The real moai were carved on Rapa Nui (Easter Island). The emoji originated in Japan under the name “moyai” and is linked to a similar statue near Shibuya Station in Tokyo." },
-    { "q": "Is 🗿 rude?", "a": "Not exactly, but it is dismissive. It withholds a real response, which can frustrate someone who wanted engagement. Among friends who share the joke it is harmless." }
+    {
+      "q": "What does 🗿 mean in slang?",
+      "a": "It is a deadpan reaction, similar to “bruh.” It responds to something awkward, absurd or cringe with a stone-faced stare. It can also praise someone for being stoic and unbothered."
+    },
+    {
+      "q": "Why is the moai emoji a meme?",
+      "a": "Its rigid, expressionless face is funny as a reply, and ironic “sigma male” edits turned it into a mascot for emotionless toughness. Gaming and Discord communities spread it widely in the early 2020s."
+    },
+    {
+      "q": "Why is 🗿 called :moyai: on Discord and Slack?",
+      "a": "The shortcode keeps the Japanese spelling. The emoji came from Japanese phone sets, where it was named after the Moyai statue near Shibuya Station in Tokyo, a pun on \"moyai,\" a word for working together. Discord, Slack and GitHub all use :moyai:, which is why gamers often call it the moyai rather than the moai."
+    },
+    {
+      "q": "What is the 🗿 emoji actually a picture of?",
+      "a": "A moai-style stone head. The real moai were carved on Rapa Nui (Easter Island). The emoji originated in Japan under the name “moyai” and is linked to a similar statue near Shibuya Station in Tokyo."
+    },
+    {
+      "q": "Is 🗿 rude?",
+      "a": "Not exactly, but it is dismissive. It withholds a real response, which can frustrate someone who wanted engagement. Among friends who share the joke it is harmless."
+    }
   ],
-  "related": ["neutral-face", "rock", "skull", "expressionless-face", "face-without-mouth", "clown-face"]
+  "related": [
+    "neutral-face",
+    "rock",
+    "skull",
+    "expressionless-face",
+    "face-without-mouth",
+    "clown-face"
+  ]
 }

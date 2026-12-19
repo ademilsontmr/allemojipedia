@@ -1,5 +1,6 @@
 {
   "slug": "ghost",
+  "updated": "2026-12-19",
   "title": "Ghost Emoji 👻 Meaning: Boo, Ghosting and Snapchat",
   "description": "The 👻 ghost emoji is more goofy than scary. Learn how it is used for Halloween, playful 'boo' greetings, ghosting someone, and Snapchat usernames.",
   "summary": "The 👻 ghost emoji is a silly cartoon ghost used for Halloween, playful scares, and anything spooky in a fun way. It also refers to ghosting, meaning cutting off contact without explanation, and it is widely used to signal Snapchat, whose logo is a ghost. It almost never expresses real fear.",
@@ -9,10 +10,22 @@
     "There is also a brand association. Snapchat's logo is a white ghost on yellow, so 'add me 👻' followed by a username on a profile nearly always means Snapchat. This is one of the few cases where an emoji reliably stands for a specific app. Outside those uses, the ghost fills in for 'boo' as a pet name, for feeling pale or drained, and for general weird, playful energy."
   ],
   "contexts": [
-    { "label": "In texting", "body": "A lone 👻 often means 'boo, I'm here' or 'sorry I vanished.' Friends use it to restart a conversation that has gone cold without making it awkward. When the topic is dating, check the verb around it: ghost as something done to someone is about disappearing, not about Halloween." },
-    { "label": "On social media bios", "body": "In Instagram, TikTok, and dating app bios, 👻 next to a handle is an invitation to connect on Snapchat. Creators use it the same way in captions. People who want to list several accounts in one line rely on it because the ghost is recognized instantly and saves characters." },
-    { "label": "On Halloween", "body": "From late September through October the emoji turns literal: haunted houses, costume reveals, spooky playlists, and party invitations. It pairs with pumpkins, bats, and candy, and it signals the cute end of the holiday. Brands use it for seasonal promotions because it is festive without being gory." },
-    { "label": "From a crush", "body": "A flirty 'boo 👻' is a greeting, sometimes playing on 'boo' as a term of endearment. If someone you are seeing jokes about being a ghost, they may be acknowledging slow replies. A ghost sent after long silence is an attempt to reopen the door casually." }
+    {
+      "label": "In texting",
+      "body": "A lone 👻 often means 'boo, I'm here' or 'sorry I vanished.' Friends use it to restart a conversation that has gone cold without making it awkward. When the topic is dating, check the verb around it: ghost as something done to someone is about disappearing, not about Halloween."
+    },
+    {
+      "label": "On social media bios",
+      "body": "In Instagram, TikTok, and dating app bios, 👻 next to a handle is an invitation to connect on Snapchat. Creators use it the same way in captions. People who want to list several accounts in one line rely on it because the ghost is recognized instantly and saves characters."
+    },
+    {
+      "label": "On Halloween",
+      "body": "From late September through October the emoji turns literal: haunted houses, costume reveals, spooky playlists, and party invitations. It pairs with pumpkins, bats, and candy, and it signals the cute end of the holiday. Brands use it for seasonal promotions because it is festive without being gory."
+    },
+    {
+      "label": "After going quiet",
+      "body": "People send 👻 to joke about their own silence: “sorry, went full 👻 this week.” It owns up to slow replies without a long apology. A ghost from someone who vanished mid-conversation weeks ago is an attempt to reopen the door casually, and it is fair to decide for yourself whether you want to answer."
+    }
   ],
   "examples": [
     { "text": "Boo 👻 did you miss me?", "meaning": "A playful hello from someone who has been quiet for a while." },
@@ -37,10 +50,10 @@
     "Avoid joking with it about ghosting a person who is still waiting on an honest answer from you.",
     "Leave it out of work messages about missed deadlines, since making light of going silent rarely helps."
   ],
-  "design": "The emoji shows a white, sheet-like ghost with a rounded head, stubby raised arms, and a tapering tail in place of legs. Most platforms give it a silly expression with the tongue sticking out, and Apple's has one eye larger than the other, which adds to the goofy look. No major vendor draws it as menacing.",
+  "design": "The emoji shows a white, sheet-like ghost with a rounded head, stubby raised arms, and a tapering tail in place of legs. Most platforms give it a silly expression, often with the tongue sticking out, which keeps it goofy rather than scary. No major vendor draws it as menacing.",
   "faqs": [
     { "q": "What does 👻 mean on Snapchat?", "a": "The ghost is Snapchat's logo, so outside the app it works as a label for a Snapchat username. Inside the app it has no special function in friend lists. People simply use it in snaps and chats as they would anywhere else." },
-    { "q": "What does 👻 mean from a girl or a guy?", "a": "Usually playfulness. It can be a 'boo' greeting, a joke about being hard to reach, or seasonal fun. It is not romantic by default, though a ghost with a username means they want you to add them on Snapchat." },
+    { "q": "What does “boo 👻” mean?", "a": "It is a playful hello, often after a gap in contact, borrowing the ghost’s classic “boo!” scare. Because “boo” is also a term of endearment, a couple may use it as a flirty pun. From a friend you have not heard from in weeks, it usually means they are popping back in casually." },
     { "q": "Does the ghost emoji mean someone is ghosting me?", "a": "Only if the message says so. People rarely announce ghosting with an emoji; they just go quiet. When 👻 appears, the sender is more often joking about their own slow replies or telling a story about someone else." },
     { "q": "Is 👻 only for Halloween?", "a": "No. It peaks in October, but ghosting slang and Snapchat references keep it in use all year. It was added to Unicode in 2010 and has been a staple of casual texting ever since." }
   ],

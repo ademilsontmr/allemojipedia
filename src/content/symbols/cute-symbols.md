@@ -6,6 +6,7 @@ lead: "Cute symbols are small Unicode characters such as ♡, ✿, ✧ and ☾ t
 hero: "✿"
 keywords: ["cute symbols", "aesthetic symbols", "cute symbols copy and paste", "symbols for bio"]
 published: "2026-11-24"
+updated: "2026-12-19"
 sets:
   - id: "tiny-hearts"
     title: "Tiny hearts"
@@ -127,7 +128,7 @@ A few habits keep decorations friendly:
 
 The guide to [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/) explains how emojis and symbols are announced and how to write posts that work for everyone.
 
-## How to type cute symbols without copy and paste
+## Saving your favorite symbols as keyboard shortcuts
 
 Copying from this page is the fastest route, but if you use the same few symbols often, you can set them up on your own devices.
 
@@ -137,6 +138,6 @@ Copying from this page is the fastest route, but if you use the same few symbols
 
 **Windows.** Press the Windows key + period (.) to open the emoji panel, then switch to its symbols section, which includes many hearts, stars, arrows and punctuation marks.
 
-**Mac.** Press Control + Command + Space to open the Character Viewer. In the expanded view you can search by name, such as "heart" or "florette", and add favorites so they are one click away next time.
+**Mac.** Press Control + Command + Space to open the emoji picker, then expand it into the Character Viewer. In the expanded view you can search by name, such as "heart" or "florette", and add favorites so they are one click away next time.
 
 For emojis rather than text symbols, the guide on [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/) covers the shortcuts for each system. And if you need plain-looking symbols for work, such as checkmarks, math signs or currency, the [text symbols hub](/text-symbols/) collects them in one place, while the [emoji copy and paste page](/emoji-copy-and-paste/) has the full emoji set.

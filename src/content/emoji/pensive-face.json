@@ -15,8 +15,8 @@
       "body": "It softens bad news and apologies and reports a low mood honestly: “not a great day 😔.” When a friend sends it with real news, a caring reply is called for. When it trails a complaint about slow wifi or a sold-out snack, they are being dramatic for fun and a joke back is fine."
     },
     {
-      "label": "From a crush",
-      "body": "Often it means they miss you or are sad a plan fell through, as in “wish you were here 😔.” That is a sign of attachment. It can also follow a misunderstanding, showing they feel bad about it. A response that acknowledges the feeling, instead of skipping past it, goes over well."
+      "label": "In casual apologies",
+      "body": "Friends soften a small apology with 😔: “sorry I forgot to call you back 😔” or “ate the last slice, my bad 😔.” It shows real if lightweight remorse and invites an easy “no worries.” Repeated after every slip, or attached to a serious wrong, it starts to look like a way to dodge a fuller apology."
     },
     {
       "label": "On TikTok and Instagram",
@@ -28,23 +28,62 @@
     }
   ],
   "examples": [
-    { "text": "I'm sorry, I shouldn't have said that 😔", "meaning": "A sincere apology showing remorse." },
-    { "text": "Didn't make the team 😔", "meaning": "Quiet disappointment about a setback." },
-    { "text": "Last day of vacation 😔", "meaning": "Mild sadness that something good is ending." },
-    { "text": "The ice cream machine was broken again 😔✊", "meaning": "Ironic; treating a tiny letdown as a shared hardship." },
-    { "text": "Miss you already 😔", "meaning": "Feeling the absence of someone they care about." },
-    { "text": "I really thought you'd remember 😔", "meaning": "Hurt and let down by another person." }
+    {
+      "text": "I'm sorry, I shouldn't have said that 😔",
+      "meaning": "A sincere apology showing remorse."
+    },
+    {
+      "text": "Didn't make the team 😔",
+      "meaning": "Quiet disappointment about a setback."
+    },
+    {
+      "text": "Last day of vacation 😔",
+      "meaning": "Mild sadness that something good is ending."
+    },
+    {
+      "text": "The ice cream machine was broken again 😔✊",
+      "meaning": "Ironic; treating a tiny letdown as a shared hardship."
+    },
+    {
+      "text": "Miss you already 😔",
+      "meaning": "Feeling the absence of someone they care about."
+    },
+    {
+      "text": "I really thought you'd remember 😔",
+      "meaning": "Hurt and let down by another person."
+    }
   ],
   "combos": [
-    { "combo": "😔✊", "meaning": "Mock-solemn solidarity over a trivial struggle; a long-running internet joke." },
-    { "combo": "😔💔", "meaning": "Heartache or deep disappointment in a relationship." },
-    { "combo": "😔🙏", "meaning": "A humble apology or a hope that things improve." },
-    { "combo": "😔👉👈", "meaning": "Shy, sad pleading; nervously asking for something or admitting a feeling." }
+    {
+      "combo": "😔✊",
+      "meaning": "Mock-solemn solidarity over a trivial struggle; a long-running internet joke."
+    },
+    {
+      "combo": "😔💔",
+      "meaning": "Heartache or deep disappointment in a relationship."
+    },
+    {
+      "combo": "😔🙏",
+      "meaning": "A humble apology or a hope that things improve."
+    },
+    {
+      "combo": "😔👉👈",
+      "meaning": "Shy, sad pleading; nervously asking for something or admitting a feeling."
+    }
   ],
   "confusedWith": [
-    { "slug": "relieved-face", "difference": "😌 has the same closed, sloping eyes but smiles, and it means calm or content. 😔 frowns. They are among the most frequently mixed-up pairs, and one wrong tap changes “I'm sad” into “I'm at peace.”" },
-    { "slug": "disappointed-face", "difference": "😞 looks very similar and is slightly heavier, with a deeper frown and a more dejected air, as after a failure. 😔 is softer and more reflective. In everyday use the two overlap almost completely." },
-    { "slug": "crying-face", "difference": "😢 sheds a tear and signals more acute hurt or sympathy. 😔 holds the sadness in. Use the tear when something really stings and the pensive face when you are subdued or regretful." }
+    {
+      "slug": "relieved-face",
+      "difference": "😌 has the same closed, sloping eyes but smiles, and it means calm or content. 😔 frowns. They are among the most frequently mixed-up pairs, and one wrong tap changes “I'm sad” into “I'm at peace.”"
+    },
+    {
+      "slug": "disappointed-face",
+      "difference": "😞 looks very similar and is slightly heavier, with a deeper frown and a more dejected air, as after a failure. 😔 is softer and more reflective. In everyday use the two overlap almost completely."
+    },
+    {
+      "slug": "crying-face",
+      "difference": "😢 sheds a tear and signals more acute hurt or sympathy. 😔 holds the sadness in. Use the tear when something really stings and the pensive face when you are subdued or regretful."
+    }
   ],
   "avoid": [
     "Do not use the ironic 😔 in reply to someone's real grief or bad news, where it can seem mocking.",
@@ -53,11 +92,34 @@
   ],
   "design": "A yellow face with closed eyes sloping downward, eyebrows tilted up toward the center in a sorrowful arch, and a small frown. Vendor designs match closely. It shares its eye shape with the relieved face, differing in the mouth, and it resembles the disappointed face so strongly that many people cannot tell them apart without seeing both together.",
   "faqs": [
-    { "q": "What does 😔 mean from a girl or a guy?", "a": "They feel sad, sorry or let down. If the message is about you being away or a plan cancelling, they miss you. If it follows a disagreement, they regret it or feel hurt. Respond to the feeling and ask if you are unsure." },
-    { "q": "Is 😔 used sarcastically?", "a": "Very often. People use it to exaggerate small disappointments, like a show being renewed late or a favorite snack selling out. Combined with ✊ it is almost always a joke. The seriousness of the topic tells you how to read it." },
-    { "q": "How do 😔 and 😞 differ?", "a": "They are near twins. 😔 is called pensive and feels a bit more thoughtful or remorseful; 😞 is called disappointed and feels more dejected. Most people use them interchangeably for general sadness." },
-    { "q": "How should I respond to 😔?", "a": "If the cause is real, acknowledge it: “I'm sorry, that's rough,” and offer to talk. If it is clearly a joke about something minor, play along. If someone sends it often without explanation, a gentle “you okay?” is appropriate." },
-    { "q": "Does 😔 mean depressed?", "a": "It means sad or low, which may or may not be serious. One 😔 about a bad day is ordinary. Repeated use alongside withdrawn or hopeless messages can be a sign someone is struggling and would benefit from a direct, caring check-in." }
+    {
+      "q": "What does 😔 mean when someone misses you?",
+      "a": "It is a soft way of saying they wish you were there. “Wish you could have come 😔” or “weekend without you 😔” shows attachment without sounding needy. A warm reply, or a plan to see each other soon, is the natural response, and it tells them the feeling landed."
+    },
+    {
+      "q": "Is 😔 used sarcastically?",
+      "a": "Very often. People use it to exaggerate small disappointments, like a show being renewed late or a favorite snack selling out. Combined with ✊ it is almost always a joke. The seriousness of the topic tells you how to read it."
+    },
+    {
+      "q": "How do 😔 and 😞 differ?",
+      "a": "They are near twins. 😔 is called pensive and feels a bit more thoughtful or remorseful; 😞 is called disappointed and feels more dejected. Most people use them interchangeably for general sadness."
+    },
+    {
+      "q": "How should I respond to 😔?",
+      "a": "If the cause is real, acknowledge it: “I'm sorry, that's rough,” and offer to talk. If it is clearly a joke about something minor, play along. If someone sends it often without explanation, a gentle “you okay?” is appropriate."
+    },
+    {
+      "q": "Does 😔 mean depressed?",
+      "a": "It means sad or low, which may or may not be serious. One 😔 about a bad day is ordinary. Repeated use alongside withdrawn or hopeless messages can be a sign someone is struggling and would benefit from a direct, caring check-in."
+    }
   ],
-  "related": ["disappointed-face", "relieved-face", "crying-face", "slightly-frowning-face", "broken-heart", "pleading-face"]
+  "related": [
+    "disappointed-face",
+    "relieved-face",
+    "crying-face",
+    "slightly-frowning-face",
+    "broken-heart",
+    "pleading-face"
+  ],
+  "updated": "2026-12-19"
 }

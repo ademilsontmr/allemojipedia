@@ -3,6 +3,7 @@ title: "Gen Z Emoji Slang Explained: Skull, Clown, Moai and More"
 description: "Gen Z emoji slang decoded: why 💀 and 😭 mean laughing, what 🤡, 🗿, 🧢 and 🥀 stand for, where the meme emojis came from, and how to use them without trying too hard."
 excerpt: "For Gen Z, the skull is a laugh, the smile is a threat and the moai is a blank stare. A plain-English decoder for emoji slang and the memes behind it."
 pubDate: 2026-11-19
+updatedDate: 2026-12-19
 category: "Culture"
 heroEmoji: "💀"
 keyTakeaways:
@@ -33,8 +34,6 @@ keywords:
 
 Gen Z, roughly people born from the late 1990s to the early 2010s, uses emojis less as pictures of feelings and more as punchlines. The skull means laughing, the crying face means laughing harder, the plain smile often means the opposite of a smile, and a stone statue means "no comment." If you read these emojis literally, most messages from a younger person will seem alarming or baffling.
 
-This guide decodes the main ones, explains where they came from, and is honest about which are still current and which have already faded.
-
 ## Why the meanings flipped
 
 Three habits explain almost all of it.
@@ -55,7 +54,7 @@ The biggest shift is how laughter gets expressed.
 - **☠️ Skull and crossbones.** Used the same way, sometimes for extra drama.
 - **😭 [Loudly crying face](/emojis/loudly-crying-face/).** Laughing to the point of tears, or overwhelmed by any feeling at all: "he waved at me 😭."
 - **😂 [Face with tears of joy](/emojis/face-with-tears-of-joy/).** Still used by people of every age, but many younger users consider it dated or reserve it for ironic use.
-- **😹 Cat with tears of joy.** Laughing at someone in a mocking, taunting way.
+- **😹 Cat with tears of joy.** Plain laughter for some people; others use it with a mocking, taunting edge, so read the words around it.
 - **🫵😂 Pointing and laughing.** The index pointing at the viewer plus a laugh means "laughing at you specifically."
 
 A typical exchange: one person sends a video of a failed backflip, and the reply is "the way he just laid there 💀😭." Nobody is dead and nobody is sad. For a full comparison of the laugh emojis across generations, see [laughing and crying emojis](/blog/laughing-and-crying-emojis/).
@@ -180,4 +179,4 @@ If you are outside the age group, or new to a particular online community, a few
 | 🫡 | On it, reluctantly | Military service |
 | 👀 | Interested, watching | Literally looking |
 
-The rule underneath all of it: for Gen Z, emojis are tone and comedy before they are pictures. Read the sentence for the content, read the emoji for the attitude, and if a symbol seems to make no sense, it is probably standing in for a slang word or a meme. For the general principles of reading tone in messages from any age group, see [what emojis mean in texting](/blog/emoji-meanings-in-texting/).
+When a symbol in a younger person's message seems to make no sense, it is usually standing in for a slang word or a meme rather than the object it shows. For reading tone in messages from any age group, see [what emojis mean in texting](/blog/emoji-meanings-in-texting/).

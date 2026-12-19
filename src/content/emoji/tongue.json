@@ -86,15 +86,15 @@
     "Avoid posting it under strangers’ photos, where it comes across as sexual harassment rather than a compliment.",
     "For food posts aimed at a general audience, pick 😋 or 🤤 if you want to avoid double meanings."
   ],
-  "design": "The glyph is a pink tongue extending downward, usually from a hint of an open mouth or lips at the top, with a center line running along it. Apple, Google, Samsung and Microsoft all follow this layout with small differences in color and how much of the mouth is shown. It has no skin tone options.",
+  "design": "The glyph is a pink tongue extending downward, usually from a hint of an open mouth or lips at the top, with a center line running along it. Major platforms follow this layout with small differences in color and how much of the mouth is shown. It has no skin tone options.",
   "faqs": [
     {
-      "q": "What does 👅 mean from a guy?",
-      "a": "In most cases it is sexual or strongly flirtatious: he is attracted to you or hinting at something physical. If you were talking about food or pets, take it literally. From a guy you do not know well, it is a bold message, not a neutral one."
+      "q": "What does 👅 mean from a guy or a girl?",
+      "a": "In most flirty exchanges it is sexual or strongly suggestive, whoever sends it. If you were talking about food, take it literally as “delicious.” Friends also use it as exaggerated praise when hyping each other's photos. From someone you barely know, it is a bold message, not a neutral one."
     },
     {
-      "q": "What does 👅 mean from a girl?",
-      "a": "It can be flirting, a suggestive joke, or a reaction to something delicious. Girls also send it to friends when hyping up their photos, where it is exaggerated praise rather than romantic interest. Topic and relationship tell you which reading applies."
+      "q": "Does 👅 have anything to do with the Rolling Stones?",
+      "a": "Only by resemblance. The band's famous lips-and-tongue logo predates emoji by decades and is not part of Unicode. Some fans use 👅 or 👄 as shorthand for the band in posts about concerts or records, but on its own the emoji has no connection to them."
     },
     {
       "q": "Is 👅 different from 😛?",
@@ -112,5 +112,6 @@
     "biting-lip",
     "sweat-droplets",
     "drooling-face"
-  ]
+  ],
+  "updated": "2026-12-19"
 }

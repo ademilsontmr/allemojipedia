@@ -4,6 +4,7 @@ description: "Allemojipedia adds an emoji meaning finder, kaomoji and text symbo
 dek: "Paste any emoji to see what it means, copy kaomoji and text symbols, and read 60 new emoji meaning pages, from the woman shrugging to the hamsa. Here is everything that went live this week."
 category: "Allemojipedia News"
 pubDate: 2026-11-24
+updatedDate: 2026-12-19
 hero: "🔎 🤷‍♀️ 🪬 🦀 🍣 🫧"
 keywords: ["allemojipedia new pages", "emoji meaning finder", "allemojipedia update"]
 related: ["emoji-18-0-new-emojis"]
@@ -15,7 +16,7 @@ This week Allemojipedia gained a tool that explains any emoji you paste into it,
 
 The new [emoji meaning finder](/what-does-this-emoji-mean/) answers the question people ask most: what does this emoji mean? Copy an emoji from a message, or the whole message, paste it in and press Find meaning. Every emoji in the text is picked out and explained once, in order: its official name, its category, the year it was added and, for the emojis that have a meaning page, a plain-English summary of how people actually use it, with a link to the full explanation.
 
-It recognizes skin-tone versions (👍🏽 is treated as 👍), flags and every one of the 1,923 emojis in the current standard. It runs in your browser; nothing you paste is sent to us.
+It recognizes skin-tone versions (👍🏽 is treated as 👍), flags and every emoji in the current Unicode standard, as listed in its official emoji data. It runs in your browser; nothing you paste is sent to us.
 
 ## Kaomoji and text symbols to copy
 
@@ -31,7 +32,7 @@ Each page explains where the symbols display reliably, how to type them without 
 
 ## 60 new emoji meaning pages
 
-Allemojipedia has always written fewer, deeper pages rather than one thin page for every emoji. This week 60 more emojis got that treatment, chosen because people search for them often. They include the [woman shrugging](/emojis/woman-shrugging/), the [anatomical heart](/emojis/anatomical-heart/), the [hamsa](/emojis/hamsa/), the [red envelope](/emojis/red-envelope/), the [green square](/emojis/green-square/) that fills Wordle grids, the crab, [sushi](/emojis/sushi/) and [bubbles](/emojis/bubbles/). There are now 532 emoji meaning pages, each covering how the emoji is used in texts and online, real example messages, combos, look-alikes and when not to send it. Every one is listed on [all emoji meanings](/emojis/).
+Allemojipedia has always written fewer, deeper pages rather than one thin page for every emoji. This week 60 more emojis got that treatment, chosen because people search for them often. They include the [woman shrugging](/emojis/woman-shrugging/), the [anatomical heart](/emojis/anatomical-heart/), the [hamsa](/emojis/hamsa/), the [red envelope](/emojis/red-envelope/), the [green square](/emojis/green-square/) that fills Wordle grids, the crab, [sushi](/emojis/sushi/) and [bubbles](/emojis/bubbles/). Each meaning page covers how the emoji is used in texts and online, real example messages, combos, look-alikes and when not to send it. The full, growing list is on [all emoji meanings](/emojis/).
 
 Every meaning page now also leads with a one-tap copy button, so the page you land on to learn what an emoji means is also the quickest place to copy it.
 

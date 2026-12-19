@@ -1,38 +1,90 @@
 {
   "slug": "sweat-droplets",
+  "updated": "2026-12-19",
   "title": "Sweat Droplets Emoji 💦 Meaning: Water, Workouts and Slang",
   "description": "The sweat droplets emoji 💦 shows splashing drops: sweat, water or hard effort, and it's widely used as sexual slang. Learn to tell the innocent uses apart.",
   "summary": "The 💦 sweat droplets emoji shows three flying drops of liquid. Literally it means sweat, water, splashing or rain, and it is common in workout and summer posts. It is also well-known sexual slang for bodily fluids and arousal, so context decides how it is read.",
   "meaning": [
-    "The emoji started as a comic-book effect. In manga, drops flying off a character show exertion or nervousness, and that is the meaning its name preserves. People still use it that way after a run, a hot commute or a stressful exam: “leg day 💦” and “this heat 💦” are straightforward. It also covers water generally, from pools and showers to car washes, watering plants and staying hydrated.",
+    "The emoji started as a comic-book effect. In manga, drops flying off a character show exertion or nervousness, and that is the meaning its name preserves. People still use it that way after a run, a hot commute or a stressful exam: “just survived spin class 💦” and “this heat 💦” are straightforward. It also covers water generally, from pools and showers to car washes, watering plants and staying hydrated.",
     "Its second meaning is sexual, and it is too common to ignore. The drops stand in for sexual fluids, including ejaculation and vaginal wetness, and for arousal in general. In that sense it is paired with 🍆, 🍑, 👅 or 😩, or sent in reply to an attractive photo to say the person is “thirsty” for them. Adult content creators and sexting conversations use it constantly.",
     "Because both meanings are active, the same emoji can be wholesome or explicit depending on what surrounds it. A gym selfie captioned “drenched 💦” is about sweat. The same droplets under someone's beach photo from a stranger are a come-on. Most people handle the ambiguity without trouble, but it is the reason some avoid 💦 in professional or family settings and choose 💧 or 😅 for innocent sweat.",
     "A milder slang use connects to “drip,” meaning stylish clothes or jewelry, though 💧 is more typical for that. It can also suggest drooling over food, or tears and spit in exaggerated crying or laughing. Platform moderation sometimes treats 💦 next to certain other emojis as a signal of sexual content."
   ],
   "contexts": [
-    { "label": "In fitness posts", "body": "Gyms, runners and cyclists use it as a badge of effort. Captions such as “earned it 💦” or “hot yoga 💦” are understood literally by everyone. It commonly appears with 💪 and 🔥. In this setting nobody blinks, and fitness brands use it freely in marketing." },
-    { "label": "In flirting and sexting", "body": "Between people who are sexually involved or flirting, it is explicit. It can describe arousal, refer to orgasm or express strong desire for the other person. As a comment on a photo it means the viewer finds the person extremely attractive. Sent unprompted to someone who has not invited it, it is crude and unwelcome." },
-    { "label": "In summer and water content", "body": "Water parks, sprinklers, rainstorms, boat days and reminders to drink water all use it for splash. With 🌊 or 🏊 the meaning is obvious. Parents posting about bath time or puddle-jumping use it innocently, though the emoji's reputation leads some to prefer the single droplet." },
-    { "label": "At work", "body": "It is best avoided in professional communication unless the context is unmistakably about water, weather or exercise, such as a plumbing business or a sports team. For “phew, that was close” or nervous sweat, 😅 does the same job without the risk of a double meaning." }
+    {
+      "label": "In fitness posts",
+      "body": "Gyms, runners and cyclists use it as a badge of effort. Captions such as “earned it 💦” or “hot yoga 💦” are understood literally by everyone. It commonly appears with 💪 and 🔥. In this setting nobody blinks, and fitness brands use it freely in marketing."
+    },
+    {
+      "label": "In flirting and sexting",
+      "body": "Between people who are sexually involved or flirting, it is explicit. It can describe arousal, refer to orgasm or express strong desire for the other person. As a comment on a photo it means the viewer finds the person extremely attractive. Sent unprompted to someone who has not invited it, it is crude and unwelcome."
+    },
+    {
+      "label": "In summer and water content",
+      "body": "Water parks, sprinklers, rainstorms, boat days and reminders to drink water all use it for splash. With 🌊 or 🏊 the meaning is obvious. Parents posting about bath time or puddle-jumping use it innocently, though the emoji's reputation leads some to prefer the single droplet."
+    },
+    {
+      "label": "At work",
+      "body": "It is best avoided in professional communication unless the context is unmistakably about water, weather or exercise, such as a plumbing business or a sports team. For “phew, that was close” or nervous sweat, 😅 does the same job without the risk of a double meaning."
+    }
   ],
   "examples": [
-    { "text": "10k done before 7am 💦", "meaning": "Sweating after a hard run; pride in the effort." },
-    { "text": "It's 104 degrees out here 💦", "meaning": "A complaint about extreme heat." },
-    { "text": "Pool day with the kids 💦☀️", "meaning": "Splashing and water fun, entirely literal." },
-    { "text": "That picture you sent 💦", "meaning": "Sexual attraction; the sender is turned on." },
-    { "text": "🍆💦", "meaning": "An explicit reference to ejaculation." },
-    { "text": "Don't forget to drink water today 💦", "meaning": "A friendly hydration reminder." }
+    {
+      "text": "10k done before 7am 💦",
+      "meaning": "Sweating after a hard run; pride in the effort."
+    },
+    {
+      "text": "It's 104 degrees out here 💦",
+      "meaning": "A complaint about extreme heat."
+    },
+    {
+      "text": "Pool day with the kids 💦☀️",
+      "meaning": "Splashing and water fun, entirely literal."
+    },
+    {
+      "text": "That picture you sent 💦",
+      "meaning": "Sexual attraction; the sender is turned on."
+    },
+    {
+      "text": "🍆💦",
+      "meaning": "An explicit reference to ejaculation."
+    },
+    {
+      "text": "Don't forget to drink water today 💦",
+      "meaning": "A friendly hydration reminder."
+    }
   ],
   "combos": [
-    { "combo": "🍆💦", "meaning": "Explicit sexual slang for ejaculation." },
-    { "combo": "💪💦", "meaning": "A tough workout and the sweat that came with it." },
-    { "combo": "😩💦", "meaning": "Exaggerated desire or thirst for someone, usually sexual." },
-    { "combo": "🚿💦", "meaning": "Taking a shower or getting soaked." }
+    {
+      "combo": "🍆💦",
+      "meaning": "Explicit sexual slang for ejaculation."
+    },
+    {
+      "combo": "💪💦",
+      "meaning": "A tough workout and the sweat that came with it."
+    },
+    {
+      "combo": "😩💦",
+      "meaning": "Exaggerated desire or thirst for someone, usually sexual."
+    },
+    {
+      "combo": "🚿💦",
+      "meaning": "Taking a shower or getting soaked."
+    }
   ],
   "confusedWith": [
-    { "slug": "droplet", "difference": "💧 is a single blue drop. It is the calmer, cleaner choice for water, tears, hydration and “drip,” and it has far less sexual baggage. 💦 shows several drops in motion, implying splash or spray." },
-    { "slug": "grinning-face-with-sweat", "difference": "😅 puts one sweat drop on a relieved, smiling face and means awkwardness, relief or a close call. 💦 has no face and is about liquid itself, whether effort, water or innuendo." },
-    { "slug": "dashing-away", "difference": "💨 is a puff of air for speed, wind or smoke. At small sizes the pale blue shapes can be mistaken for one another, but dashing away has no water in it at all." }
+    {
+      "slug": "droplet",
+      "difference": "💧 is a single blue drop. It is the calmer, cleaner choice for water, tears, hydration and “drip,” and it has far less sexual baggage. 💦 shows several drops in motion, implying splash or spray."
+    },
+    {
+      "slug": "grinning-face-with-sweat",
+      "difference": "😅 puts one sweat drop on a relieved, smiling face and means awkwardness, relief or a close call. 💦 has no face and is about liquid itself, whether effort, water or innuendo."
+    },
+    {
+      "slug": "dashing-away",
+      "difference": "💨 is a puff of air for speed, wind or smoke. At small sizes the pale blue shapes can be mistaken for one another, but dashing away has no water in it at all."
+    }
   ],
   "avoid": [
     "Do not send it in reply to someone's photo unless you intend a sexual compliment and know it is welcome.",
@@ -41,11 +93,33 @@
   ],
   "design": "Three light-blue droplets flying outward as if flicked or sprayed, usually angled to one side. Vendors differ in how the drops are arranged and how glossy they look, but all show water in motion. The design derives from the manga convention for sweat flying off a flustered or straining character, and it has been in the standard set since 2010.",
   "faqs": [
-    { "q": "What does 💦 mean sexually?", "a": "It represents sexual fluids and arousal. It can refer to ejaculation, to being wet, or to strong desire for someone. Combined with emojis like 🍆 or 🍑, or sent in response to a revealing photo, this is almost certainly the intended meaning." },
-    { "q": "Can 💦 be innocent?", "a": "Yes, and it often is. Sweat from exercise or heat, splashing water, rain and hydration are all normal uses. The surrounding words and who is sending it make the difference. A gym caption or a pool photo from a friend is not innuendo." },
-    { "q": "What does 💦 mean from a guy?", "a": "If he is commenting on how you look or the conversation is flirtatious, it expresses sexual attraction. If he is talking about the gym, the weather or a game he just played, it only means he is sweating." },
-    { "q": "What does 💦 mean from a girl?", "a": "The same split applies. In flirting it signals desire or arousal. In everyday talk about workouts, hot days or the beach it is literal. Among friends it is sometimes used jokingly to say a celebrity is attractive." },
-    { "q": "Is it okay to use 💦 on a business account?", "a": "For clearly water-related or fitness businesses, yes. Elsewhere it is risky, because many readers know the slang. The single droplet 💧 or a wave 🌊 usually conveys the same idea more safely." }
+    {
+      "q": "What does 💦 mean sexually?",
+      "a": "It represents sexual fluids and arousal. It can refer to ejaculation, to being wet, or to strong desire for someone. Combined with emojis like 🍆 or 🍑, or sent in response to a revealing photo, this is almost certainly the intended meaning."
+    },
+    {
+      "q": "Can 💦 be innocent?",
+      "a": "Yes, and it often is. Sweat from exercise or heat, splashing water, rain and hydration are all normal uses. The surrounding words and who is sending it make the difference. A gym caption or a pool photo from a friend is not innuendo."
+    },
+    {
+      "q": "What does 💦 mean from a guy or girl?",
+      "a": "The same split applies to everyone. If they are commenting on how you look or the conversation is flirtatious, it expresses sexual attraction or arousal. If they are talking about the gym, the weather or the beach, it only means sweat or water. Friends also use it jokingly to say a celebrity is attractive."
+    },
+    {
+      "q": "Why is 💦 called sweat droplets?",
+      "a": "Its official name comes from Japanese comics. In manga and anime, drops flying off a character show effort, heat or nervousness, and the original Japanese phone emoji carried that convention over. Many people now use it simply for splashing water, but the name still describes the manga sweat effect."
+    },
+    {
+      "q": "Is it okay to use 💦 on a business account?",
+      "a": "For clearly water-related or fitness businesses, yes. Elsewhere it is risky, because many readers know the slang. The single droplet 💧 or a wave 🌊 usually conveys the same idea more safely."
+    }
   ],
-  "related": ["droplet", "grinning-face-with-sweat", "hot-face", "eggplant", "peach", "water-wave"]
+  "related": [
+    "droplet",
+    "grinning-face-with-sweat",
+    "hot-face",
+    "eggplant",
+    "peach",
+    "water-wave"
+  ]
 }

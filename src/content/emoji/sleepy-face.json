@@ -24,36 +24,98 @@
     }
   ],
   "examples": [
-    { "text": "Can barely keep my eyes open, night 😪", "meaning": "Sleepy and going to bed; the original intended sense." },
-    { "text": "Up since 4 for this flight 😪", "meaning": "Exhausted from too little sleep." },
-    { "text": "I miss my dog so much 😪", "meaning": "Sad; the bubble is being used as a tear." },
-    { "text": "Finally submitted it. Six months of work 😪", "meaning": "Drained and relieved after a long effort." },
-    { "text": "That lecture had me like 😪", "meaning": "Bored to the point of dozing off." },
-    { "text": "Can't make it to your party after all 😪", "meaning": "Mild sadness and regret about missing out." }
+    {
+      "text": "Can barely keep my eyes open, night 😪",
+      "meaning": "Sleepy and going to bed; the original intended sense."
+    },
+    {
+      "text": "Up since 4 for this flight 😪",
+      "meaning": "Exhausted from too little sleep."
+    },
+    {
+      "text": "I miss my dog so much 😪",
+      "meaning": "Sad; the bubble is being used as a tear."
+    },
+    {
+      "text": "Finally submitted it. Six months of work 😪",
+      "meaning": "Drained and relieved after a long effort."
+    },
+    {
+      "text": "That lecture had me like 😪",
+      "meaning": "Bored to the point of dozing off."
+    },
+    {
+      "text": "Can't make it to your party after all 😪",
+      "meaning": "Mild sadness and regret about missing out."
+    }
   ],
   "combos": [
-    { "combo": "😪💤", "meaning": "Clearly sleepy; adding the zzz removes the tear ambiguity." },
-    { "combo": "😪🛏️", "meaning": "Heading to bed, exhausted." },
-    { "combo": "😪💔", "meaning": "Sad and hurting; the tear reading made explicit." },
-    { "combo": "😪☕", "meaning": "Not awake yet and in need of coffee." }
+    {
+      "combo": "😪💤",
+      "meaning": "Clearly sleepy; adding the zzz removes the tear ambiguity."
+    },
+    {
+      "combo": "😪🛏️",
+      "meaning": "Heading to bed, exhausted."
+    },
+    {
+      "combo": "😪💔",
+      "meaning": "Sad and hurting; the tear reading made explicit."
+    },
+    {
+      "combo": "😪☕",
+      "meaning": "Not awake yet and in need of coffee."
+    }
   ],
   "confusedWith": [
-    { "slug": "sleeping-face", "difference": "😴 has “zzz” floating above it and means asleep or bored, with no room for misreading. 😪 has a nose bubble that many see as a tear. If you want to say sleepy and nothing else, 😴 is the safer choice." },
-    { "slug": "crying-face", "difference": "😢 has open, sad eyes and a tear falling from one of them. 😪 has closed eyes and a bubble at the nose. The drop sits in a different place and means something different by design, though the two are used alike for mild sadness." },
-    { "slug": "sad-but-relieved-face", "difference": "😥 has a drop of sweat on the brow and a worried frown, showing stress that is easing. 😪 has its drop at the nose and eyes shut. Both get used for “phew, that was hard,” but 😥 is anxious where 😪 is drowsy." }
+    {
+      "slug": "sleeping-face",
+      "difference": "😴 has “zzz” floating above it and means asleep or bored, with no room for misreading. 😪 has a nose bubble that many see as a tear. If you want to say sleepy and nothing else, 😴 is the safer choice."
+    },
+    {
+      "slug": "crying-face",
+      "difference": "😢 has open, sad eyes and a tear falling from one of them. 😪 has closed eyes and a bubble at the nose. The drop sits in a different place and means something different by design, though the two are used alike for mild sadness."
+    },
+    {
+      "slug": "sad-but-relieved-face",
+      "difference": "😥 has a drop of sweat on the brow and a worried frown, showing stress that is easing. 😪 has its drop at the nose and eyes shut. Both get used for “phew, that was hard,” but 😥 is anxious where 😪 is drowsy."
+    }
   ],
   "avoid": [
     "Do not rely on it for serious sadness, because some readers will think you are just tired.",
     "Avoid it when telling someone you are sleepy if they might worry you are upset.",
-    "Skip it in professional messages, where neither a snot bubble nor an ambiguous tear helps."
+    "Skip it as a reaction to someone's long message or story, since a sleepy face can read as “this bored me.”"
   ],
   "design": "A yellow face with closed eyes, a slightly open or downturned mouth, and a blue bubble or droplet attached to one nostril. The bubble represents mucus inflating as the character sleeps, a stock image in Japanese comics. Vendors draw it with varying size and position, and on designs where it sits high and looks teardrop-shaped, the sad interpretation is especially easy to reach.",
   "faqs": [
-    { "q": "Is the 😪 emoji crying?", "a": "Not officially. The drop is a snot bubble, a manga symbol for deep sleep, and the emoji's name is sleepy face. So many people read it as a tear, though, that using it for sadness is common and widely understood." },
-    { "q": "What is the bubble on the 😪 emoji?", "a": "It is a bubble of mucus coming from the nose. In Japanese comics and animation, a character shown with one is fast asleep. The emoji carries that image over, which is why it puzzles people unfamiliar with the convention." },
-    { "q": "What separates 😪 from 😴?", "a": "Both mean sleepy. 😴 uses “zzz,” which everyone understands, and often implies fully asleep or bored. 😪 uses the nose bubble and suggests drowsiness, but it is frequently taken as sad or relieved instead." },
-    { "q": "What does 😪 mean from a girl or a guy?", "a": "Usually that they are tired, or a bit sad about something, such as not seeing you. Check the time and the topic. Late at night it means sleep; attached to “miss you” or bad news, it is a soft tear." },
-    { "q": "Can 😪 mean relief?", "a": "Yes. After finishing something exhausting, people use it for worn-out relief, reading the drop as sweat or a grateful tear. That sense overlaps with 😥 and 😮‍💨, which express relief more directly." }
+    {
+      "q": "Is the 😪 emoji crying?",
+      "a": "Not officially. The drop is a snot bubble, a manga symbol for deep sleep, and the emoji's name is sleepy face. So many people read it as a tear, though, that using it for sadness is common and widely understood."
+    },
+    {
+      "q": "What is the bubble on the 😪 emoji?",
+      "a": "It is a bubble of mucus coming from the nose. In Japanese comics and animation, a character shown with one is fast asleep. The emoji carries that image over, which is why it puzzles people unfamiliar with the convention."
+    },
+    {
+      "q": "What separates 😪 from 😴?",
+      "a": "Both mean sleepy. 😴 uses “zzz,” which everyone understands, and often implies fully asleep or bored. 😪 uses the nose bubble and suggests drowsiness, but it is frequently taken as sad or relieved instead."
+    },
+    {
+      "q": "How should I reply to 😪?",
+      "a": "Check the hour first. Late at night, a simple “get some sleep” or “talk tomorrow” fits. If it follows sad news or “miss you,” the sender may mean a tear, so a kind question such as “you okay?” is safer than assuming they are only tired."
+    },
+    {
+      "q": "Can 😪 mean relief?",
+      "a": "Yes. After finishing something exhausting, people use it for worn-out relief, reading the drop as sweat or a grateful tear. That sense overlaps with 😥 and 😮‍💨, which express relief more directly."
+    }
   ],
-  "related": ["sleeping-face", "yawning-face", "zzz", "tired-face", "crying-face", "sad-but-relieved-face"]
+  "related": [
+    "sleeping-face",
+    "yawning-face",
+    "zzz",
+    "tired-face",
+    "crying-face",
+    "sad-but-relieved-face"
+  ],
+  "updated": "2026-12-19"
 }

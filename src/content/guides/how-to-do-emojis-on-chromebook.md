@@ -3,6 +3,7 @@ title: "How to Do Emojis on a Chromebook: Shortcut, Menu and Fixes"
 description: "How to do emojis on a Chromebook: press Search + Shift + Space or right-click and choose Emoji, then search, pick skin tones, use tablet mode and fix problems."
 excerpt: "Two ways to open the Chromebook emoji picker, how to search it, set skin tones, use it in tablet mode and school accounts, and what to try when nothing happens."
 pubDate: 2026-11-24
+updatedDate: 2026-12-19
 category: "How-to"
 heroEmoji: "⌨️"
 keyTakeaways:
@@ -34,7 +35,7 @@ keywords:
 
 To do emojis on a Chromebook, click into any text box and press **Search + Shift + Space** (on newer keyboards the Search key is labeled **Launcher**). If you prefer the mouse or touchpad, right-click inside the text box and choose **Emoji** from the menu. Both open the same ChromeOS emoji picker, where you can type a word like "heart" to find what you want and click it to insert.
 
-That covers most people. The rest of this guide explains what is inside the picker, how to get emojis in tablet mode and on school Chromebooks, how they behave in Google apps and Android apps, and what to check when the shortcut does nothing. If you also use a Windows PC, Mac or phone, our overview of [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/) has the shortcuts for each.
+If you also use a Windows PC, Mac or phone, our overview of [how to type emojis on any device](/blog/how-to-type-emojis-on-any-device/) has the shortcuts for each.
 
 ## Two ways to open the emoji picker
 
@@ -163,7 +164,7 @@ New emojis reach Chromebooks through ChromeOS updates, after the Unicode Consort
 
 ## When the emoji shortcut does nothing
 
-Work through these in order. Most problems are solved by the first two.
+Most problems are solved by the first two checks below; the later ones are for stubborn cases.
 
 1. **Put the cursor in a text field.** The shortcut only works where you can type. Click inside the box until you see a blinking cursor, then try again.
 2. **Check that you are pressing the right key.** It is the Search or Launcher key on the left edge of the keyboard, not Ctrl or Alt, and Shift has to be held together with it before you press Space.

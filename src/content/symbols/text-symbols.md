@@ -6,6 +6,7 @@ lead: "Text symbols are Unicode characters, like ✓ → ★ © and ♪, that yo
 hero: "✓"
 keywords: ["copy and paste symbols", "text symbols", "symbols", "cool symbols", "special characters"]
 published: "2026-11-24"
+updated: "2026-12-19"
 sets:
   - id: "checkmarks"
     title: "Checkmarks and crosses"
@@ -90,7 +91,7 @@ Symbols are text, so they go anywhere text goes, but some places handle them bet
 
 For bios and captions with a softer look, the [cute symbols page](/cute-symbols/) has small flowers, sparkles, bows and ready-made combos. For faces made from text, see [kaomoji](/kaomoji/).
 
-## How to type symbols on Windows
+## Windows: the symbol panel and Alt codes
 
 Copy and paste is the fastest route for anything unusual, but Windows has two built-in ways to type common symbols.
 
@@ -107,7 +108,7 @@ Copy and paste is the fastest route for anything unusual, but Windows has two bu
 
 Alt codes do not work from the number row along the top of the keyboard, which is why many laptops cannot use them. Windows also includes Character Map, which you can find by searching for it in the Start menu, for browsing every character in a font.
 
-## How to type symbols on a Mac
+## Mac: Option-key symbols and the Character Viewer
 
 Macs put many symbols on the keyboard behind the Option key. With the standard US layout:
 
@@ -122,7 +123,7 @@ Macs put many symbols on the keyboard behind the Option key. With the standard U
 
 For everything else, press Control+Command+Space to open the Character Viewer. Click the expand button in its corner to browse categories such as arrows, bullets and stars, currency symbols, and math symbols, or type a name like "arrow" into the search field. The Mac emoji guide, [how to get emojis on a Mac](/blog/how-to-get-emojis-on-mac/), walks through the same viewer in more detail.
 
-## How to type symbols on iPhone and Android
+## iPhone and Android: long presses and text replacements
 
 Phone keyboards hide extra characters behind long presses. On the iPhone keyboard, switch to numbers and long-press the hyphen for dashes and a bullet, the dollar sign for other currency signs, and the quotation marks for curly and angled quotes. Gboard on Android also offers extra characters on long press and on its symbols pages; the exact layout depends on the keyboard version.
 

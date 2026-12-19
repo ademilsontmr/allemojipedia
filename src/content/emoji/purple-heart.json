@@ -1,5 +1,6 @@
 {
   "slug": "purple-heart",
+  "updated": "2026-12-19",
   "title": "Purple Heart Emoji 💜 Meaning: BTS, Loyalty and Glamour",
   "description": "The purple heart emoji 💜 means affection, admiration and loyalty, and for BTS fans it says “I purple you.” See what it means in texts, fandoms and military tributes.",
   "summary": "The 💜 purple heart emoji means warm affection with a note of admiration or loyalty. It is famous as the heart of BTS and their fans, who use it for “I purple you.” Elsewhere it shows friendship, family love, a liking for the color, or respect for military service.",
@@ -10,10 +11,22 @@
     "Purple is also the color of several awareness causes, including domestic violence and Alzheimer's campaigns, and of Spirit Day, when people wear purple to support LGBTQ youth against bullying. The heart marks those posts too. Finally there is simple color-matching: lavender fields, purple hair, grape soda and teams in purple such as the Lakers or Vikings."
   ],
   "contexts": [
-    { "label": "In K-pop fandom", "body": "For ARMY, 💜 is identity. It appears in usernames, bios and nearly every comment directed at BTS or its members, and concert venues and landmarks have been lit purple to welcome the group. Fans of other acts generally avoid it for their own artists because the association is so strong. If a stranger online sends you a purple heart under BTS content, it is fandom solidarity." },
-    { "label": "In texting", "body": "With friends and family it is a soft, affectionate sign-off. Mothers and grandmothers use it freely, and so do friends who find red too intense. It often reads as compassionate, which makes it a good heart for encouragement: “you were so brave today 💜.”" },
-    { "label": "From a crush", "body": "A purple heart is warm but not a clear romantic signal. It suggests fondness and maybe admiration. Some online guides claim it means lust or physical attraction, but that reading is not common in real conversations, and most senders are not thinking of it. Look at the words that come with it." },
-    { "label": "In tributes", "body": "Around US military holidays, 💜 honors wounded and fallen service members by reference to the Purple Heart medal. It also appears in memorial posts for Prince, whose signature color was purple, and for causes marked by purple ribbons. The wording of the post normally makes the reference plain." }
+    {
+      "label": "In K-pop fandom",
+      "body": "For ARMY, 💜 is identity. It appears in usernames, bios and nearly every comment directed at BTS or its members, and concert venues and landmarks have been lit purple to welcome the group. Fans of other acts generally avoid it for their own artists because the association is so strong. If a stranger online sends you a purple heart under BTS content, it is fandom solidarity."
+    },
+    {
+      "label": "In texting",
+      "body": "With friends and family it is a soft, affectionate sign-off. Mothers and grandmothers use it freely, and so do friends who find red too intense. It often reads as compassionate, which makes it a good heart for encouragement: “you were so brave today 💜.”"
+    },
+    {
+      "label": "From a crush",
+      "body": "A purple heart is warm but not a clear romantic signal. It suggests fondness and maybe admiration. Some online guides claim it means lust or physical attraction, but that reading is not common in real conversations, and most senders are not thinking of it. Look at the words that come with it."
+    },
+    {
+      "label": "In tributes",
+      "body": "Around US military holidays, 💜 honors wounded and fallen service members by reference to the Purple Heart medal. It also appears in memorial posts for Prince, whose signature color was purple, and for causes marked by purple ribbons. The wording of the post normally makes the reference plain."
+    }
   ],
   "examples": [
     { "text": "보라해 💜 see you at the concert", "meaning": "A BTS fan saying “I purple you,” a pledge of lasting love and trust." },
@@ -35,15 +48,15 @@
     { "slug": "black-heart", "difference": "🖤 is for dark humor, grief and gothic style. People building a moody palette often use both, but purple remains affectionate and sincere where black is edgy or mournful." }
   ],
   "avoid": [
-    "Do not use it to joke about the Purple Heart medal; many readers take the decoration very seriously.",
+    "Joking about the Purple Heart medal with 💜 will offend readers who take the decoration very seriously.",
     "Avoid assuming a sender is a BTS fan or is flirting; most purple hearts are just friendly.",
     "If you want to state romantic love plainly, choose red."
   ],
-  "design": "A solid heart in a medium violet, the same shape as the red heart on each platform. Apple's version is a glossy, fairly bright purple, and others run from lilac toward a deeper grape. It dates from the original 2010 set, so it displays almost everywhere. The emoji is not modeled on the military medal, which is a gold-bordered heart bearing George Washington's profile.",
+  "design": "A solid heart in a medium violet, the same shape as the red heart. Shades run from lilac toward a deeper grape depending on the platform. It dates from the original 2010 set, so it displays almost everywhere. The emoji is not modeled on the military medal, which is a gold-bordered heart bearing George Washington’s profile.",
   "faqs": [
     { "q": "What does 💜 mean in BTS?", "a": "It stands for “I purple you,” an expression coined by member V meaning to love and trust someone for a long time. Fans and the members exchange purple hearts as a sign of that bond, and purple has become the unofficial color of the fandom." },
-    { "q": "What does 💜 mean from a girl?", "a": "Typically affection for a friend, a fondness for purple, or fandom. If she is a BTS fan it may be her default heart. In flirtation it is a mild positive sign and not a declaration." },
-    { "q": "What does 💜 mean from a guy?", "a": "Usually friendly care or admiration. Guys send it less often than blue or red, so it may reflect a favorite team, a favorite color or copying the heart you sent first. It does not have a hidden meaning." },
+    { "q": "What does 💜 mean from a guy or a girl?", "a": "Usually friendly care, admiration or simply a favorite color. If the sender is a BTS fan it may be their default heart. In flirting it is a mild positive sign rather than a declaration, and it can mirror the heart you sent first. It has no hidden meaning tied to gender." },
+    { "q": "Which causes use the purple heart?", "a": "Purple is the awareness color for several causes, and 💜 appears in their campaigns and tribute posts. Domestic violence awareness in October and Alzheimer’s awareness are two common examples, and Spirit Day, against bullying of LGBTQ youth, asks people to wear purple. In that context the heart signals support, not romance." },
     { "q": "Does the purple heart emoji mean horny?", "a": "Some websites claim so, sometimes by linking it to the purple devil or eggplant emojis. In everyday use the heart itself is not read as sexual. If someone means that, the rest of the message will make it obvious." },
     { "q": "Is the emoji the same as the Purple Heart medal?", "a": "No. The emoji is a plain purple heart from the original color set. The medal is a US military decoration for those wounded or killed in action. People borrow the emoji to refer to the medal because of the shared name." }
   ],

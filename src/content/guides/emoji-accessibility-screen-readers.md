@@ -3,6 +3,7 @@ title: "Emoji Accessibility: How Screen Readers Read Emojis"
 description: "Emoji accessibility explained: what VoiceOver, TalkBack, JAWS and NVDA say when they reach an emoji, the habits that make posts painful to hear, and how to fix them."
 excerpt: "Screen readers speak every emoji's name out loud. Here is what that sounds like, which habits cause trouble, and how to keep emojis without shutting people out."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "How-to"
 heroEmoji: "🗣️"
 keyTakeaways:
@@ -123,7 +124,7 @@ A before-and-after shows the difference:
 - Before: "🚨🚨 BIG 👏 NEWS 👏 🚨🚨 our 🆕 app is 🔥🔥🔥 ⬇️⬇️"
 - After: "Big news: our new app is live. Download link below. 🎉"
 
-The second version is also clearer for sighted readers, people using translation tools, and anyone reading in a hurry.
+The second version is also clearer for sighted readers, people using translation tools, and anyone reading in a hurry. If you post for a team or an employer, these rules sit comfortably beside the norms in [emojis at work](/blog/emojis-at-work-etiquette/).
 
 ## Beyond screen readers: low vision, color and cognition
 
@@ -162,18 +163,3 @@ The fastest way to build judgment is to listen to your own post. Every major pla
 Touch gestures change while a phone screen reader is on: you tap once to select and double-tap to activate. Learn how to turn it off before you turn it on. On iPhone, asking Siri to turn off VoiceOver is the easy exit.
 
 Then paste your draft into a note and listen. If you find yourself impatient before the end, your audience will be too.
-
-## Pre-post checklist
-
-- The message makes complete sense with every emoji removed.
-- No emoji replaces a word, a date, a time, a price or an instruction.
-- Emojis sit at the end of the sentence or the post, not the start or the middle.
-- Three or fewer, with no back-to-back repeats.
-- No emoji bullets where real list formatting is available.
-- No decorative Unicode fonts or ASCII art.
-- Display name has at most one emoji.
-- Any emoji whose official name differs from how you mean it has been swapped or explained in words.
-- Color-coded emojis are paired with a word.
-- Images, screenshots and custom emojis have text descriptions or sensible names.
-
-If you post for a team or an employer, the same list fits neatly beside the norms in [emojis at work](/blog/emojis-at-work-etiquette/).

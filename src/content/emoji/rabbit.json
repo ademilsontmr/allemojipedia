@@ -4,7 +4,7 @@
   "description": "🐇 means bunnies, Easter, speed and \"down the rabbit hole.\" See where the Easter bunny came from, what the rabbit emoji means in slang, and how it differs from 🐰.",
   "summary": "The 🐇 rabbit emoji shows a whole rabbit, usually mid-hop. People use it for pet bunnies, Easter and the Easter bunny, spring, speed, and the phrase \"down the rabbit hole\" for getting absorbed in a topic. It also appears in \"rabbit, rabbit\" good-luck posts on the first of the month.",
   "meaning": [
-    "The most popular use online is the rabbit hole. Saying you \"went down a 🐇🕳️\" means you started reading about one thing and lost hours following links, a phrase borrowed from Alice's fall in \"Alice's Adventures in Wonderland.\" The same book gives \"follow the white rabbit,\" which The Matrix later made into shorthand for discovering a hidden truth.",
+    "Online, the rabbit usually points to the rabbit hole. Saying you \"went down a 🐇🕳️\" means you started reading about one thing and lost hours following links, a phrase borrowed from Alice's fall in \"Alice's Adventures in Wonderland.\" The same book gives \"follow the white rabbit,\" which The Matrix later made into shorthand for discovering a hidden truth.",
     "In spring the emoji turns to Easter. The Easter bunny is a folk figure, not a biblical one: it arrived in America with German immigrants, whose Osterhase brought colored eggs to children who had been good. Hares and rabbits were long associated with spring and fertility, which made them a natural fit for the season. Many Christian families enjoy the bunny alongside church while keeping the focus of the day on the Resurrection.",
     "Pet owners use 🐇 for their own rabbits, adoption posts and bunny care tips. Speed is another meaning, from the tortoise-and-hare fable to runners who call the pacesetter the \"rabbit.\" \"Breeding like rabbits\" jokes about big families or fast multiplication. Magicians pulling a rabbit from a hat give it another meaning: a surprise solution produced at the last minute.",
     "Two other uses are worth knowing. Some people post \"rabbit, rabbit 🐇\" on the first of the month for luck, an old British and New England superstition. The rabbit also has a sexual connotation through the Playboy bunny logo, though that reading needs explicit context. In ordinary messages, neither of those is the default reading."
@@ -12,7 +12,7 @@
   "contexts": [
     {
       "label": "At Easter",
-      "body": "Egg hunts, chocolate bunnies and Easter baskets bring 🐇 out with 🥚, 🐣 and 🌷. Churches and Catholic schools often use it for children's activities after Mass, while reserving ✝️ for the religious message. Families post it with photos of kids in bunny ears."
+      "body": "Egg hunts, chocolate bunnies and Easter baskets bring 🐇 out with 🥚, 🐣 and 🌷. Schools, libraries and community groups use it to advertise egg hunts and spring crafts for children. Families post it with photos of kids in bunny ears."
     },
     {
       "label": "Online and in texting",
@@ -33,7 +33,7 @@
       "meaning": "The sender got absorbed in a rabbit hole of research."
     },
     {
-      "text": "Easter egg hunt after the 10:30 Mass, bring a basket 🐇🥚",
+      "text": "Easter egg hunt at the park Sunday at 10:30, bring a basket 🐇🥚",
       "meaning": "Inviting children to a parish Easter egg hunt."
     },
     {
@@ -82,7 +82,7 @@
     }
   ],
   "avoid": [
-    "Do not use 🐇 for Christ or the meaning of Easter in a religious post; the bunny is a folk custom, and ✝️ fits better.",
+    "Pick 🐰 rather than 🐇 when you want a cute bunny face for kids' messages or stickers; the full-body 🐇 reads more like a real animal.",
     "Be careful pairing it with suggestive emojis, where the Playboy association may be read in."
   ],
   "design": "A whole rabbit seen from the side, usually white or light gray, with long upright or laid-back ears, a round tail and its back legs gathered as if about to hop. Designs differ in coat color and pose, with some sitting and some leaping, but every major platform shows the full animal rather than a face.",
@@ -115,5 +115,6 @@
     "carrot",
     "hole",
     "tulip"
-  ]
+  ],
+  "updated": "2026-12-19"
 }

@@ -1,5 +1,6 @@
 {
   "slug": "orange-heart",
+  "updated": "2026-12-19",
   "title": "Orange Heart Emoji 🧡 Meaning: Warmth or the Friend Zone?",
   "description": "The orange heart emoji 🧡 signals warm, friendly affection with little romantic weight. See why it is linked to fall, the friend zone joke and Orange Shirt Day.",
   "summary": "The 🧡 orange heart emoji means warm, friendly care. It is affectionate without being romantic, which is why it is common between friends and relatives and why some people jokingly call it the friend-zone heart. It is also chosen for its color: autumn, sunsets, Halloween and orange team kits.",
@@ -10,29 +11,80 @@
     "Orange also carries meaning for specific communities. Dutch fans post it for the national teams, which play in orange, and on King's Day. In Canada it appears on September 30 for Orange Shirt Day, which honors children who were sent to residential schools. In the United States, gun violence prevention campaigns use orange. In those posts the heart signals solidarity, not casual warmth."
   ],
   "contexts": [
-    { "label": "In texting", "body": "Among friends 🧡 is a relaxed sign-off: “proud of you 🧡,” “drive safe 🧡.” It suits people you are fond of but would feel odd sending a red heart to, such as a newer friend, a cousin or a teammate. Some friend groups assign each member a heart color, and whoever claims orange uses it for everything." },
-    { "label": "From a crush", "body": "This is where people overthink it. An orange heart from someone you like can mean they see you as a friend, or that they are being careful, or that they just had it in their recently used row. Judge by the rest of the conversation. Consistent effort and flirtation outweigh the color of one emoji." },
-    { "label": "In captions", "body": "Autumn content runs on this heart. It pairs with 🍂 and 🎃 in fall photo dumps and stands in for the glow of golden hour in travel posts. Food accounts use it for pumpkin spice, mango and Aperol; sports accounts for clubs and colleges whose colors are orange." },
-    { "label": "For causes", "body": "On Orange Shirt Day in Canada, on gun violence awareness days in the US, and in a number of health awareness campaigns that use the color, 🧡 marks participation and remembrance. When you see many accounts posting it on the same date with a hashtag, a cause is usually the explanation." }
+    {
+      "label": "In texting",
+      "body": "Among friends 🧡 is a relaxed sign-off: “proud of you 🧡,” “drive safe 🧡.” It suits people you are fond of but would feel odd sending a red heart to, such as a newer friend, a cousin or a teammate. Some friend groups assign each member a heart color, and whoever claims orange uses it for everything."
+    },
+    {
+      "label": "From a crush",
+      "body": "This is where people overthink it. An orange heart from someone you like can mean they see you as a friend, or that they are being careful, or that they just had it in their recently used row. Judge by the rest of the conversation. Consistent effort and flirtation outweigh the color of one emoji."
+    },
+    {
+      "label": "In captions",
+      "body": "Autumn content runs on this heart. It pairs with 🍂 and 🎃 in fall photo dumps and stands in for the glow of golden hour in travel posts. Food accounts use it for pumpkin spice, mango and Aperol; sports accounts for clubs and colleges whose colors are orange."
+    },
+    {
+      "label": "For causes",
+      "body": "On Orange Shirt Day in Canada, on gun violence awareness days in the US, and in a number of health awareness campaigns that use the color, 🧡 marks participation and remembrance. When you see many accounts posting it on the same date with a hashtag, a cause is usually the explanation."
+    }
   ],
   "examples": [
-    { "text": "You've got this, call me after 🧡", "meaning": "Friendly encouragement before something stressful." },
-    { "text": "First pumpkin spice of the year 🧡🍂", "meaning": "The heart is matching the fall mood; no person is being addressed." },
-    { "text": "Thanks for the ride, you're the best 🧡", "meaning": "Warm, platonic gratitude." },
-    { "text": "Hup Holland Hup 🧡", "meaning": "Support for a Dutch national team in its orange kit." },
-    { "text": "Every Child Matters 🧡", "meaning": "A post for Orange Shirt Day honoring residential school survivors and victims." },
-    { "text": "He replied with 🧡... am I cooked?", "meaning": "The sender fears the orange heart means they have been friend-zoned." }
+    {
+      "text": "You've got this, call me after 🧡",
+      "meaning": "Friendly encouragement before something stressful."
+    },
+    {
+      "text": "Raked the whole yard and still had time for cider 🧡🍂",
+      "meaning": "A cozy autumn update, using the orange heart as seasonal decoration."
+    },
+    {
+      "text": "Thanks for the ride, you're the best 🧡",
+      "meaning": "Warm, platonic gratitude."
+    },
+    {
+      "text": "Hup Holland Hup 🧡",
+      "meaning": "Support for a Dutch national team in its orange kit."
+    },
+    {
+      "text": "Every Child Matters 🧡",
+      "meaning": "A post for Orange Shirt Day honoring residential school survivors and victims."
+    },
+    {
+      "text": "He replied with 🧡... am I cooked?",
+      "meaning": "The sender fears the orange heart means they have been friend-zoned."
+    }
   ],
   "combos": [
-    { "combo": "🧡🍂", "meaning": "Autumn affection: leaves, cozy weather and seasonal photos." },
-    { "combo": "🧡🖤", "meaning": "Halloween colors, or the colors of a team that plays in orange and black." },
-    { "combo": "🧡🌅", "meaning": "Love for a sunset or a golden-hour photo." },
-    { "combo": "❤️🧡💛💚💙💜", "meaning": "A rainbow of hearts, used for pride or general cheerfulness." }
+    {
+      "combo": "🧡🍂",
+      "meaning": "Autumn affection: leaves, cozy weather and seasonal photos."
+    },
+    {
+      "combo": "🧡🖤",
+      "meaning": "Halloween colors, or the colors of a team that plays in orange and black."
+    },
+    {
+      "combo": "🧡🌅",
+      "meaning": "Love for a sunset or a golden-hour photo."
+    },
+    {
+      "combo": "❤️🧡💛💚💙💜",
+      "meaning": "A rainbow of hearts, used for pride or general cheerfulness."
+    }
   ],
   "confusedWith": [
-    { "slug": "yellow-heart", "difference": "💛 is the classic friendship heart: bright, cheerful and tied to happiness. 🧡 is warmer and a touch closer to red, so it can feel slightly more affectionate, and it has the seasonal fall association that yellow lacks." },
-    { "slug": "red-heart", "difference": "❤️ states love outright and is the romantic default. 🧡 deliberately holds back from that, which is the entire basis of the friend-zone joke. Use red when you want no doubt." },
-    { "slug": "brown-heart", "difference": "🤎 shares the autumn and cozy territory but leans toward coffee, chocolate and earthy neutrals, and it is also used for Black and brown identity. Orange is brighter and more energetic." }
+    {
+      "slug": "yellow-heart",
+      "difference": "💛 is the classic friendship heart: bright, cheerful and tied to happiness. 🧡 is warmer and a touch closer to red, so it can feel slightly more affectionate, and it has the seasonal fall association that yellow lacks."
+    },
+    {
+      "slug": "red-heart",
+      "difference": "❤️ states love outright and is the romantic default. 🧡 deliberately holds back from that, which is the entire basis of the friend-zone joke. Use red when you want no doubt."
+    },
+    {
+      "slug": "brown-heart",
+      "difference": "🤎 shares the autumn and cozy territory but leans toward coffee, chocolate and earthy neutrals, and it is also used for Black and brown identity. Orange is brighter and more energetic."
+    }
   ],
   "avoid": [
     "If you are romantically interested in someone, avoid it as your only heart; they may take it as a signal that you are not.",
@@ -41,11 +93,33 @@
   ],
   "design": "A solid heart in a saturated orange, identical in shape to the red heart on each platform. Shades run from a deep tangerine to a lighter, yellower orange depending on the vendor, but nothing about the design changes its meaning. It was added in 2017, filling the gap between red and yellow so that a full rainbow of hearts could be typed.",
   "faqs": [
-    { "q": "Does 🧡 mean you've been friend-zoned?", "a": "Not reliably. The idea is a popular internet joke, and some people do choose orange to keep things platonic. Many others use it because they like the color or it was their most recent emoji. Treat it as one small clue and weigh it against how the person actually behaves toward you." },
-    { "q": "What does 🧡 mean from a girl?", "a": "Usually friendly affection or support. If she uses several heart colors freely, orange carries no special message. If she sends red or pink hearts to others and only orange to you, she may be keeping some distance." },
-    { "q": "What does 🧡 mean from a guy?", "a": "Often it is simply a safe heart, a way to be warm without implying romance. Men who feel awkward sending ❤️ to friends or family sometimes settle on orange or blue. It can also be team colors, so check whether a game is on." },
-    { "q": "Why is everyone posting orange hearts in the fall?", "a": "Orange is the signature color of autumn leaves, pumpkins and Halloween, so the heart becomes seasonal decoration from September through November. In Canada, a wave of orange hearts on September 30 refers to Orange Shirt Day." },
-    { "q": "When was the orange heart emoji added?", "a": "It arrived with Emoji 5.0 in 2017. Before then, red, yellow, green, blue and purple hearts existed but orange was missing, which left an obvious hole in any rainbow sequence." }
+    {
+      "q": "Does 🧡 mean you've been friend-zoned?",
+      "a": "Not reliably. The idea is a popular internet joke, and some people do choose orange to keep things platonic. Many others use it because they like the color or it was their most recent emoji. Treat it as one small clue and weigh it against how the person actually behaves toward you."
+    },
+    {
+      "q": "Why do Dutch fans post 🧡?",
+      "a": "Orange is the national color of the Netherlands, taken from the royal House of Orange-Nassau. During World Cups, European Championships and King's Day, Dutch supporters fill feeds with 🧡 alongside 🇳🇱 and chants like \"Hup Holland Hup.\" In that context it is national pride, not a statement about affection."
+    },
+    {
+      "q": "What does 🧡 mean from a guy or girl?",
+      "a": "Usually friendly affection or support, a way to be warm without implying romance. If they use several heart colors freely, orange carries no special message. If they send red or pink hearts to others and only orange to you, they may be keeping some distance. It can also be team colors, so check whether a game is on."
+    },
+    {
+      "q": "Why is everyone posting orange hearts in the fall?",
+      "a": "Orange is the signature color of autumn leaves, pumpkins and Halloween, so the heart becomes seasonal decoration from September through November. In Canada, a wave of orange hearts on September 30 refers to Orange Shirt Day."
+    },
+    {
+      "q": "When was the orange heart emoji added?",
+      "a": "It arrived with Emoji 5.0 in 2017. Before then, red, yellow, green, blue and purple hearts existed but orange was missing, which left an obvious hole in any rainbow sequence."
+    }
   ],
-  "related": ["yellow-heart", "red-heart", "brown-heart", "fallen-leaf", "jack-o-lantern", "maple-leaf"]
+  "related": [
+    "yellow-heart",
+    "red-heart",
+    "brown-heart",
+    "fallen-leaf",
+    "jack-o-lantern",
+    "maple-leaf"
+  ]
 }

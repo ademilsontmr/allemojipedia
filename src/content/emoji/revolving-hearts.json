@@ -1,5 +1,6 @@
 {
   "slug": "revolving-hearts",
+  "updated": "2026-12-19",
   "title": "Revolving Hearts Emoji 💞 Meaning: Love Going Both Ways",
   "description": "The 💞 revolving hearts emoji shows two hearts circling each other. It stands for mutual love, close bonds and being swept up in affection. Examples inside.",
   "summary": "The 💞 revolving hearts emoji shows two pink hearts orbiting one another. It represents love that flows both ways: a couple in sync, best friends who adore each other, or a dizzy, head-over-heels feeling. It is commonly used for anniversaries, friendships, and affectionate replies.",
@@ -9,16 +10,25 @@
     "It is also one of the friendliest hearts. Close friends, siblings, and parents use 💞 for bonds that are steady and mutual, and nobody reads romance into it there. Like the other pink hearts it is soft in tone. What distinguishes it is the pair: where 💕 shows two hearts side by side, this one shows them moving around each other, connected."
   ],
   "contexts": [
-    { "label": "In relationships", "body": "Couples use it for milestones and for everyday closeness: anniversaries, reunion photos, 'two years with my person 💞.' It emphasizes partnership over passion. If a partner sends it after a good day together, they are saying the feeling is shared and they are happy in it." },
-    { "label": "Between friends and family", "body": "It marks tight bonds, like a sister, a college roommate, or a group that has been through a lot together. Birthday posts for best friends often carry it. It is a way of saying 'we love each other' without the weight a red heart can have." },
-    { "label": "On social media", "body": "In comments 💞 supports couples and friendships on display, such as wedding photos or duo creators. Fandoms use it for favorite pairings. It also shows up in soft, pink aesthetic captions purely as decoration, alongside ribbons, flowers, and sparkles, with no particular pair in mind." }
+    {
+      "label": "In relationships",
+      "body": "Couples use it for milestones and for everyday closeness: anniversaries, reunion photos, 'two years with my person 💞.' It emphasizes partnership over passion. If a partner sends it after a good day together, they are saying the feeling is shared and they are happy in it."
+    },
+    {
+      "label": "Between friends and family",
+      "body": "It marks tight bonds, like a sister, a college roommate, or a group that has been through a lot together. Birthday posts for best friends often carry it. It is a way of saying 'we love each other' without the weight a red heart can have."
+    },
+    {
+      "label": "On social media",
+      "body": "In comments 💞 supports couples and friendships on display, such as wedding photos or duo creators. Fandoms use it for favorite pairings. It also shows up in soft, pink aesthetic captions purely as decoration, alongside ribbons, flowers, and sparkles, with no particular pair in mind."
+    }
   ],
   "examples": [
     { "text": "Three years with my favorite human 💞", "meaning": "Celebrating a relationship anniversary." },
     { "text": "Love you more 💞", "meaning": "Returning affection, with the stress on it being mutual." },
     { "text": "Roomies again after all this time 💞", "meaning": "Joy at reuniting with a close friend." },
     { "text": "THEY FINALLY KISSED 💞💞", "meaning": "A fan thrilled about a fictional couple getting together." },
-    { "text": "Happy birthday to my twin flame of a best friend 💞", "meaning": "Honoring a deep, reciprocal friendship." }
+    { "text": "Happy birthday to my ride-or-die 💞", "meaning": "Honoring a deep, reciprocal friendship." }
   ],
   "combos": [
     { "combo": "👩‍❤️‍👨💞", "meaning": "A couple very much in love." },
@@ -29,7 +39,7 @@
   "confusedWith": [
     { "slug": "two-hearts", "difference": "💕 shows a large and a small heart side by side and is a light, everyday sign of affection. 💞 puts the hearts in orbit, which highlights connection and mutual feeling. It is a little more specific and a little less common." },
     { "slug": "beating-heart", "difference": "💓 is one heart pulsing, describing an individual's excitement or nerves. 💞 involves two hearts and describes a relationship between people." },
-    { "slug": "counterclockwise-arrows-button", "difference": "🔄 uses similar circling arrows but means refresh, repeat, or swap. 💞 borrows the motion only to show hearts revolving, and has no 'reload' meaning." }
+    { "slug": "growing-heart", "difference": "💗 is a single pink heart with ripples showing it getting bigger, used for affection that is growing or a crush building. 💞 shows two hearts orbiting each other and is about a bond that is already mutual." }
   ],
   "avoid": [
     "Do not send it to someone whose feelings toward you are unknown or one-sided, because it implies the affection is mutual.",
@@ -37,8 +47,8 @@
   ],
   "design": "Two pink hearts arranged diagonally with curved lines or arrows around them indicating that they circle each other. Vendors differ in how they draw the motion: some use swooping arcs, some thin orbit lines. Hearts may be the same size or slightly different, and shades of pink vary by platform.",
   "faqs": [
-    { "q": "What does 💞 mean from a girl?", "a": "She feels a close, mutual bond with you. Among friends it is a common sign of affection. In dating it suggests she feels the connection going both ways, which is a positive sign." },
-    { "q": "What does 💞 mean from a guy?", "a": "He is expressing warm, shared affection. It is a gentle and fairly uncommon pick for many men, so it can indicate real fondness, particularly from a partner or someone you have been seeing." },
+    { "q": "What does 💞 mean from a guy or a girl?", "a": "It means warm affection that feels shared, whoever sends it. Between friends it is a common sign of closeness. From someone you are dating, it suggests they feel the connection running both ways, which is a positive sign. It is gentler than ❤️ and says more about togetherness than passion." },
+    { "q": "Which heart emoji means mutual love?", "a": "💞 is the usual pick, because its two hearts circle each other, which reads as feelings going both ways. 💕 is similar but more casual and cute, and 💑 or 💏 show the couple itself. For an anniversary or a reunion photo, 💞 captures the shared part best." },
     { "q": "What separates 💞 from 💕?", "a": "Both show two pink hearts. 💕 is the casual, all-purpose version. 💞 adds orbiting motion, pointing to two people's feelings revolving around each other, and is used more for couples and close pairs." },
     { "q": "Does 💞 mean a relationship?", "a": "Not necessarily a romantic one. It signals a reciprocal bond, which could be a couple, best friends, or family. It is popular for anniversaries, but equally for friendship posts." }
   ],

@@ -3,6 +3,7 @@ title: "Passive-Aggressive Emojis: Which Ones Read as Cold and Why"
 description: "Why passive aggressive emojis like the slightly smiling face, thumbs up and upside-down face read as cold or sarcastic, how to tell if it's meant, and what to send."
 excerpt: "The emojis that read as cold, curt, or sarcastic, the reasons behind each one, and how to tell real irritation from an innocent habit."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Meanings"
 heroEmoji: "🙂"
 keyTakeaways:
@@ -171,4 +172,4 @@ If you have learned from this page that your everyday smile reads as sarcasm to 
 | I disagree | 🙄 or 😐 | Words, no emoji |
 | Thank you | "Thanks." | "Thank you 🙏" |
 
-The rule of thumb underneath every row: an emoji should agree with the words next to it and with how you really feel. When all three line up, almost any emoji reads as sincere. When they pull apart, the reader notices, and the gap is what they call passive-aggressive.
+What every row has in common: an emoji should agree with the words next to it and with how you really feel. When all three line up, almost any emoji reads as sincere. When they pull apart, the reader notices, and the gap is what they call passive-aggressive.

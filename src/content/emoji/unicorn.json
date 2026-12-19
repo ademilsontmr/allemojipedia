@@ -83,17 +83,17 @@
   "avoid": [
     "Avoid putting it in a dating bio unless you mean the threesome sense, because many users will read it that way.",
     "Do not call a company a unicorn in business writing unless it truly meets the billion-dollar definition.",
-    "Skip it in serious or somber messages, where its sugary tone feels dismissive."
+    "Skip 🦄 when praising a colleague's rare skills in a formal review; outside tech circles the term reads as cute slang."
   ],
-  "design": "The emoji is a unicorn’s head in profile, typically white with a single spiraled horn. Apple gives it a purple-and-pink mane and a golden horn; Google and others have used pink, blue or multicolored manes. Only the head and neck are shown, facing left on most platforms. Mane colors vary noticeably between vendors, but the white coat and horn are constant.",
+  "design": "The emoji is a unicorn’s head in profile, typically white with a single spiraled horn. Manes range from purple and pink to blue or rainbow-striped depending on the platform. Only the head and neck are shown. Mane colors vary noticeably between vendors, but the white coat and horn are constant.",
   "faqs": [
     {
       "q": "What does 🦄 mean on Tinder or other dating apps?",
       "a": "It usually refers to a unicorn in the polyamory sense: a person, often a bisexual woman, willing to join a couple. Couples use it to show they are seeking a third. Some individuals just mean they are one of a kind, so read the whole bio."
     },
     {
-      "q": "What does 🦄 mean from a girl?",
-      "a": "In a normal conversation it means something is magical, cute or special, or that she is in a playful mood. It is hugely popular simply as a fun, colorful emoji. Only in dating or hookup contexts does the couple-related meaning apply."
+      "q": "What does 🦄 mean in a bio?",
+      "a": "Usually that the person sees themselves as one of a kind, loves whimsical, colorful aesthetics, or is signaling LGBTQ+ pride. On a dating profile, though, it can carry the polyamory sense, so the platform matters more than the emoji. Reading the rest of the bio usually settles which meaning is intended."
     },
     {
       "q": "What is a unicorn in business?",
@@ -108,5 +108,13 @@
       "a": "It joined the emoji set in 2015. It is officially a face, showing only the head, and there is still no full-body unicorn emoji."
     }
   ],
-  "related": ["rainbow", "sparkles", "horse-face", "rainbow-flag", "magic-wand", "glowing-star"]
+  "related": [
+    "rainbow",
+    "sparkles",
+    "horse-face",
+    "rainbow-flag",
+    "magic-wand",
+    "glowing-star"
+  ],
+  "updated": "2026-12-19"
 }

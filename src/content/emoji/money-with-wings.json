@@ -1,5 +1,6 @@
 {
   "slug": "money-with-wings",
+  "updated": "2026-12-19",
   "title": "Money with Wings Emoji 💸 Meaning: There Goes My Paycheck",
   "description": "The 💸 money with wings emoji means money flying away: spending, bills, losses or sending a payment. See real examples and how it differs from 💰 and 💵.",
   "summary": "The 💸 money with wings emoji shows a banknote with wings, flapping off. It means money leaving your hands: spending sprees, expensive bills, losses, or a payment being sent. Some people also use it as a flex about throwing cash around or earning it quickly.",
@@ -10,10 +11,22 @@
     "In investing and crypto chat it marks losses: a portfolio dropping, a bad trade, fees eating a balance. Businesses use it for costs and wasted budget. The emoji is one of the clearest in the set, and the main ambiguity is only whether the sender is sad or showing off about the departure."
   ],
   "contexts": [
-    { "label": "In texting", "body": "Friends use it after paying each other back, when confessing a splurge, or when bracing for a big expense. “Vet bill 💸” needs no elaboration. It softens complaints about money with a little comedy, and replying 💸 to a friend's purchase is a way of saying “worth it, though.”" },
-    { "label": "On payment apps", "body": "Captions on Venmo, Cash App and similar services are full of it, since a note is often required with each payment and an emoji is the quickest option. There it simply means “payment,” with no judgment about the spending. Rent, utilities and split dinners all get the same winged bill." },
-    { "label": "On TikTok and Instagram", "body": "Haul videos, “things I regret buying,” travel costs and wedding budgets use 💸 to acknowledge the damage. Finance creators use it for hidden fees and bad money habits. Luxury and nightlife accounts flip it into a boast about spending freely." },
-    { "label": "In investing talk", "body": "Traders post it after losses or when a hyped stock or coin collapses. “Watched my gains 💸” says profits evaporated. It also labels warnings about scams and overpriced products, where the money flying away is the buyer's, not the seller's." }
+    {
+      "label": "In texting",
+      "body": "Friends use it after paying each other back, when confessing a splurge, or when bracing for a big expense. “Vet bill 💸” needs no elaboration. It softens complaints about money with a little comedy, and replying 💸 to a friend's purchase is a way of saying “worth it, though.”"
+    },
+    {
+      "label": "On payment apps",
+      "body": "Captions on Venmo, Cash App and similar services are full of it, since a note is often required with each payment and an emoji is the quickest option. There it simply means “payment,” with no judgment about the spending. Rent, utilities and split dinners all get the same winged bill."
+    },
+    {
+      "label": "On TikTok and Instagram",
+      "body": "Haul videos, “things I regret buying,” travel costs and wedding budgets use 💸 to acknowledge the damage. Finance creators use it for hidden fees and bad money habits. Luxury and nightlife accounts flip it into a boast about spending freely."
+    },
+    {
+      "label": "In investing talk",
+      "body": "Traders post it after losses or when a hyped stock or coin collapses. “Watched my gains 💸” says profits evaporated. It also labels warnings about scams and overpriced products, where the money flying away is the buyer's, not the seller's."
+    }
   ],
   "examples": [
     { "text": "Rent, car insurance and a parking ticket all in one week 💸", "meaning": "Lamenting several large expenses hitting at once." },
@@ -35,14 +48,14 @@
     { "slug": "money-mouth-face", "difference": "The 🤑 money-mouth face shows excitement or greed about money coming in. 💸 has no face and typically describes money going out." }
   ],
   "avoid": [
-    "Don't use it to joke about someone else's serious financial loss, such as a layoff or a failed business.",
+    "Joking with 💸 about someone else’s layoff or failed business comes across as gloating.",
     "Avoid relying on 💸 alone as a payment note for business transactions that need a clear record of what was paid for."
   ],
-  "design": "The emoji is a green banknote, or a short stack, with a pair of white or pale wings attached, usually angled as if flying up and away. A dollar sign or portrait oval sits at the center of the note. Wing shape and tilt vary slightly among Apple, Google, Samsung and Microsoft, but all show green cash with wings.",
+  "design": "The emoji is a green banknote, or a short stack, with a pair of white or pale wings attached, usually angled as if flying up and away. A dollar sign or portrait oval sits at the center of the note. Wing shape and tilt vary slightly by platform, but the picture of cash flying away is the same everywhere.",
   "faqs": [
     { "q": "Does 💸 mean losing money or making money?", "a": "Almost always losing or spending it. The bill is flying away. A minority use it to show money coming in fast or to flaunt wealth, so if the context is a brag, read it as “I have money to throw around.”" },
     { "q": "What does 💸 mean on Venmo or Cash App?", "a": "It is a generic payment caption meaning “here's the money.” People use it because the apps ask for a note and the winged bill represents a transfer neatly." },
-    { "q": "What does 💸 mean from a guy or girl?", "a": "They are commenting on spending: theirs, yours or a shared expense. If someone sends it after paying for a date, it is a light joke about the bill, not a complaint you need to answer seriously." },
+    { "q": "What does “make it rain 💸” mean?", "a": "It describes throwing cash in the air, a scene popularized in hip-hop videos and club culture. In messages it is used for splurging, celebrating a payday or tipping generously, and sometimes ironically for spending your last few dollars. The flying banknote matches the image of money fluttering everywhere." },
     { "q": "How is 💸 different from 💰?", "a": "Direction. 💰 is a bag of money you have or just earned. 💸 is money departing. A raise calls for 💰; the shopping trip afterward calls for 💸." }
   ],
   "related": ["money-bag", "dollar-banknote", "money-mouth-face", "credit-card", "chart-decreasing", "loudly-crying-face"]

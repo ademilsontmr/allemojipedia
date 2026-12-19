@@ -10,29 +10,80 @@
     "Emotionally it can lean two ways. Most of the time it is peaceful, the feeling of a clear day. Occasionally it is wistful, borrowing from “feeling blue” to suggest a quiet sadness or missing someone. The paleness softens either reading. Nobody uses this heart for anger, passion or irony; its whole character is gentleness."
   ],
   "contexts": [
-    { "label": "In texting", "body": "Among friends it works as a tender sign-off. “You did so well today 🩵” and “get some rest 🩵” show care without drama. It is a good choice for comforting someone, since it feels calm instead of intense. Friends who color-code their chats often give light blue to the quiet, easygoing member of the group." },
-    { "label": "In captions", "body": "This is where the emoji is busiest. It closes captions on beach trips, ski holidays, cloudless skies and blue outfits, and it sits in bios as a pastel accent. Paired with 🫧 or ☁️ it signals a fresh, clean, dreamy look. In these posts it is decoration that happens to be heart-shaped." },
-    { "label": "From a crush", "body": "A light blue heart from someone you like is sweet but not a strong romantic signal. It shows comfort and fondness. Many people use it as their everyday heart because it is pretty, so the surrounding words carry the real information. Pink or red would be the clearer flirt." },
-    { "label": "For pride and teams", "body": "In June and on transgender awareness days, the light blue heart appears with pink and white to form the trans flag. On match days it marks support for clubs and countries in sky blue. Both uses depend on the companion hearts to make the reference clear." }
+    {
+      "label": "In texting",
+      "body": "Among friends it works as a tender sign-off. “You did so well today 🩵” and “get some rest 🩵” show care without drama. It is a good choice for comforting someone, since it feels calm instead of intense. Friends who color-code their chats often give light blue to the quiet, easygoing member of the group."
+    },
+    {
+      "label": "In captions",
+      "body": "This is where the emoji is busiest. It closes captions on beach trips, ski holidays, cloudless skies and blue outfits, and it sits in bios as a pastel accent. Paired with 🫧 or ☁️ it signals a fresh, clean, dreamy look. In these posts it is decoration that happens to be heart-shaped."
+    },
+    {
+      "label": "For baby news",
+      "body": "Pastel blue has long been tied to baby boys in English-speaking countries, so 🩵 turns up in birth announcements, baby showers and gender reveals, often next to 🍼 or 👶. Families also use it for nursery photos and first-birthday posts. It is not limited to boys, and many parents simply like its softness, but in a reveal post it usually means “it's a boy.”"
+    },
+    {
+      "label": "For pride and teams",
+      "body": "In June and on transgender awareness days, the light blue heart appears with pink and white to form the trans flag. On match days it marks support for clubs and countries in sky blue. Both uses depend on the companion hearts to make the reference clear."
+    }
   ],
   "examples": [
-    { "text": "It's a boy! 🩵", "meaning": "A birth or gender-reveal announcement using the traditional baby-blue color." },
-    { "text": "Water was unreal today 🩵🌊", "meaning": "The heart matches the pale blue sea in a vacation photo." },
-    { "text": "Take it easy tonight, you earned it 🩵", "meaning": "Gentle care and reassurance for a tired friend." },
-    { "text": "Vamos Argentina 🩵🤍🩵", "meaning": "Support for Argentina, echoing the stripes of the national shirt and flag." },
-    { "text": "Missing you a little extra today 🩵", "meaning": "Soft, wistful affection for someone far away." },
-    { "text": "First snow 🩵❄️", "meaning": "A wintry caption where the heart supplies the icy color." }
+    {
+      "text": "It's a boy! 🩵",
+      "meaning": "A birth or gender-reveal announcement using the traditional baby-blue color."
+    },
+    {
+      "text": "Water was unreal today 🩵🌊",
+      "meaning": "The heart matches the pale blue sea in a vacation photo."
+    },
+    {
+      "text": "Take it easy tonight, you earned it 🩵",
+      "meaning": "Gentle care and reassurance for a tired friend."
+    },
+    {
+      "text": "Vamos Argentina 🩵🤍🩵",
+      "meaning": "Support for Argentina, echoing the stripes of the national shirt and flag."
+    },
+    {
+      "text": "Missing you a little extra today 🩵",
+      "meaning": "Soft, wistful affection for someone far away."
+    },
+    {
+      "text": "First snow 🩵❄️",
+      "meaning": "A wintry caption where the heart supplies the icy color."
+    }
   ],
   "combos": [
-    { "combo": "🩵🩷🤍🩷🩵", "meaning": "The transgender pride flag rendered in hearts." },
-    { "combo": "🩵☁️", "meaning": "Dreamy, sky-themed calm; daydreams and peaceful days." },
-    { "combo": "🩵🫧", "meaning": "Clean, fresh aesthetic, common in skincare and self-care posts." },
-    { "combo": "🩵🤍", "meaning": "Winter tones, or the colors of a sky-blue-and-white team or flag." }
+    {
+      "combo": "🩵🩷🤍🩷🩵",
+      "meaning": "The transgender pride flag rendered in hearts."
+    },
+    {
+      "combo": "🩵☁️",
+      "meaning": "Dreamy, sky-themed calm; daydreams and peaceful days."
+    },
+    {
+      "combo": "🩵🫧",
+      "meaning": "Clean, fresh aesthetic, common in skincare and self-care posts."
+    },
+    {
+      "combo": "🩵🤍",
+      "meaning": "Winter tones, or the colors of a sky-blue-and-white team or flag."
+    }
   ],
   "confusedWith": [
-    { "slug": "blue-heart", "difference": "💙 is the darker, older blue heart associated with loyalty, trust and “bro” friendship. 🩵 is paler and softer, favored for aesthetics and gentle moods. Senders who care about matching a color exactly now choose between them deliberately." },
-    { "slug": "white-heart", "difference": "🤍 is colorless and often tied to purity, minimalism and sympathy. 🩵 has a similar softness but adds a cool, cheerful tint, which keeps it out of most condolence messages." },
-    { "slug": "pink-heart", "difference": "🩷 was released in the same batch and is its warm counterpart: cute and sweet where light blue is calm and cool. The two are frequently used together, including in the trans flag sequence." }
+    {
+      "slug": "blue-heart",
+      "difference": "💙 is the darker, older blue heart associated with loyalty, trust and “bro” friendship. 🩵 is paler and softer, favored for aesthetics and gentle moods. Senders who care about matching a color exactly now choose between them deliberately."
+    },
+    {
+      "slug": "white-heart",
+      "difference": "🤍 is colorless and often tied to purity, minimalism and sympathy. 🩵 has a similar softness but adds a cool, cheerful tint, which keeps it out of most condolence messages."
+    },
+    {
+      "slug": "pink-heart",
+      "difference": "🩷 was released in the same batch and is its warm counterpart: cute and sweet where light blue is calm and cool. The two are frequently used together, including in the trans flag sequence."
+    }
   ],
   "avoid": [
     "Do not expect it to communicate romantic interest by itself; it is too mild for that.",
@@ -41,11 +92,34 @@
   ],
   "design": "A solid heart in pale sky blue, matching the outline of the other colored hearts. Vendors differ slightly, with some versions closer to cyan or powder blue, but all are clearly lighter than 💙. Because it only dates to Emoji 15.0, devices and apps that have not been updated in several years cannot display it and substitute a placeholder.",
   "faqs": [
-    { "q": "What separates 🩵 from 💙?", "a": "Shade and tone. The dark blue heart suggests trust, loyalty and dependable friendship. The light blue heart feels softer and more decorative and is picked for pastel themes, calm moods and sky or water colors. Neither is strongly romantic." },
-    { "q": "What does 🩵 mean from a girl?", "a": "Usually gentle friendliness or a liking for the color. It is a popular aesthetic heart, so she may use it with everyone. If she is comforting you or congratulating you with it, take it as sincere, low-key care." },
-    { "q": "What does 🩵 mean from a guy?", "a": "It tends to mean the same soft, friendly affection. Some men choose it because it feels less loaded than red. It can also point to a sky-blue team, so a football context changes the reading completely." },
-    { "q": "When was the light blue heart added?", "a": "It was approved in 2022 in Emoji 15.0, the same release that brought the pink and grey hearts. A light blue heart had been widely requested because the original blue was too dark for many uses." },
-    { "q": "Does the light blue heart have a meaning in pride flags?", "a": "By itself, no. In the sequence 🩵🩷🤍🩷🩵 it represents the transgender flag, whose stripes are light blue, pink and white. People use that row of hearts to show trans identity or support." }
+    {
+      "q": "What separates 🩵 from 💙?",
+      "a": "Shade and tone. The dark blue heart suggests trust, loyalty and dependable friendship. The light blue heart feels softer and more decorative and is picked for pastel themes, calm moods and sky or water colors. Neither is strongly romantic."
+    },
+    {
+      "q": "Why do I see a box instead of 🩵?",
+      "a": "Your device or app does not support Emoji 15.0 yet. The light blue heart was approved in 2022 and reached most phones in 2023, so older operating systems, and apps that ship their own emoji fonts, show an empty box or a question mark. Updating the system or the app usually fixes it."
+    },
+    {
+      "q": "Is 🩵 a calm heart or a sad one?",
+      "a": "Calm, mostly. Its pale shade suggests clear skies and water, so people use it for peaceful, gentle feelings and soft aesthetics. It is not a sadness symbol the way 💔 is, though some people pair it with rain or 🥺 for a quiet, wistful mood."
+    },
+    {
+      "q": "When was the light blue heart added?",
+      "a": "It was approved in 2022 in Emoji 15.0, the same release that brought the pink and grey hearts. A light blue heart had been widely requested because the original blue was too dark for many uses."
+    },
+    {
+      "q": "Does the light blue heart have a meaning in pride flags?",
+      "a": "By itself, no. In the sequence 🩵🩷🤍🩷🩵 it represents the transgender flag, whose stripes are light blue, pink and white. People use that row of hearts to show trans identity or support."
+    }
   ],
-  "related": ["blue-heart", "pink-heart", "white-heart", "grey-heart", "cloud", "snowflake"]
+  "related": [
+    "blue-heart",
+    "pink-heart",
+    "white-heart",
+    "grey-heart",
+    "cloud",
+    "snowflake"
+  ],
+  "updated": "2026-12-19"
 }

@@ -1,5 +1,6 @@
 {
   "slug": "speaking-head",
+  "updated": "2026-12-19",
   "title": "Speaking Head Emoji 🗣️ Meaning: Say It Louder (🗣️🔥 Too)",
   "description": "The speaking head emoji 🗣️ is a shouting silhouette: speaking up, saying it louder, or yapping too much. With fire (🗣️🔥) it hypes a statement.",
   "summary": "🗣️ shows a head in profile with lines coming from its mouth. It means speaking, announcing or shouting: “say it louder,” “listen up,” or “people are talking.” Repeated with fire, as in 🗣️🗣️🔥🔥, it hypes up a statement as true or iconic. It can also tease someone for talking too much.",
@@ -20,7 +21,7 @@
     },
     {
       "label": "In sports",
-      "body": "Fans attach 🗣️ to trash talk, bold predictions and viral press-conference quotes. A player who “let his game do the 🗣️” answered critics on the field. After a win, a row of speaking heads means “say it with your chest,” daring doubters to repeat what they said before. It thrives wherever confidence is loud."
+      "body": "Fans attach 🗣️ to trash talk, bold predictions and viral press-conference quotes. After a win, a row of speaking heads means “say it with your chest,” daring doubters to repeat what they said before. It thrives wherever confidence is loud."
     },
     {
       "label": "At work",
@@ -28,93 +29,35 @@
     }
   ],
   "examples": [
-    {
-      "text": "🗣️ Normalize leaving the party when you’re tired",
-      "meaning": "Announcing an opinion loudly, as though addressing a crowd."
-    },
-    {
-      "text": "“I’m not here to make friends” 🗣️🗣️🔥🔥",
-      "meaning": "Hyping a quote as bold or iconic, possibly with irony."
-    },
-    {
-      "text": "Say it louder for the people in the back 🗣️",
-      "meaning": "Strongly agreeing and wanting the point repeated."
-    },
-    {
-      "text": "Somebody’s been 🗣️ about my business",
-      "meaning": "Accusing someone of gossiping."
-    },
-    {
-      "text": "He’s been 🗣️ for 40 minutes straight",
-      "meaning": "Complaining that someone will not stop talking."
-    },
-    {
-      "text": "Spanish practice tonight 🗣️🇪🇸",
-      "meaning": "Literal reference to speaking a language."
-    }
+    { "text": "🗣️ Normalize leaving the party when you’re tired", "meaning": "Announcing an opinion loudly, as though addressing a crowd." },
+    { "text": "“I’m not here to make friends” 🗣️🗣️🔥🔥", "meaning": "Hyping a quote as bold or iconic, possibly with irony." },
+    { "text": "Say it louder for the people in the back 🗣️", "meaning": "Strongly agreeing and wanting the point repeated." },
+    { "text": "Somebody’s been 🗣️ about my business", "meaning": "Accusing someone of gossiping." },
+    { "text": "He’s been 🗣️ for 40 minutes straight", "meaning": "Complaining that someone will not stop talking." },
+    { "text": "Spanish practice tonight 🗣️🇪🇸", "meaning": "Literal reference to speaking a language." }
   ],
   "combos": [
-    {
-      "combo": "🗣️🔥",
-      "meaning": "Hyping up words as powerful, true or “spitting fire.”"
-    },
-    {
-      "combo": "🗣️💯",
-      "meaning": "What was said is completely right."
-    },
-    {
-      "combo": "🗣️📢",
-      "meaning": "A loud public announcement."
-    },
-    {
-      "combo": "🗣️👂",
-      "meaning": "Speaking and listening; a conversation or “hear me out.”"
-    }
+    { "combo": "🗣️🔥", "meaning": "Hyping up words as powerful, true or “spitting fire.”" },
+    { "combo": "🗣️💯", "meaning": "What was said is completely right." },
+    { "combo": "🗣️📢", "meaning": "A loud public announcement." },
+    { "combo": "🗣️👂", "meaning": "Speaking and listening; a conversation or “hear me out.”" }
   ],
   "confusedWith": [
-    {
-      "slug": "bust-in-silhouette",
-      "difference": "👤 is a silent silhouette used for a user profile, an anonymous person or a guest. 🗣️ has sound lines at the mouth and is all about speech."
-    },
-    {
-      "slug": "megaphone",
-      "difference": "📣 is a cheering megaphone for announcements and rallying support. 🗣️ is a person’s own voice, which makes it better for opinions, gossip and hype."
-    },
-    {
-      "slug": "speech-balloon",
-      "difference": "💬 stands for messages, comments and chat in general. 🗣️ implies talking out loud, often loudly, with far more attitude. One is a chat bubble on a screen, the other a voice in a room."
-    }
+    { "slug": "bust-in-silhouette", "difference": "👤 is a silent silhouette used for a user profile, an anonymous person or a guest. 🗣️ has sound lines at the mouth and is all about speech." },
+    { "slug": "megaphone", "difference": "📣 is a cheering megaphone for announcements and rallying support. 🗣️ is a person’s own voice, which makes it better for opinions, gossip and hype." },
+    { "slug": "speech-balloon", "difference": "💬 stands for messages, comments and chat in general. 🗣️ implies talking out loud, often loudly, with far more attitude. One is a chat bubble on a screen, the other a voice in a room." }
   ],
   "avoid": [
-    "Do not aim it at someone sharing something personal, where implying they talk too much is hurtful.",
+    "Aimed at someone sharing something personal, 🗣️ implies they talk too much and stings.",
     "Avoid spamming 🗣️🔥 on serious or tragic posts, since the format is associated with jokes.",
     "Skip the meme use with audiences unlikely to know it, who may read it as shouting at them."
   ],
-  "design": "The glyph is a head and shoulders in side profile, shown as a solid silhouette in a single dark color such as navy, gray or black, with three short lines radiating from the mouth to indicate sound. Most platforms face it to the right. It has no facial features and no skin tone or gender variants.",
+  "design": "The glyph is a head and shoulders in side profile, shown as a solid silhouette in a single dark color such as navy, gray or black, with three short lines radiating from the mouth to indicate sound. The direction it faces varies by platform. It has no facial features and no skin tone or gender variants.",
   "faqs": [
-    {
-      "q": "What does 🗣️🔥 mean?",
-      "a": "It means someone is “spitting fire,” saying something impressive, true or bold. People comment it to hype a quote or lyric. It is frequently ironic, used to celebrate an utterly ordinary statement as if it were profound, which is a big part of its humor."
-    },
-    {
-      "q": "What does 🗣️ mean on TikTok?",
-      "a": "It usually signals hype or emphasis: “say it louder” or “he’s speaking facts.” Stacked with flames, it is a meme reaction to bold statements. It can also poke fun at someone for yapping. The tone is loud and often joking."
-    },
-    {
-      "q": "Does 🗣️ mean someone talks too much?",
-      "a": "Sometimes. In phrases like “all 🗣️, no action” or when used about a person who will not be quiet, it criticizes excessive talking or gossip. In other cases it encourages speaking up. Read the words around it to know which."
-    },
-    {
-      "q": "How do 🗣️ and 👤 differ?",
-      "a": "Both are silhouettes, but 👤 is a still bust with no sound, used as a generic person or account icon. 🗣️ is in profile with lines from the mouth, showing the person is speaking or shouting."
-    }
+    { "q": "What does 🗣️🔥 mean?", "a": "It means someone is “spitting fire,” saying something impressive, true or bold. People comment it to hype a quote or lyric. It is frequently ironic, used to celebrate an utterly ordinary statement as if it were profound, which is a big part of its humor." },
+    { "q": "What does 🗣️ mean on TikTok?", "a": "It usually signals hype or emphasis: “say it louder” or “he’s speaking facts.” Stacked with flames, it is a meme reaction to bold statements. It can also poke fun at someone for yapping. The tone is loud and often joking." },
+    { "q": "Does 🗣️ mean someone talks too much?", "a": "Sometimes. In phrases like “all 🗣️, no action” or when used about a person who will not be quiet, it criticizes excessive talking or gossip. In other cases it encourages speaking up. Read the words around it to know which." },
+    { "q": "How do 🗣️ and 👤 differ?", "a": "Both are silhouettes, but 👤 is a still bust with no sound, used as a generic person or account icon. 🗣️ is in profile with lines from the mouth, showing the person is speaking or shouting." }
   ],
-  "related": [
-    "megaphone",
-    "speech-balloon",
-    "fire",
-    "hundred-points",
-    "bust-in-silhouette",
-    "microphone"
-  ]
+  "related": ["megaphone", "speech-balloon", "fire", "hundred-points", "bust-in-silhouette", "microphone"]
 }

@@ -1,5 +1,6 @@
 {
   "slug": "red-heart",
+  "updated": "2026-12-19",
   "title": "Red Heart Emoji ❤️ Meaning: Love, Likes and Everything Else",
   "description": "The ❤️ red heart emoji means love, but it also works as a like, a thank-you and a sign-off. Learn what it means from a crush, a friend or on Snapchat.",
   "summary": "The ❤️ red heart emoji means love in its plainest form. It is the default heart for romance, family and close friends, and it also serves as a quick reaction that says “I like this,” “thank you” or “I care,” depending on who is sending it.",
@@ -10,42 +11,115 @@
     "Generational habits differ a little. Older texters tend to use the red heart freely with family and friends. Many younger users keep it for partners and close relationships and choose 🫶, 🤍 or 🩷 for casual warmth, partly because red can feel too serious. Neither group is wrong; it is worth noticing which convention the other person follows."
   ],
   "contexts": [
-    { "label": "From a crush", "body": "A red heart from someone you are interested in is encouraging but not conclusive. Look at where it sits. Alone, after a personal message or late at night, it leans romantic. As a tap-back on a photo or tacked onto “thanks ❤️,” it may only be friendliness. Repetition matters: one heart could be habit, while a pattern of them aimed only at you rarely is." },
-    { "label": "With family and friends", "body": "This is where the emoji is at its least complicated. “Love you ❤️” from a mother, “so proud of you ❤️” from a best friend and “get well soon ❤️” in a group chat all mean what they say. Nobody reads romance into these, and withholding the heart from relatives who expect it can seem cold." },
-    { "label": "On Snapchat", "body": "Snapchat assigns it a specific meaning in the friends list. A ❤️ beside a name shows that you and that person have been each other's number one best friend for two weeks in a row. It replaces the yellow heart, which marks the start of that mutual status, and it is tracked by the app, not chosen by either user." },
-    { "label": "At work", "body": "As a reaction to an announcement, a baby photo or a kind message in a team channel, a red heart is normal in most offices. Typed directly to one colleague, it is more personal and depends on the relationship. When in doubt, a thumbs-up or a thank-you in words keeps things simple." }
+    {
+      "label": "From a crush",
+      "body": "A red heart from someone you are interested in is encouraging but not conclusive. Look at where it sits. Alone, after a personal message or late at night, it leans romantic. As a tap-back on a photo or tacked onto “thanks ❤️,” it may only be friendliness. Repetition matters: one heart could be habit, while a pattern of them aimed only at you rarely is."
+    },
+    {
+      "label": "With family and friends",
+      "body": "This is where the emoji is at its least complicated. “Love you ❤️” from a mother, “so proud of you ❤️” from a best friend and “get well soon ❤️” in a group chat all mean what they say. Nobody reads romance into these, and withholding the heart from relatives who expect it can seem cold."
+    },
+    {
+      "label": "On Snapchat",
+      "body": "Snapchat assigns it a specific meaning in the friends list. A ❤️ beside a name shows that you and that person have been each other's number one best friend for two weeks in a row. It replaces the yellow heart, which marks the start of that mutual status, and it is tracked by the app, not chosen by either user."
+    },
+    {
+      "label": "At work",
+      "body": "As a reaction to an announcement, a baby photo or a kind message in a team channel, a red heart is normal in most offices. Typed directly to one colleague, it is more personal and depends on the relationship. When in doubt, a thumbs-up or a thank-you in words keeps things simple."
+    }
   ],
   "examples": [
-    { "text": "Goodnight, love you ❤️", "meaning": "A sincere expression of love to a partner or family member." },
-    { "text": "Thank you so much for today ❤️", "meaning": "Warm gratitude; affectionate, and not necessarily romantic." },
-    { "text": "Happy birthday Dad ❤️", "meaning": "Family love in a birthday greeting." },
-    { "text": "You always know what to say ❤️", "meaning": "Appreciation that could be friendly or flirtatious depending on who sends it." },
-    { "text": "❤️", "meaning": "Sent alone, usually “I love this,” “I love you” or a gentle way to close the conversation." },
-    { "text": "Thinking of you all ❤️", "meaning": "Support and sympathy for people going through a hard time." }
+    {
+      "text": "Goodnight, love you ❤️",
+      "meaning": "A sincere expression of love to a partner or family member."
+    },
+    {
+      "text": "Thank you so much for today ❤️",
+      "meaning": "Warm gratitude; affectionate, and not necessarily romantic."
+    },
+    {
+      "text": "Happy birthday Dad ❤️",
+      "meaning": "Family love in a birthday greeting."
+    },
+    {
+      "text": "You always know what to say ❤️",
+      "meaning": "Appreciation that could be friendly or flirtatious depending on who sends it."
+    },
+    {
+      "text": "❤️",
+      "meaning": "Sent alone, usually “I love this,” “I love you” or a gentle way to close the conversation."
+    },
+    {
+      "text": "Thinking of you all ❤️",
+      "meaning": "Support and sympathy for people going through a hard time."
+    }
   ],
   "combos": [
-    { "combo": "❤️❤️❤️", "meaning": "Extra emphasis; overflowing affection or enthusiastic approval of a post." },
-    { "combo": "🥺❤️", "meaning": "Touched and grateful, as in “that's so sweet of you.”" },
-    { "combo": "❤️🙏", "meaning": "Heartfelt thanks, or love and prayers sent in a difficult moment." },
-    { "combo": "😘❤️", "meaning": "A kiss and love, typical between partners at the end of a chat." }
+    {
+      "combo": "❤️❤️❤️",
+      "meaning": "Extra emphasis; overflowing affection or enthusiastic approval of a post."
+    },
+    {
+      "combo": "🥺❤️",
+      "meaning": "Touched and grateful, as in “that's so sweet of you.”"
+    },
+    {
+      "combo": "❤️🙏",
+      "meaning": "Heartfelt thanks, or love and prayers sent in a difficult moment."
+    },
+    {
+      "combo": "😘❤️",
+      "meaning": "A kiss and love, typical between partners at the end of a chat."
+    }
   ],
   "confusedWith": [
-    { "slug": "heart-suit", "difference": "♥️ is the playing-card suit. It looks similar on some screens but belongs with ♠️ ♦️ ♣️ and is meant for card games. People who send it as a love heart are understood, though it is flatter and darker in several designs." },
-    { "slug": "pink-heart", "difference": "🩷 is lighter in every sense: cute, sweet and safe for friends. ❤️ is the stronger statement. If you are unsure whether red would be too much, pink is the usual retreat." },
-    { "slug": "heart-exclamation", "difference": "❣️ is a heart used as an exclamation mark, a decorative way to end an emphatic sentence. It adds flourish. The red heart carries the feeling itself." }
+    {
+      "slug": "heart-suit",
+      "difference": "♥️ is the playing-card suit. It looks similar on some screens but belongs with ♠️ ♦️ ♣️ and is meant for card games. People who send it as a love heart are understood, though it is flatter and darker in several designs."
+    },
+    {
+      "slug": "pink-heart",
+      "difference": "🩷 is lighter in every sense: cute, sweet and safe for friends. ❤️ is the stronger statement. If you are unsure whether red would be too much, pink is the usual retreat."
+    },
+    {
+      "slug": "heart-exclamation",
+      "difference": "❣️ is a heart used as an exclamation mark, a decorative way to end an emphatic sentence. It adds flourish. The red heart carries the feeling itself."
+    }
   ],
   "avoid": [
     "Think twice before sending it to someone who has shown romantic interest you do not share, since it can be taken as encouragement.",
     "Do not rely on a lone ❤️ as your whole reply to serious or detailed news; it can look like you did not read the message.",
     "Skip it in formal emails and first contacts with clients."
   ],
-  "design": "A solid, symmetrical red heart. Vendors differ only in shade and finish: Apple's is glossy with a slight gradient, others are flat. The character predates emoji as a printing ornament, and its official Unicode name is “heavy black heart,” where “black” means filled in, not the color. It needs an invisible variation selector to appear in color, which is why it occasionally shows up as a small black text symbol.",
+  "design": "A solid, symmetrical red heart. Designs differ only in shade and finish, from flat red to glossy with a soft highlight. The character predates emoji as a printing ornament, and its official Unicode name is “heavy black heart,” where “black” means filled in, not the color. It needs an invisible variation selector to appear in color, which is why it occasionally shows up as a small black text symbol.",
   "faqs": [
-    { "q": "What does ❤️ mean from a guy?", "a": "It depends on how he normally texts. If he uses hearts with everyone, it is friendly warmth. If he is sparing with emojis and sends you a red heart after a personal conversation, he is probably showing romantic interest or real affection. Look for a pattern over several messages." },
-    { "q": "What does ❤️ mean from a girl?", "a": "Many women send red hearts to friends as routinely as a smile, so one heart proves little. It leans romantic when it comes with compliments, private jokes, or messages meant only for you. Among close female friends it simply means love and support." },
-    { "q": "Why does my red heart show up huge and beating on WhatsApp?", "a": "WhatsApp enlarges a red heart that is sent with no other text and animates it with a pulse. It is a built-in effect, not something the sender added, and the heart returns to normal size when it is part of a longer message." },
-    { "q": "Is it okay to send a red heart to a friend?", "a": "Yes. Friends exchange it constantly, especially in moments of thanks, celebration or comfort. If you worry it could be misread by one particular friend, a different color such as 💛 or 🤍 sends the same warmth with less romantic charge." },
-    { "q": "❤️ vs the other heart colors: what is the difference?", "a": "Red is the baseline for love and is the most romantic. The other colors borrow its affection and add a shade of meaning: yellow for friendship, blue for loyalty, black for dark humor or grief, white for softness and sympathy, and so on." }
+    {
+      "q": "What does ❤️ mean from a guy or girl?",
+      "a": "It depends on how they normally text. If they put hearts on everything, it is friendly warmth. If they are sparing with emojis and send you a red heart after a personal conversation, it probably signals romantic interest or real affection. Compliments, private jokes and a pattern over several messages matter more than one heart."
+    },
+    {
+      "q": "Is a ❤️ on Instagram the same as a like?",
+      "a": "On posts, yes: double-tapping a photo or tapping the heart icon is Instagram's like, and it appears as a red heart. In direct messages, a ❤️ reaction on a message, added by double-tapping or long-pressing it, works more like \"loved this\" and is a quick way to acknowledge a message without replying."
+    },
+    {
+      "q": "Why does my red heart show up huge and beating on WhatsApp?",
+      "a": "WhatsApp enlarges a red heart that is sent with no other text and animates it with a pulse. It is a built-in effect, not something the sender added, and the heart returns to normal size when it is part of a longer message."
+    },
+    {
+      "q": "Is it okay to send a red heart to a friend?",
+      "a": "Yes. Friends exchange it constantly, especially in moments of thanks, celebration or comfort. If you worry it could be misread by one particular friend, a different color such as 💛 or 🤍 sends the same warmth with less romantic charge."
+    },
+    {
+      "q": "❤️ vs the other heart colors: what is the difference?",
+      "a": "Red is the baseline for love and is the most romantic. The other colors borrow its affection and add a shade of meaning: yellow for friendship, blue for loyalty, black for dark humor or grief, white for softness and sympathy, and so on."
+    }
   ],
-  "related": ["pink-heart", "two-hearts", "sparkling-heart", "smiling-face-with-hearts", "face-blowing-a-kiss", "broken-heart"]
+  "related": [
+    "pink-heart",
+    "two-hearts",
+    "sparkling-heart",
+    "smiling-face-with-hearts",
+    "face-blowing-a-kiss",
+    "broken-heart"
+  ]
 }

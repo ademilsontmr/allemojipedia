@@ -3,6 +3,7 @@ title: "Emoji Skin Tones Explained: How They Work and Etiquette"
 description: "How the five emoji skin tones work as modifiers, which emojis support them, how to set a default on iPhone, Android, Windows and Slack, and the etiquette."
 excerpt: "The five skin tone modifiers, the emojis that accept them, how to set a default on every major platform, and honest answers to the etiquette questions."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "How-to"
 heroEmoji: "👋"
 keyTakeaways:
@@ -31,7 +32,7 @@ keywords:
   - "default skin tone emoji"
 ---
 
-Emoji skin tones are five modifier characters that attach to a human emoji and recolor it from the default yellow to one of five shades, from light to dark. They were added to the Unicode Standard in 2015, they work on every major platform, and you pick one by long-pressing an emoji (phones) or choosing a default in the emoji picker (Windows, Slack, Discord, Teams). The rest of this guide covers how the system actually works, where it does not apply, and how to handle the etiquette questions people quietly worry about.
+Emoji skin tones are five modifier characters that attach to a human emoji and recolor it from the default yellow to one of five shades, from light to dark. They were added to the Unicode Standard in 2015, they work on every major platform, and you pick one by long-pressing an emoji (phones) or choosing a default in the emoji picker (Windows, Slack, Discord, Teams).
 
 ## Where the five tones come from
 
@@ -47,7 +48,7 @@ The Fitzpatrick scale has six types, but Unicode has five modifiers because the 
 | Medium-dark skin tone | Type 5 | U+1F3FE | 👋🏾 | `:skin-tone-5:` |
 | Dark skin tone | Type 6 | U+1F3FF | 👋🏿 | `:skin-tone-6:` |
 
-The names in the first column are the official short names from CLDR, the Unicode project that supplies emoji names to operating systems. They are also what a screen reader announces, as covered in the guide to [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/).
+The names in the first column are the official short names from CLDR, the Unicode project that supplies emoji names to operating systems. They are also the names assistive technology reads aloud (see [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/)).
 
 ### Why the default is yellow
 
@@ -72,7 +73,7 @@ Emojis made of several people are more complicated. The mixed-tone handshake �
 
 ## Which emojis accept a skin tone and which do not
 
-More than a hundred base emojis accept modifiers. The rule of thumb: if it shows human skin and depicts one person or one body part, it probably takes a tone.
+More than a hundred base emojis accept modifiers. In general, if it shows human skin and depicts one person or one body part, it probably takes a tone.
 
 **Emojis that support tones**
 
@@ -91,7 +92,7 @@ More than a hundred base emojis accept modifiers. The rule of thumb: if it shows
 - A few figures where skin barely shows, such as the skier and the fencer
 - Family groups with children
 
-Two pair emojis, people with bunny ears and people wrestling, went without tone options for years. Emoji 17.0 added them, but whether you see those depends on how recent your operating system is.
+Two pair emojis, people with bunny ears and people wrestling, went without tone options for years. Emoji 17.0, the emoji set on phones today, added them, but whether you see those depends on how recent your operating system is.
 
 ### Mixed tones in pairs and groups
 
@@ -168,12 +169,8 @@ Company accounts are different. A brand is not a person and has no skin, so the 
 
 **I cannot find a tone option for a particular emoji.** It probably does not accept one. Check the lists above: faces, creatures and families are the usual surprises.
 
-## Quick reference: choosing well
+## Putting it together
 
-- Yellow means "generic," and it is always acceptable.
-- Your own tone is always acceptable too. You do not owe anyone an explanation for either choice.
-- Stay consistent within a workplace or group chat.
-- Use another tone only to depict a specific other person, never to imitate or tease.
-- For brand and company accounts, default to yellow unless artwork deliberately shows a range of people.
-- When sending to people on older phones, avoid mixed-tone pair emojis, which are the first to break.
-- If the meaning of the gesture itself is what you are unsure about, the tone will not rescue it; check [hand gesture meanings](/blog/hand-gesture-emojis-meaning/) first.
+Picture a new job. On day one you open Slack, set the skin tone default once (your own tone or yellow, whichever you would use with friends) and stop thinking about it. When a teammate posts a launch announcement, you add a [clapping hands](/emojis/clapping-hands/) reaction from the picker rather than clicking theirs, so it carries your choice. Later you text a photo of a cousin to your family and describe her with a waving hand in her tone, which is depiction, not imitation. And when the company newsletter you help write needs a thumbs up, it gets the yellow one, because the brand has no skin.
+
+Each of those decisions follows from two facts covered above: a tone is just a color modifier added to a base emoji, and people read it as a statement about the sender. If what still worries you is the gesture itself rather than its color, the tone will not rescue it; the guide to [hand gesture meanings](/blog/hand-gesture-emojis-meaning/) covers that side.

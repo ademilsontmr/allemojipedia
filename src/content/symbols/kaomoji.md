@@ -6,6 +6,7 @@ lead: "Kaomoji are Japanese-style text faces like (^_^) and (╥﹏╥), built f
 hero: "(^_^)"
 keywords: ["kaomoji", "kaomoji copy and paste", "japanese emoticons", "text faces"]
 published: "2026-11-24"
+updated: "2026-12-19"
 sets:
   - id: "happy"
     title: "Happy kaomoji"
@@ -109,9 +110,9 @@ If you are choosing between a text face and a picture, these pairs say roughly t
 
 Online slang shifts the meaning of crying faces in particular: younger users often send 😭 for laughing, and the same can happen with (╥﹏╥). The [Gen Z emoji slang guide](/blog/gen-z-emoji-slang/) covers those shifts.
 
-## How to type kaomoji without copy and paste
+## Keyboards with kaomoji built in
 
-Copying from this page is the fastest route, but several devices have kaomoji built in.
+Several devices have kaomoji built in, and the rest can store your favorites as shortcuts.
 
 - **Windows 10 and 11:** press the Windows key and the period key together to open the emoji panel. One of its tabs holds kaomoji, grouped by mood. Click a face to insert it.
 - **Chromebook:** the emoji picker includes an emoticons section next to emoji and symbols. The [Chromebook emoji guide](/blog/how-to-do-emojis-on-chromebook/) shows how to open it.

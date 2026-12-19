@@ -6,6 +6,7 @@ lead: "Every heart in one place: plain text hearts such as ♡ ♥ ❥ ღ that 
 hero: "♡"
 keywords: ["heart copy and paste", "heart symbols", "heart symbol copy and paste", "text heart"]
 published: "2026-11-24"
+updated: "2026-12-19"
 sets:
   - id: "text-hearts"
     title: "Text hearts"
@@ -59,26 +60,9 @@ If you need a wider choice of plain characters beyond hearts, the [text symbols]
 
 ## What heart colors usually signal
 
-Heart colors are conventions, not rules. The person reading your message brings their own habits, and meanings shift between friend groups, fandoms and platforms. Still, some patterns are common enough to be useful:
+Heart colors are conventions, not rules, and they shift between friend groups, fandoms and platforms. In broad strokes, ❤️ is love and the default for most people, 🩷 and 🩵 are softer affection, 💛 leans toward friendship, 🖤 toward dark humor or minimalist style, and 💔 is heartbreak. The full color-by-color breakdown, with example messages, is in our [heart emoji colors guide](/blog/heart-emoji-colors-meaning/).
 
-| Heart | Common use |
-|---|---|
-| ❤️ | Love, romance, strong thanks; the default heart for most people |
-| 🩷 | Sweet, soft affection; crushes and cute aesthetics |
-| 🧡 | Warmth and care without the weight of red |
-| 💛 | Friendship, happiness, sunshine |
-| 💚 | Nature, growth, health; sometimes a joke about jealousy |
-| 💙 | Calm, trust, loyalty; also team and brand colors |
-| 🩵 | Gentle, airy affection; a softer blue |
-| 💜 | Compassion and closeness; popular in fandoms |
-| 🤎 | Warmth, coziness, earthy aesthetics |
-| 🖤 | Dark humor, grief, goth or minimalist style |
-| 🩶 | Muted, low-key affection |
-| 🤍 | Clean, calm, pure; minimalist bios |
-| 💔 | Heartbreak, disappointment, playful sadness |
-| ❤️‍🔥 | Passion, intense love, something exciting |
-
-Each heart has its own page with the name, keywords and how people use it: the [red heart](/emojis/red-heart/), [pink heart](/emojis/pink-heart/), [green heart](/emojis/green-heart/), [blue heart](/emojis/blue-heart/), [purple heart](/emojis/purple-heart/), [black heart](/emojis/black-heart/), [white heart](/emojis/white-heart/), [broken heart](/emojis/broken-heart/) and [heart on fire](/emojis/heart-on-fire/). For a full comparison of every color and variant, read the [heart emoji colors guide](/blog/heart-emoji-colors-meaning/). If someone sent you a heart and you are not sure what they meant, [what does this emoji mean](/what-does-this-emoji-mean/) lets you look up any emoji by pasting it.
+Each heart also has its own page: the [red heart](/emojis/red-heart/), [pink heart](/emojis/pink-heart/), [green heart](/emojis/green-heart/), [blue heart](/emojis/blue-heart/), [purple heart](/emojis/purple-heart/), [black heart](/emojis/black-heart/), [white heart](/emojis/white-heart/), [broken heart](/emojis/broken-heart/) and [heart on fire](/emojis/heart-on-fire/). If someone sent you a heart and you are not sure what they meant, [what does this emoji mean](/what-does-this-emoji-mean/) looks up any emoji you paste.
 
 Text hearts do not carry color meanings at all. ♡ and ♥ say "heart" and nothing more, which makes them a safe choice when you want a friendly sign-off without picking a color.
 
@@ -90,13 +74,13 @@ Two newer hearts carry a story. ❤️‍🩹, the mending heart, is a bandaged 
 
 [Heart hands](/emojis/heart-hands/) 🫶 has become a common way to say thank you or "love this" without sounding romantic. The faces 😍, 🥰 and 😘 cover adoring, warm and kissing reactions, and 💌 is a love letter for anything from a valentine to a heartfelt note.
 
-## How to type a heart without copy and paste
+## Typing hearts straight from your keyboard
 
-Copying is the quickest way, but every major device can type hearts directly.
+Every major device can type hearts directly:
 
 - **iPhone and Android:** open the emoji keyboard, tap the search field and type "heart." The results include every color. Some keyboards also suggest a heart when you type the word "love."
 - **Windows:** press the Windows key and the period key together to open the emoji panel, then type "heart." The panel also has a symbols tab with text characters. In many Windows apps with a numeric keypad, holding Alt and typing 3 on the keypad produces ♥.
-- **Mac:** press Control, Command and Space to open the Character Viewer, then search "heart." It shows both emoji hearts and text hearts such as ♡ and ❥.
+- **Mac:** press Control, Command and Space to open the emoji picker, then search "heart." It shows both emoji hearts and text hearts such as ♡ and ❥.
 - **Some apps:** a few messaging and chat apps turn the classic `<3` into a heart emoji when you send it. Others leave it as typed. If you want the old-school text version to stay put, copy `<3` from the combos set.
 
 ## Hearts in bios, usernames and captions

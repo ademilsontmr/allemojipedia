@@ -3,6 +3,7 @@ title: "Flag Emojis Explained: How They Work and Why Some Break"
 description: "Flag emojis are built from pairs of letter codes, not single characters. Learn how they work, why Windows shows letters, and which flags exist or do not."
 excerpt: "A flag emoji is two invisible letters that your device swaps for a picture. That design explains nearly every flag emoji problem you will run into."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Flags"
 heroEmoji: "🏳️"
 keyTakeaways:
@@ -15,7 +16,7 @@ faqs:
   - q: "Why do flag emojis show up as letters on my computer?"
     a: "You are probably on Windows. Microsoft's emoji font does not include country flag images, so Windows displays the two regional indicator letters instead, such as US or JP. Some apps and browsers work around this by using their own emoji images. The flag is still there in the text and will display as a flag on a phone."
   - q: "How many flag emojis are there?"
-    a: "There are roughly 270 in total. About 258 are country and territory flags built from letter pairs, with one more added in 2024 for Sark. Three are subdivision flags for England, Scotland and Wales, and eight are other flags such as the rainbow flag, pirate flag, chequered flag and white flag."
+    a: "There are roughly 270 in total. Nearly all of them, about 260, are country and territory flags built from letter pairs; Sark's flag, added in 2024, is the newest of these. Three are subdivision flags for England, Scotland and Wales, and eight are other flags such as the rainbow flag, pirate flag, chequered flag and white flag."
   - q: "Why is there no flag emoji for my state or region?"
     a: "Flag emojis are tied to an international list of two-letter country and territory codes. States, provinces and most regions do not have one, so they have no flag emoji. The only subdivisions with widely supported flags are England, Scotland and Wales, and Unicode has said it will not accept proposals for more."
   - q: "Is there a Northern Ireland flag emoji?"
@@ -117,9 +118,9 @@ Because the list of flags follows region codes instead of a definition of "count
 
 **Organizations** with reserved codes are included: the European Union (EU) and the United Nations (UN).
 
-**Places almost nobody lives** have flags too: Antarctica, Bouvet Island, and Heard and McDonald Islands.
+**Places almost nobody lives** have flags too, such as Antarctica.
 
-**Duplicates** are a side effect. Some territories have a region code but no distinct flag, so platforms show the flag of the governing country. Bouvet Island and Svalbard and Jan Mayen display Norway's flag. The US Outlying Islands display the US flag. Heard and McDonald Islands display Australia's. On most platforms, Clipperton Island and Saint Martin display the French tricolor. They look identical to the [Norway-style](/blog/flags-that-look-alike/) or [France](/emojis/flag-france/) flags in your keyboard, but they are different characters, which matters if you search or filter by flag.
+**Duplicates** are a side effect: a few remote territories have their own region code but no distinct flag, so they display the flag of the governing country, such as [France](/emojis/flag-france/), even though they are different characters; the full list is in [flags that look alike](/blog/flags-that-look-alike/).
 
 **Exceptions to the rule** are a handful of codes that are reserved in the ISO standard without being full entries, such as Ascension Island, Tristan da Cunha, the Canary Islands, and Ceuta and Melilla. The newest flag came this way: Sark, one of the Channel Islands, received a reserved code (CQ), and its flag was added in Emoji 16.0 in 2024.
 
@@ -146,7 +147,7 @@ So a campaign for a regional or cause-based flag emoji is very unlikely to succe
 
 **A character counter says the flag is 4, 7 or 14 characters.** A country flag is two code points, and each takes two units in the UTF-16 encoding many systems count with. Subdivision flags are much longer. If a form has a tight limit, flags will use more of it than they appear to.
 
-**A screen reader reads "flag: United States."** That is correct behavior; flags are announced by their region name. A username decorated with ten flags is tedious to listen to, a point made in [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/).
+**Assistive software reads "flag: United States."** That is correct: flags are named by region, so a string of them in a username becomes a long list read aloud (more in [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/)).
 
 ## Using flag emojis well
 
@@ -168,4 +169,4 @@ If you want to test how well you know them, try the [flag emoji quiz](/flag-emoj
 | Joined flags | Flag + zero width joiner + second emoji | Rainbow, transgender, pirate | The two emoji side by side |
 | Single-character flags | One code point | Chequered, triangular, white, black | An empty box |
 
-The rule of thumb: if a flag looks wrong, it is almost always being shown in its fallback form. Letters mean the device has no artwork for that country flag, a black flag means a subdivision sequence was not recognized, and two separate emoji mean a joined flag was not recognized. The text is intact in every case, and it will display correctly on a device that supports it.
+The last column is the one to check when a flag looks wrong, because it is almost always being shown in its fallback form. Letters mean the device has no artwork for that country flag, a black flag means a subdivision sequence was not recognized, and two separate emoji mean a joined flag was not recognized. The text is intact in every case, and it will display correctly on a device that supports it.

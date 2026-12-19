@@ -3,6 +3,7 @@ title: "All Saints' and All Souls' Day Emojis: Meaning and Messages"
 description: "Respectful emojis for All Saints' Day (Nov 1) and All Souls' Day (Nov 2): what each day means, messages for posts and grieving friends, and what to avoid."
 excerpt: "What All Saints' Day and All Souls' Day commemorate, the emojis that suit remembrance and prayer, and gentle messages for posts and for friends who are grieving."
 pubDate: 2026-11-19
+updatedDate: 2026-12-19
 category: "Holidays"
 heroEmoji: "🕯️"
 copyList:
@@ -47,8 +48,6 @@ keywords:
 ---
 
 All Saints' Day (November 1) celebrates all the saints in heaven, and All Souls' Day (November 2) is a day of prayer for everyone who has died, so the emojis that suit them are quiet ones: the candle 🕯️, folded hands 🙏, the cross ✝️, a white heart 🤍, flowers 🌹 💐, and prayer beads 📿. The ones to avoid are the jokey and spooky symbols that fill the same week online, above all the skull 💀, which in chat usually means laughter rather than death.
-
-This guide explains what each day commemorates in Catholic and other Christian traditions, which emojis fit which message, examples you can adapt for parish posts and for friends who are grieving, and how the two days relate to Halloween and Día de los Muertos.
 
 ## What the two days commemorate
 
@@ -165,7 +164,7 @@ Name the person when you can; hearing a loved one's name is often a comfort. One
 | 🥀 alone | Can read as moody heartbreak | 💐 🌹 |
 | 😇 in condolences | Can seem playful | 🕊️ 🤍 |
 
-The [skull](/emojis/skull/) deserves the most caution. For many people under 30 it has replaced 😂 as the reaction to something extremely funny, a shift covered in [Gen Z emoji slang](/blog/gen-z-emoji-slang/) and [laughing and crying emojis](/blog/laughing-and-crying-emojis/). Put next to a name in a remembrance post, it can be read as a joke or as disrespect. The [ghost](/emojis/ghost/) 👻 and [jack-o'-lantern](/emojis/jack-o-lantern/) 🎃 are harmless on October 31, but they belong to Halloween's playful side and clash with prayers for the dead the day after.
+The [skull](/emojis/skull/) deserves the most caution: many younger users send it to mean "that's hilarious" (see [Gen Z emoji slang](/blog/gen-z-emoji-slang/) and [laughing and crying emojis](/blog/laughing-and-crying-emojis/)), so next to a name in a remembrance post it can be read as a joke or as disrespect. The [ghost](/emojis/ghost/) 👻 and [jack-o'-lantern](/emojis/jack-o-lantern/) 🎃 are harmless on October 31, but they belong to Halloween's playful side and clash with prayers for the dead the day after.
 
 ## How the days relate to Halloween and Día de los Muertos
 
@@ -182,7 +181,7 @@ Its emojis are colorful: 🌼 or 🏵️ for marigolds, [orange heart](/emojis/o
 | All Souls' Day | November 2 | Prayerful remembrance | 🕯️ 🙏 🪦 💐 📿 |
 | Día de los Muertos | November 1-2 | Festive remembrance | 🌼 🧡 🕯️ 💀 🍞 |
 
-## A rule of thumb before posting
+## Five questions before you post
 
 1. **Saints or souls?** November 1 is a feast: 😇 ✨ 🤍. November 2 is prayer for the dead: 🕯️ 🙏 💐.
 2. **Who is reading?** A parish page can use ✝️ and 📿 freely; a mixed audience or a friend of unknown belief is better served by 🕯️ 🤍 🕊️.

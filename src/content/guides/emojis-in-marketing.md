@@ -3,6 +3,7 @@ title: "Emojis in Marketing: Subject Lines, Push and Social Posts"
 description: "A practical guide to emojis in marketing: email subject lines, push notifications, SMS and social captions, what tends to work, what backfires, and how to test."
 excerpt: "Where emojis help in subject lines, push notifications and captions, where they hurt, the technical traps, and a simple way to test them on your own audience."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "How-to"
 heroEmoji: "📣"
 keyTakeaways:
@@ -139,14 +140,14 @@ A gesture that is positive at home can be rude elsewhere. The [thumbs up](/emoji
 
 ### Accessibility
 
-Screen readers speak each emoji's name aloud. A subject line that begins with three emojis makes a blind subscriber listen to three descriptions before the first word of your offer. Keep emojis few, put them after the words, and never let one carry information, such as a discount or a date, that is not also written out. The full guidance is in [emoji accessibility and screen readers](/blog/emoji-accessibility-screen-readers/).
+A subject line that opens with three emojis makes a subscriber using a [screen reader](/blog/emoji-accessibility-screen-readers/) sit through three names before the offer. For campaigns that means: keep emojis few, put them after the words, and never let one carry a discount, date or condition that is not also written out.
 
 ### Legal and policy points
 
 This is general information, not legal advice.
 
 - **Text versus artwork.** Using emoji characters in text is ordinary writing. The images are another matter: Apple's, Samsung's and other vendors' emoji designs are their own artwork. For print, packaging, video and merchandise, use an openly licensed set such as Google's Noto Emoji, Twemoji or OpenMoji, and follow the license terms.
-- **Emojis can carry legal weight.** In a widely reported 2023 decision, a court in Saskatchewan, Canada, found that a thumbs-up emoji sent in reply to a contract had signaled acceptance. Customer-facing teams should not use approving emojis loosely in negotiations or disputes.
+- **Emojis can carry legal weight.** A Canadian court has treated a thumbs-up reply as accepting a contract (the case is covered in [emojis at work](/blog/emojis-at-work-etiquette/)), so customer-facing teams should not use approving emojis loosely in negotiations or disputes.
 - **Ad platform rules.** Each ad platform sets its own editorial policy on symbols. Read the current policy before building creative around an emoji.
 - **Disclosures.** An emoji is not a substitute for clearly worded sponsorship or advertising disclosure.
 
@@ -158,9 +159,9 @@ Whether to use emojis at all is a brand decision before it is a tactical one.
 2. **Define a small house set.** Five to ten emojis that fit the brand, with a note on what each is for, keeps a team consistent and avoids the random-emoji look.
 3. **Set the no-go situations.** Outages, security incidents, recalls, bereavement, layoffs, legal notices, payment failures and anything involving health or money trouble get no emojis.
 4. **Decide who can improvise.** Reactive social replies need latitude; scheduled email does not.
-5. **Write it down.** Put the rules in the style guide beside capitalization and tone, the same way you would document internal norms for [emojis at work](/blog/emojis-at-work-etiquette/).
+5. **Write it down.** Put the rules in the style guide beside capitalization and tone, the same way you would document internal norms for how a team uses emojis.
 
-Seasonal sends are the easiest place to start, because the emoji vocabulary is obvious and expected. A [Christmas tree](/emojis/christmas-tree/) in December surprises nobody; see [Christmas emoji meanings](/blog/christmas-emojis-meanings/) for options beyond the obvious.
+Seasonal sends are the easiest place to start, because the emoji vocabulary is obvious and expected. A [Christmas tree](/emojis/christmas-tree/) in December surprises nobody; see [Christmas emoji meanings](/blog/christmas-emojis-meanings/) for options beyond the obvious, and the [Black Friday emojis guide](/blog/black-friday-emojis/) for sale-weekend copy.
 
 ## How to test emojis on your own audience
 

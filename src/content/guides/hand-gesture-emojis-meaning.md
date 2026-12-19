@@ -3,6 +3,7 @@ title: "Hand Gesture Emojis: Meanings of 👍 🙏 🤞 🤟 🤙 🫶 🤌"
 description: "What each hand gesture emoji means, from 👍 and 🙏 to 🤟, 🤙, 🫶, and 🤌, how to tell the look-alikes apart, and which gestures offend in other countries."
 excerpt: "Every common hand gesture emoji decoded, the look-alikes told apart, and the gestures that can offend depending on where your reader lives."
 pubDate: 2026-11-18
+updatedDate: 2026-12-19
 category: "Meanings"
 heroEmoji: "🤌"
 keyTakeaways:
@@ -19,7 +20,7 @@ faqs:
   - q: "Is the thumbs up emoji rude?"
     a: "Not in itself. It is one of the most used emojis and usually means yes, good, or got it. Some people, more often younger ones, find a lone thumbs up dismissive when it answers a long or heartfelt message. The gesture has also traditionally been considered offensive in parts of the Middle East and West Africa."
   - q: "What does 🫶 mean?"
-    a: "It is heart hands: two hands curved together to form a heart shape. It expresses love, gratitude, or support, and is especially common from performers to fans and between friends. It was added in 2022. It is warmer and more casual than a red heart and is rarely read as romantic unless the rest of the message is."
+    a: "It is heart hands: two hands curved together to form a heart shape. It expresses love, gratitude, or support, and is especially common from performers to fans and between friends. It was added in Emoji 14.0 in 2021. It is warmer and more casual than a red heart and is rarely read as romantic unless the rest of the message is."
   - q: "What does 🤙 mean?"
     a: "Officially it is the call me hand, with thumb and pinky extended like an old telephone handset. It is also the shaka, a gesture associated with Hawaii and surf culture that means 'hang loose,' 'take it easy,' or 'thanks.' In a message it can be an actual request to call or a relaxed sign-off."
   - q: "Which hand emojis should I avoid with international contacts?"
@@ -32,8 +33,6 @@ keywords:
 ---
 
 Hand gesture emojis mostly mean what the physical gesture means: 👍 is approval, 🙏 is prayer or thanks, 🤞 is hoping for luck, 🤟 is "I love you," 🤙 is "call me" or "hang loose," 🫶 is love and support, and 🤌 is the Italian "what do you want?" The complications come from look-alike pairs, from second meanings that grew up online, and from gestures that are friendly in one country and offensive in another.
-
-This guide decodes the common ones, shows how to separate the similar ones, and flags the gestures to handle with care.
 
 ## Quick reference: the most used hand emojis
 
@@ -65,7 +64,7 @@ This guide decodes the common ones, shows how to separate the similar ones, and 
 
 The [thumbs up](/emojis/thumbs-up/) is the fastest way to say yes. It answers logistics perfectly: "Meet at 6?" "👍." It is also a standard reaction in messaging apps and workplace tools, where it means "seen and agreed."
 
-It causes friction in two situations. Alone, in reply to a long or emotional message, it can feel like the conversation is being closed without a real answer; that reading is more common among younger users and is explored in [passive-aggressive emojis](/blog/passive-aggressive-emojis/). And in a negotiation, it may count for more than you intended: in 2023 a Canadian court in Saskatchewan held that a farmer's 👍 in reply to a photographed contract amounted to accepting it. That was one case decided on its particular facts, not a general rule, but it is a good reminder that a thumbs up says "I agree."
+It causes friction in two situations. Alone, in reply to a long or emotional message, it can feel like the conversation is being closed without a real answer; that reading is more common among younger users and is explored in [passive-aggressive emojis](/blog/passive-aggressive-emojis/). And in a negotiation it can count for more than you intended, since a thumbs up plainly says "I agree"; a Canadian court case about exactly that is covered in [emojis at work etiquette](/blog/emojis-at-work-etiquette/).
 
 Its opposite, thumbs down 👎, is blunt. It is fine for voting on options and harsh as a reply to someone's idea.
 
@@ -114,7 +113,7 @@ The [pinching hand](/emojis/pinching-hand/) 🤏, thumb and index finger nearly 
 
 The [love-you gesture](/emojis/love-you-gesture/) 🤟 extends the thumb, index finger, and pinky. It is the American Sign Language sign for "I love you," which combines the handshapes for the letters I, L, and Y. It was added to the emoji set in 2017. Use it as an affectionate sign-off to family and friends.
 
-[Heart hands](/emojis/heart-hands/) 🫶, added in 2022, shows two hands forming a heart. It is the gesture performers make toward a crowd, and it carries that feeling: appreciation, support, "love you guys." Among friends it is warm without being romantic. "Thank you for last night 🫶" to a friend who helped you move is exactly right.
+[Heart hands](/emojis/heart-hands/) 🫶, added in Emoji 14.0 in 2021, shows two hands forming a heart. It is the gesture performers make toward a crowd, and it carries that feeling: appreciation, support, "love you guys." Among friends it is warm without being romantic. "Thank you for last night 🫶" to a friend who helped you move is exactly right.
 
 The hand with index finger and thumb crossed 🫰 is the finger heart popularized by South Korean pop culture, where the crossed tips form a tiny heart. The same motion is the "money" rub in many countries, and some people use it for a finger snap.
 
@@ -158,22 +157,17 @@ The artwork also differs by vendor, with hands drawn at different angles on Appl
 
 ## Gestures that offend, and where
 
-Hand gestures are among the least universal signals people have. The table lists the cases most often reported. Customs vary within countries and are changing as global media spreads the American meanings, so treat these as cautions, not certainties.
+Hand gestures are among the least universal signals people have, and a few of the friendliest emojis carry rude meanings in particular places. The short version:
 
-| Emoji | Where to be careful | How it can be read there |
-|---|---|---|
-| 🖕 | Almost everywhere | Obscene insult |
-| 👌 | Brazil, Turkey | Obscene gesture |
-| 🤘 | Italy, Spain, Portugal, Brazil, parts of Latin America | "Your partner is unfaithful" |
-| ✋ | Greece | The moutza, a traditional insult made by thrusting an open palm at someone |
-| 👍 | Parts of the Middle East and West Africa | Traditionally a rude gesture |
-| 🤞 | Vietnam | Considered obscene |
-| ✌️ reversed | UK, Ireland, Australia, New Zealand | Insult (the emoji itself shows the polite, palm-out form) |
-| 🤏 | South Korea | Has been at the center of public controversy as a perceived mocking gesture |
+- 👌 is an obscene gesture in Brazil and Turkey.
+- 🤘 can mean "your partner is unfaithful" in Italy, Spain, and parts of Latin America.
+- ✋ thrust at someone echoes the moutza, a traditional insult in Greece.
+- 👍 and 🤞 have vulgar readings in a few regions.
+- ✌️ is polite as drawn (palm out); the reversed gesture is an insult in the UK, Ireland, Australia, and New Zealand.
 
-The [middle finger](/emojis/middle-finger/) 🖕 needs no translation. Between close friends it can be a joke; anywhere else it is as rude as the real thing, and in a workplace it can be a disciplinary matter.
+Customs vary within countries and are shifting as global media spreads the American meanings, so treat these as cautions, not certainties. The country-by-country detail, with the history behind each one, is in [emojis across cultures](/blog/emojis-across-cultures/).
 
-With international colleagues, clients, or new acquaintances, the lowest-risk positive signals are 🙂, 😊, and plain words. A deeper country-by-country treatment is in [emojis across cultures](/blog/emojis-across-cultures/).
+The [middle finger](/emojis/middle-finger/) 🖕 needs no translation. Between close friends it can be a joke; anywhere else it is as rude as the real thing, and in a workplace it can be a disciplinary matter. With international colleagues, clients, or new acquaintances, the lowest-risk positive signals are 🙂, 😊, and plain words.
 
 ## Skin tones and hand emojis
 
@@ -190,9 +184,9 @@ A technical note: for years the handshake could not take skin tones at all, beca
 
 More on tone in professional settings is in [emojis at work etiquette](/blog/emojis-at-work-etiquette/).
 
-## A rule of thumb for choosing a gesture
+## Three checks before you send a gesture
 
-Before sending a hand emoji, check three things.
+A hand emoji is a gesture made at a distance, so it helps to picture making it in person.
 
 1. **Would I make this gesture to this person's face?** If the physical gesture would be odd or rude, the emoji will be too.
 2. **Does it answer the message, or just end it?** A lone 👍 is right for "see you at 6" and thin for three paragraphs about someone's bad week.
