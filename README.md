@@ -14,7 +14,7 @@ JavaScript is used only for copy buttons, search and the flag quiz.
 | `npm run deploy` | Build and deploy to Cloudflare Pages |
 | `python3 -I scripts/audit-keywords.py` | After a build: checks every page has a unique primary keyword present in its title, H1 and description |
 | `python3 -I scripts/audit-html.py` | After a build: HTML structure and accessibility checks (ids, alt text, labels, heading order, link text) |
-| `npm run indexnow` | Submit every sitemap URL to IndexNow (Bing, Yandex). Not needed after a normal deploy: the IndexNow GitHub workflow submits the changed pages on every push to main |
+| `npm run indexnow -- --yes` | Submit every sitemap URL to IndexNow (Bing, Yandex). Avoid it: Bing flags bulk resubmissions as "IndexNow batch mode" and delays indexing, so it refuses to run without `--yes`. After each push to main the IndexNow GitHub workflow already submits the pages whose content changed (title, description or text of `<main>`; template-only changes submit nothing), at most 50 per deploy, new pages first |
 
 ## Content
 
